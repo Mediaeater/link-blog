@@ -15,6 +15,82 @@
   ],
   "items": [
     {
+      "id": "1796230226847",
+      "url": "https://niyikiza.com/posts/eves-revenge/",
+      "title": "Eve's Revenge: What if AI breaks RSA? (Niki A. Niyikiza)",
+      "date_published": "2026-12-02T16:50:26.847Z",
+      "tags": [
+        "cryptography",
+        "encryption",
+        "security",
+        "ai"
+      ],
+      "content_text": "A rumor says an AI lab can factor fast enough to break RSA. Nothing has been demonstrated, and \"a real break would be cheap to prove, because RSA-2048 is a 617-digit number that has been public since 2001.\" If it happened, \"it will take the form of a back catalog becoming readable.\" Hybrid post-quantum key exchange already covers about 73% of human HTTPS requests at Cloudflare, but signatures lag, so the forger has more runway than the eavesdropper. \"Until someone posts the two primes, what we have is a rumor.\"",
+      "summary": "A rumor says an AI lab can factor fast enough to break RSA. Nothing has been demonstrated, and \"a real break would be cheap to prove, because RSA-2048...",
+      "content_html": "<blockquote>A rumor says an AI lab can factor fast enough to break RSA. Nothing has been demonstrated, and &quot;a real break would be cheap to prove, because RSA-2048 is a 617-digit number that has been public since 2001.&quot; If it happened, &quot;it will take the form of a back catalog becoming readable.&quot; Hybrid post-quantum key exchange already covers about 73% of human HTTPS requests at Cloudflare, but signatures lag, so the forger has more runway than the eavesdropper. &quot;Until someone posts the two primes, what we have is a rumor.&quot;</blockquote>\n<p><strong>Tags:</strong> cryptography, encryption, security, ai</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
+      "id": "1796230226710",
+      "url": "https://hackerlaws.dev/",
+      "title": "Hacker Laws",
+      "date_published": "2026-12-02T16:50:26.710Z",
+      "tags": [
+        "reference",
+        "code",
+        "list",
+        "learning"
+      ],
+      "content_text": "\"Hacker Laws is a collection of the most essential patterns, principles and concepts for engineers.\" Dave Kerr's long-running GitHub list, now a free online book getting a refresh for a new edition: Gall's Law, Hyrum's Law, Conway's Law, Goodhart's Law, Chesterton's Fence and the rest, grouped under design, people, delivery, growth and reasoning.",
+      "summary": "\"Hacker Laws is a collection of the most essential patterns, principles and concepts for engineers.\" Dave Kerr's long-running GitHub list, now a free ...",
+      "content_html": "<blockquote>&quot;Hacker Laws is a collection of the most essential patterns, principles and concepts for engineers.&quot; Dave Kerr&#039;s long-running GitHub list, now a free online book getting a refresh for a new edition: Gall&#039;s Law, Hyrum&#039;s Law, Conway&#039;s Law, Goodhart&#039;s Law, Chesterton&#039;s Fence and the rest, grouped under design, people, delivery, growth and reasoning.</blockquote>\n<p><strong>Tags:</strong> reference, code, list, learning</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
+      "id": "1796230226571",
+      "url": "https://plato.stanford.edu/entries/fictional-entities/",
+      "title": "Fictional Entities (Stanford Encyclopedia of Philosophy)",
+      "date_published": "2026-12-02T16:50:26.571Z",
+      "tags": [
+        "reference",
+        "thinking",
+        "language",
+        "knowledge"
+      ],
+      "content_text": "Kroon and Voltolini split the problem in two: \"what would fictional entities be if there were any?\" and whether there are any at all. Possibilists put Holmes in other possible worlds. Meinongians make him a nonexistent object with the properties his stories give him. Creationists make him an abstract artifact his author brought into being, and antirealists paraphrase him away as pretense.",
+      "summary": "Kroon and Voltolini split the problem in two: \"what would fictional entities be if there were any?\" and whether there are any at all. Possibilists put...",
+      "content_html": "<blockquote>Kroon and Voltolini split the problem in two: &quot;what would fictional entities be if there were any?&quot; and whether there are any at all. Possibilists put Holmes in other possible worlds. Meinongians make him a nonexistent object with the properties his stories give him. Creationists make him an abstract artifact his author brought into being, and antirealists paraphrase him away as pretense.</blockquote>\n<p><strong>Tags:</strong> reference, thinking, language, knowledge</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
+      "id": "1796230226427",
+      "url": "https://bel.belfortlabs.com/",
+      "title": "Bel · Encrypted chat (Belfort)",
+      "date_published": "2026-12-02T16:50:26.427Z",
+      "tags": [
+        "cryptography",
+        "encryption",
+        "privacy",
+        "llm"
+      ],
+      "content_text": "Bel-0 runs Llama 3.1 8B under fully homomorphic encryption: \"the prompt is encrypted on the user's device, the server computes on it without ever decrypting it, and only the user can read the answer.\" The cost is the story. It manages 1.7 tokens per second on 8× B200 GPUs after a 4.8-second wait, against 88.9 for the same model in plaintext in Belfort's own side-by-side. The \"world's first\" claim and the 2029 cost-parity roadmap are the company's, and the chat page itself warns \"Do not submit real sensitive data.\"",
+      "summary": "Bel-0 runs Llama 3.1 8B under fully homomorphic encryption: \"the prompt is encrypted on the user's device, the server computes on it without ever decr...",
+      "content_html": "<blockquote>Bel-0 runs Llama 3.1 8B under fully homomorphic encryption: &quot;the prompt is encrypted on the user&#039;s device, the server computes on it without ever decrypting it, and only the user can read the answer.&quot; The cost is the story. It manages 1.7 tokens per second on 8× B200 GPUs after a 4.8-second wait, against 88.9 for the same model in plaintext in Belfort&#039;s own side-by-side. The &quot;world&#039;s first&quot; claim and the 2029 cost-parity roadmap are the company&#039;s, and the chat page itself warns &quot;Do not submit real sensitive data.&quot;</blockquote>\n<p><strong>Tags:</strong> cryptography, encryption, privacy, llm</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
       "id": "1795801867694",
       "url": "https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/",
       "title": "How to be more ambitious: A tutorial for humans with models",
