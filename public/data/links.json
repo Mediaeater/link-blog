@@ -1,6 +1,66 @@
 {
   "links": [
     {
+      "id": 1796230226847,
+      "url": "https://niyikiza.com/posts/eves-revenge/",
+      "source": "Eve's Revenge: What if AI breaks RSA? (Niki A. Niyikiza)",
+      "pullQuote": "A rumor says an AI lab can factor fast enough to break RSA. Nothing has been demonstrated, and \"a real break would be cheap to prove, because RSA-2048 is a 617-digit number that has been public since 2001.\" If it happened, \"it will take the form of a back catalog becoming readable.\" Hybrid post-quantum key exchange already covers about 73% of human HTTPS requests at Cloudflare, but signatures lag, so the forger has more runway than the eavesdropper. \"Until someone posts the two primes, what we have is a rumor.\"",
+      "tags": [
+        "cryptography",
+        "encryption",
+        "security",
+        "ai"
+      ],
+      "isPinned": false,
+      "timestamp": "2026-12-02T16:50:26.847Z",
+      "visits": 0
+    },
+    {
+      "id": 1796230226710,
+      "url": "https://hackerlaws.dev/",
+      "source": "Hacker Laws",
+      "pullQuote": "\"Hacker Laws is a collection of the most essential patterns, principles and concepts for engineers.\" Dave Kerr's long-running GitHub list, now a free online book getting a refresh for a new edition: Gall's Law, Hyrum's Law, Conway's Law, Goodhart's Law, Chesterton's Fence and the rest, grouped under design, people, delivery, growth and reasoning.",
+      "tags": [
+        "reference",
+        "code",
+        "list",
+        "learning"
+      ],
+      "isPinned": false,
+      "timestamp": "2026-12-02T16:50:26.710Z",
+      "visits": 0
+    },
+    {
+      "id": 1796230226571,
+      "url": "https://plato.stanford.edu/entries/fictional-entities/",
+      "source": "Fictional Entities (Stanford Encyclopedia of Philosophy)",
+      "pullQuote": "Kroon and Voltolini split the problem in two: \"what would fictional entities be if there were any?\" and whether there are any at all. Possibilists put Holmes in other possible worlds. Meinongians make him a nonexistent object with the properties his stories give him. Creationists make him an abstract artifact his author brought into being, and antirealists paraphrase him away as pretense.",
+      "tags": [
+        "reference",
+        "thinking",
+        "language",
+        "knowledge"
+      ],
+      "isPinned": false,
+      "timestamp": "2026-12-02T16:50:26.571Z",
+      "visits": 0
+    },
+    {
+      "id": 1796230226427,
+      "url": "https://bel.belfortlabs.com/",
+      "source": "Bel · Encrypted chat (Belfort)",
+      "pullQuote": "Bel-0 runs Llama 3.1 8B under fully homomorphic encryption: \"the prompt is encrypted on the user's device, the server computes on it without ever decrypting it, and only the user can read the answer.\" The cost is the story. It manages 1.7 tokens per second on 8× B200 GPUs after a 4.8-second wait, against 88.9 for the same model in plaintext in Belfort's own side-by-side. The \"world's first\" claim and the 2029 cost-parity roadmap are the company's, and the chat page itself warns \"Do not submit real sensitive data.\"",
+      "tags": [
+        "cryptography",
+        "encryption",
+        "privacy",
+        "llm"
+      ],
+      "isPinned": false,
+      "timestamp": "2026-12-02T16:50:26.427Z",
+      "visits": 0
+    },
+    {
       "id": 1795801867694,
       "url": "https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/",
       "source": "How to be more ambitious: A tutorial for humans with models",
@@ -12086,5 +12146,5 @@
     }
   ],
   "version": "1.1.0",
-  "lastUpdated": "2026-11-27T17:51:07.694Z"
+  "lastUpdated": "2026-12-02T16:50:26.847Z"
 }

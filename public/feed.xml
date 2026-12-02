@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://newsfeeds.net/</id>
     <title>Mediaeater Digest</title>
-    <updated>2026-11-27T17:51:07.694Z</updated>
+    <updated>2026-12-02T16:50:26.847Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Mediaeater</name>
@@ -11,6 +11,34 @@
     <link rel="alternate" href="https://newsfeeds.net/"/>
     <link rel="self" href="https://newsfeeds.net/feed.atom"/>
     <subtitle>Latest links and resources</subtitle>
+    <entry>
+        <title type="html"><![CDATA[Eve's Revenge: What if AI breaks RSA? (Niki A. Niyikiza)]]></title>
+        <id>tag:newsfeeds.net,2026:link/1796230226847</id>
+        <link href="https://niyikiza.com/posts/eves-revenge/"/>
+        <updated>2026-12-02T16:50:26.847Z</updated>
+        <summary type="html"><![CDATA[Tags: cryptography, encryption, security, ai]]></summary>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Hacker Laws]]></title>
+        <id>tag:newsfeeds.net,2026:link/1796230226710</id>
+        <link href="https://hackerlaws.dev/"/>
+        <updated>2026-12-02T16:50:26.710Z</updated>
+        <summary type="html"><![CDATA[Tags: reference, code, list, learning]]></summary>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Fictional Entities (Stanford Encyclopedia of Philosophy)]]></title>
+        <id>tag:newsfeeds.net,2026:link/1796230226571</id>
+        <link href="https://plato.stanford.edu/entries/fictional-entities/"/>
+        <updated>2026-12-02T16:50:26.571Z</updated>
+        <summary type="html"><![CDATA[Tags: reference, thinking, language, knowledge]]></summary>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bel · Encrypted chat (Belfort)]]></title>
+        <id>tag:newsfeeds.net,2026:link/1796230226427</id>
+        <link href="https://bel.belfortlabs.com/"/>
+        <updated>2026-12-02T16:50:26.427Z</updated>
+        <summary type="html"><![CDATA[Tags: cryptography, encryption, privacy, llm]]></summary>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How to be more ambitious: A tutorial for humans with models]]></title>
         <id>tag:newsfeeds.net,2026:link/1795801867694</id>
