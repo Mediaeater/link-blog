@@ -9,6 +9,9 @@ export default function DigestPanel() {
   const [showModal, setShowModal] = useState(false);
   const [generatedHtml, setGeneratedHtml] = useState('');
   const [writeup, setWriteup] = useState('');
+  const [seoTitle, setSeoTitle] = useState('');
+  // The preview reflects the writeup it was generated with; flag edits since
+  const [previewedWriteup, setPreviewedWriteup] = useState('');
   const [copied, setCopied] = useState(false);
   const [error, setError] = useState(null);
   const modalRef = useRef(null);
@@ -70,6 +73,7 @@ export default function DigestPanel() {
       const data = await response.json();
       if (data.success) {
         setGeneratedHtml(data.html);
+        setPreviewedWriteup(writeup);
         setShowModal(true);
       } else {
         setError(data.error || 'Failed to generate digest');
@@ -87,12 +91,13 @@ export default function DigestPanel() {
       const response = await fetch(`${API_BASE}/api/digest/generate`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ writeup, markAsDigested: true })
+        body: JSON.stringify({ writeup, seoTitle: seoTitle.trim(), markAsDigested: true })
       });
       const data = await response.json();
       if (data.success) {
         setShowModal(false);
         setWriteup('');
+        setSeoTitle('');
         setGeneratedHtml('');
         fetchStatus();
       } else {
@@ -182,6 +187,25 @@ export default function DigestPanel() {
                 className="w-full h-24 p-2 text-sm border rounded-sm mb-4"
               />
 
+              <label htmlFor="digest-seo-title" className="block text-sm font-medium mb-2">SEO title (required to publish):</label>
+              <input
+                id="digest-seo-title"
+                type="text"
+                value={seoTitle}
+                onChange={(e) => setSeoTitle(e.target.value)}
+                placeholder="Custody of the Record · Aug 2026 | newsfeeds.net"
+                className="w-full p-2 text-sm border rounded-sm mb-4"
+              />
+
+              {writeup !== previewedWriteup && (
+                <p className="text-sm text-amber-700 mb-2">
+                  Writeup changed since this preview.{' '}
+                  <button onClick={handlePreview} disabled={generating} className="underline">
+                    Refresh preview
+                  </button>
+                </p>
+              )}
+
               <label htmlFor="digest-html-output" className="block text-sm font-medium mb-2">HTML Output:</label>
               <textarea
                 id="digest-html-output"
@@ -216,7 +240,8 @@ export default function DigestPanel() {
               </button>
               <button
                 onClick={handlePublish}
-                disabled={generating}
+                disabled={generating || !seoTitle.trim()}
+                title={seoTitle.trim() ? undefined : 'Enter an SEO title first'}
                 className="px-4 py-2 rounded-sm bg-neutral-900 hover:bg-neutral-700 text-white disabled:opacity-50"
               >
                 {generating ? 'Publishing...' : 'Publish Digest'}

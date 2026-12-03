@@ -2,6 +2,8 @@ const express = require('express');
 const fs = require('fs').promises;
 const path = require('path');
 const crypto = require('crypto');
+const { execFile } = require('child_process');
+const execFileAsync = require('util').promisify(execFile);
 const cors = require('cors');
 const rateLimit = require('express-rate-limit');
 const activityPubRoutes = require('./routes/activitypub.cjs');
@@ -262,10 +264,31 @@ app.get('/api/digest/status', async (req, res) => {
   }
 });
 
+// Publishing mirrors `npm run digest:generate`: a themed seoTitle is required,
+// and digest:sync restamps prev/next nav, the index, sitemap and digest feed.
 app.post('/api/digest/generate', writeLimiter, async (req, res) => {
   try {
-    const { writeup = '', markAsDigested = false } = req.body || {};
-    const result = await digestManager.createDigest(writeup, markAsDigested);
+    const { writeup = '', markAsDigested = false, seoTitle = '' } = req.body || {};
+    if (markAsDigested && !String(seoTitle).trim()) {
+      return res.status(400).json({ success: false, error: 'seoTitle is required to publish a digest' });
+    }
+    const result = await digestManager.createDigest(
+      writeup,
+      markAsDigested,
+      markAsDigested ? { seoTitle: String(seoTitle).trim() } : {}
+    );
+    if (result.success && markAsDigested) {
+      try {
+        await execFileAsync('npm', ['run', 'digest:sync'], { cwd: __dirname });
+      } catch (error) {
+        console.error('digest:sync failed after publishing:', error);
+        return res.status(500).json({
+          ...result,
+          success: false,
+          error: 'Digest saved, but digest:sync failed. Run: npm run digest:sync'
+        });
+      }
+    }
     res.json(result);
   } catch (error) {
     console.error('Error generating digest:', error);

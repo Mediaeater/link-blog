@@ -287,6 +287,18 @@ describe('API endpoints', () => {
     });
   });
 
+  describe('POST /api/digest/generate', () => {
+    test('refuses to publish without an seoTitle, like the CLI', async () => {
+      app = getApp();
+      const res = await request(app)
+        .post('/api/digest/generate')
+        .send({ writeup: 'x', markAsDigested: true })
+        .expect(400);
+
+      expect(res.body.error).toMatch(/seoTitle/);
+    });
+  });
+
   describe('GET /api/links', () => {
     test('returns saved links data', async () => {
       app = getApp();
