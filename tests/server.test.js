@@ -221,6 +221,55 @@ describe('API endpoints', () => {
       expect(res.body.error).toBe('Links must be an array');
     });
 
+    test('rejects null and primitive entries with 400, not a 500 crash', async () => {
+      app = getApp();
+      const res = await request(app)
+        .post('/api/save-links')
+        .send({ links: [null, 42, 'x'] })
+        .expect(400);
+
+      expect(res.body.error).toMatch(/3 invalid links found/);
+    });
+
+    test('rejects non-http(s) URLs', async () => {
+      app = getApp();
+      await request(app)
+        .post('/api/save-links')
+        .send({ links: [{ url: 'javascript:alert(1)' }] })
+        .expect(400);
+    });
+
+    test('sorts links with missing timestamps last instead of by NaN', async () => {
+      app = getApp();
+      const links = [
+        { url: 'https://a.example', timestamp: undefined },
+        { url: 'https://b.example', timestamp: '2026-01-01T00:00:00Z' },
+        { url: 'https://c.example', timestamp: '2026-02-01T00:00:00Z' },
+      ];
+      await request(app).post('/api/save-links').send({ links }).expect(200);
+
+      const saved = JSON.parse(await fs.readFile(path.join(publicDataDir, 'links.json'), 'utf8'));
+      expect(saved.links.map(l => l.url)).toEqual(['https://c.example', 'https://b.example', 'https://a.example']);
+    });
+
+    test('returns 403 JSON for a disallowed CORS origin', async () => {
+      app = getApp();
+      const res = await request(app)
+        .post('/api/save-links')
+        .set('Origin', 'https://evil.example')
+        .send({ links: [] })
+        .expect(403);
+
+      expect(res.body.error).toMatch(/CORS/);
+    });
+
+    test('leaves no temp files behind after a save', async () => {
+      app = getApp();
+      await request(app).post('/api/save-links').send({ links: [{ url: 'https://example.com' }] }).expect(200);
+      expect(await fs.readdir(publicDataDir)).toEqual(['links.json']);
+      expect(await fs.readdir(dataDir)).toEqual(['links.json']);
+    });
+
     test('auto-fixes links before saving', async () => {
       app = getApp();
       const links = [

@@ -11,6 +11,9 @@ const DigestManager = require('./utils/digest-manager.cjs');
 const app = express();
 const digestManager = new DigestManager();
 const PORT = 3001;
+// Loopback only: the save/digest endpoints have no auth, so they must not be
+// reachable from the local network. Set API_HOST=0.0.0.0 to opt out.
+const HOST = process.env.API_HOST || '127.0.0.1';
 
 // Root the links.json pair under an overridable directory so tests can point at
 // a throwaway copy. They used to back up and restore the real files, which
@@ -42,12 +45,24 @@ const writeLimiter = rateLimit({
 // Input validation helper
 function validateLink(link) {
   if (!link || typeof link !== 'object') return false;
-  // Be lenient - just require url exists
-  if (!link.url) return false;
-  return true;
+  // Be lenient - just require an http(s) url. Anything else (javascript:,
+  // data:) would end up in an <a href> on every page that renders links.
+  return isHttpUrl(link.url);
+}
+
+function isHttpUrl(url) {
+  if (typeof url !== 'string' || !url) return false;
+  try {
+    const { protocol } = new URL(url);
+    return protocol === 'http:' || protocol === 'https:';
+  } catch {
+    return false;
+  }
 }
 
 function fixLink(link) {
+  // Leave non-objects for validateLinksPayload to reject with a 400
+  if (!link || typeof link !== 'object') return link;
   // Auto-fix common issues
   if (!link.source) link.source = link.url;
   if (!link.tags) link.tags = [];
@@ -89,6 +104,22 @@ const allowedOrigins = [
   process.env.SITE_URL
 ].filter(Boolean);
 
+class CorsRejection extends Error {}
+
+const apiCors = cors({
+  origin: (origin, callback) => {
+    // Allow requests with no origin (like mobile apps or curl)
+    if (!origin) return callback(null, true);
+    if (allowedOrigins.includes(origin)) {
+      callback(null, true);
+    } else {
+      callback(new CorsRejection('Not allowed by CORS'));
+    }
+  },
+  methods: ['GET', 'POST'],
+  credentials: false // Disabled unless needed
+});
+
 // Enable CORS for the Vite dev server (but not for ActivityPub endpoints)
 app.use((req, res, next) => {
   // Skip CORS for ActivityPub endpoints
@@ -99,20 +130,7 @@ app.use((req, res, next) => {
     return next();
   }
 
-  // Apply CORS for API endpoints
-  cors({
-    origin: (origin, callback) => {
-      // Allow requests with no origin (like mobile apps or curl)
-      if (!origin) return callback(null, true);
-      if (allowedOrigins.includes(origin)) {
-        callback(null, true);
-      } else {
-        callback(new Error('Not allowed by CORS'));
-      }
-    },
-    methods: ['GET', 'POST'],
-    credentials: false // Disabled unless needed
-  })(req, res, next);
+  apiCors(req, res, next);
 });
 
 // Apply rate limiting to API routes
@@ -123,6 +141,26 @@ app.use(express.json({ limit: '2mb' }));
 
 // ActivityPub routes
 app.use(activityPubRoutes);
+
+// Overlapping saves (rapid edits, visit-count clicks) must not interleave, and
+// a crash mid-write must not leave a truncated links.json.
+let writeQueue = Promise.resolve();
+function serializeWrite(fn) {
+  const run = writeQueue.then(fn);
+  writeQueue = run.catch(() => {});
+  return run;
+}
+
+async function writeFileAtomic(file, content) {
+  const tmp = `${file}.${process.pid}.${Date.now()}.tmp`;
+  try {
+    await fs.writeFile(tmp, content);
+    await fs.rename(tmp, file);
+  } catch (error) {
+    await fs.rm(tmp, { force: true });
+    throw error;
+  }
+}
 
 // Endpoint to save links (saves all links without auto-archiving)
 app.post('/api/save-links', writeLimiter, async (req, res) => {
@@ -140,8 +178,9 @@ app.post('/api/save-links', writeLimiter, async (req, res) => {
       return res.status(400).json({ error: validation.error });
     }
 
-    // Sort links by timestamp (newest first)
-    data.links.sort((a, b) => new Date(b.timestamp) - new Date(a.timestamp));
+    // Sort links by timestamp (newest first); missing/invalid timestamps last
+    const time = (l) => Date.parse(l.timestamp) || 0;
+    data.links.sort((a, b) => time(b) - time(a));
 
     // Prepare data with metadata
     const saveData = {
@@ -152,9 +191,11 @@ app.post('/api/save-links', writeLimiter, async (req, res) => {
 
     const jsonContent = JSON.stringify(saveData, null, 2);
 
-    // Save to both locations
-    await fs.writeFile(publicLinksPath(), jsonContent);
-    await fs.writeFile(dataLinksPath(), jsonContent);
+    // Save to both locations, one save at a time, each file replaced atomically
+    await serializeWrite(async () => {
+      await writeFileAtomic(publicLinksPath(), jsonContent);
+      await writeFileAtomic(dataLinksPath(), jsonContent);
+    });
 
     console.log(`✅ Saved ${data.links.length} links at ${new Date().toLocaleTimeString()}`);
 
@@ -222,7 +263,7 @@ app.get('/api/digest/status', async (req, res) => {
   }
 });
 
-app.post('/api/digest/generate', async (req, res) => {
+app.post('/api/digest/generate', writeLimiter, async (req, res) => {
   try {
     const { writeup = '', markAsDigested = false } = req.body || {};
     const result = await digestManager.createDigest(writeup, markAsDigested);
@@ -254,7 +295,8 @@ app.get(['/feed.atom', '/feed.xml', '/atom.xml'], async (req, res) => {
   }
 });
 
-app.get('/feed.json', async (req, res) => {
+// /data/feed.json is the URL index.html and the build advertise
+app.get(['/feed.json', '/data/feed.json'], async (req, res) => {
   try {
     const feeds = await generateFeeds();
     sendWithCache(res, feeds.json, 'application/feed+json; charset=utf-8', 3600);
@@ -276,10 +318,18 @@ app.get('/sitemap.xml', async (req, res) => {
   }
 });
 
+// Disallowed CORS origins get a 403, not Express's default 500 stack trace
+app.use((err, req, res, next) => {
+  if (err instanceof CorsRejection) {
+    return res.status(403).json({ error: 'Origin not allowed by CORS' });
+  }
+  next(err);
+});
+
 if (require.main === module) {
-  app.listen(PORT, () => {
+  app.listen(PORT, HOST, () => {
     console.log(`
-🚀 Link Blog API Server running on http://localhost:${PORT}
+🚀 Link Blog API Server running on http://${HOST}:${PORT}
 
    This server handles saving your links to the JSON files.
    Keep this running alongside your Vite dev server.
@@ -294,7 +344,7 @@ if (require.main === module) {
    - GET  /feed.atom      - Atom 1.0 feed
    - GET  /feed.xml       - Atom 1.0 feed (legacy subscriber URL)
    - GET  /atom.xml       - Atom 1.0 feed (legacy subscriber URL)
-   - GET  /feed.json      - JSON feed
+   - GET  /feed.json      - JSON feed (also /data/feed.json)
 
    ActivityPub Endpoints:
    - GET  /.well-known/webfinger - WebFinger discovery
@@ -304,8 +354,8 @@ if (require.main === module) {
    - POST /actor/mediaeater/inbox     - Receive activities
    - GET  /note/:id              - Individual note
 
-   🌐 To enable federation, ensure this server is accessible at:
-      https://newsfeeds.net
+   🌐 Bound to ${HOST} only. Federation would need it reachable at
+      https://newsfeeds.net (API_HOST=0.0.0.0 plus a reverse proxy).
 
     `);
   });
