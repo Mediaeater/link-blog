@@ -22,7 +22,6 @@ Starts Vite development server only (frontend).
 Starts Express API server only (backend).
 - Port: 3001
 - Handles save requests
-- Serves ActivityPub endpoints
 
 ### Build & Deploy
 
@@ -70,18 +69,6 @@ Output: `public/sitemap.xml`
 #### `npm run sync`
 Sync localStorage to JSON files manually.
 Uses: `scripts/sync-from-browser.cjs`
-
-### ActivityPub
-
-#### `npm run activitypub:setup`
-Initialize ActivityPub with RSA keys.
-Creates: `data/activitypub/keys.json`
-
-#### `npm run activitypub:status`
-Check ActivityPub configuration and followers.
-
-#### `npm run activitypub:deliver`
-Manually deliver recent links to followers.
 
 ### Code Quality
 
@@ -139,12 +126,6 @@ Validates JSON Feed compliance.
 node scripts/validate-sitemap.js
 ```
 Validates XML sitemap.
-
-### ActivityPub Utilities
-
-- `activitypub-status.cjs` - Check status
-- `setup-activitypub.cjs` - Initialize
-- `deliver-links.cjs` - Manual delivery
 
 ### Other Utilities
 

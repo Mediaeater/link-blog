@@ -1,6 +1,6 @@
 # Link Blog
 
-> A sophisticated bookmark management system with intelligent tagging, Atom/JSON feeds, and ActivityPub integration.
+> A sophisticated bookmark management system with intelligent tagging and Atom/JSON feeds.
 
 ## Quick Start
 
@@ -24,7 +24,6 @@ Open **http://localhost:5174** and add `?admin=YourPassword` for admin access.
 - 📚 **Link Management** - Full CRUD with intelligent tag suggestions
 - 🔍 **Search & Filter** - Real-time search, tag filtering with URL parameters
 - 📡 **Syndication** - Atom Feed, JSON Feed, OPML, Digest Feed, XML Sitemap
-- 🌐 **ActivityPub** - Fediverse integration (Mastodon-compatible)
 - 🎨 **Clean UI** - Trust blue branding, human-curated tagline
 - ⚡ **Fast** - Vite-powered dev experience, optimized production builds
 - 🔐 **Privacy-First** - Whitelist bookmark import, no tracking
@@ -504,9 +503,6 @@ link-blog/
 │   ├── fetch-from-newsfeeds.cjs # Pull from newsfeeds.net
 │   ├── merge-newsfeeds.cjs      # Merge remote + local
 │   └── dev-with-save.cjs        # Dev server wrapper
-├── routes/
-│   └── activitypub.cjs          # ActivityPub endpoints
-├── services/                    # ActivityPub services
 ├── utils/                       # Digest & Atom helpers
 ├── public/
 │   ├── data/

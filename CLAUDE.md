@@ -15,7 +15,6 @@ is a bootstrap marker with no HTML page, by design). Digest pages live in `data/
 - Data loading/saving lives in `LinkBlogClean.jsx` (`loadLinks`, `saveToFile`); saves go to the local API in `server.cjs`
 - `src/utils/tagSuggestions.js` — tag suggestion algorithm
 - `scripts/` — ~40 automation scripts (feeds, digests, sitemap, newsfeeds sync, add-link)
-- `routes/` + `services/` — ActivityPub endpoints and delivery
 - `data/` — primary JSON store, digests, archive; `public/` — deployed copies + generated feeds
 - `tests/` — Vitest suite
 

@@ -6,7 +6,6 @@ const { execFile } = require('child_process');
 const execFileAsync = require('util').promisify(execFile);
 const cors = require('cors');
 const rateLimit = require('express-rate-limit');
-const activityPubRoutes = require('./routes/activitypub.cjs');
 const DigestManager = require('./utils/digest-manager.cjs');
 
 const app = express();
@@ -126,27 +125,14 @@ const apiCors = cors({
   credentials: false // Disabled unless needed
 });
 
-// Enable CORS for the Vite dev server (but not for ActivityPub endpoints)
-app.use((req, res, next) => {
-  // Skip CORS for ActivityPub endpoints
-  if (req.path.startsWith('/.well-known/') ||
-      req.path.startsWith('/actor/') ||
-      req.path.startsWith('/note/') ||
-      req.path.startsWith('/inbox')) {
-    return next();
-  }
-
-  apiCors(req, res, next);
-});
+// Enable CORS for the Vite dev server
+app.use(apiCors);
 
 // Apply rate limiting to API routes
 app.use('/api/', apiLimiter);
 
 // Reduce JSON payload limit (2MB is plenty for links)
 app.use(express.json({ limit: '2mb' }));
-
-// ActivityPub routes
-app.use(activityPubRoutes);
 
 // Overlapping saves (rapid edits, visit-count clicks) must not interleave, and
 // a crash mid-write must not leave a truncated links.json.
@@ -373,16 +359,7 @@ if (require.main === module) {
    - GET  /atom.xml       - Atom 1.0 feed (legacy subscriber URL)
    - GET  /feed.json      - JSON feed (also /data/feed.json)
 
-   ActivityPub Endpoints:
-   - GET  /.well-known/webfinger - WebFinger discovery
-   - GET  /actor/mediaeater      - Actor profile
-   - GET  /actor/mediaeater/outbox    - Published posts
-   - GET  /actor/mediaeater/followers - Followers list
-   - POST /actor/mediaeater/inbox     - Receive activities
-   - GET  /note/:id              - Individual note
-
-   🌐 Bound to ${HOST} only. Federation would need it reachable at
-      https://newsfeeds.net (API_HOST=0.0.0.0 plus a reverse proxy).
+   🌐 Bound to ${HOST} only (set API_HOST to override).
 
     `);
   });

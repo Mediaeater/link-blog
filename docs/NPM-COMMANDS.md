@@ -90,17 +90,6 @@ npm run itemlist            # Inject Schema.org ItemList JSON-LD into index.html
 
 ---
 
-## 🌐 ActivityPub (Experimental)
-
-### ActivityPub Setup
-```bash
-npm run activitypub:setup   # Setup ActivityPub integration
-npm run activitypub:status  # Check ActivityPub status
-npm run activitypub:deliver # Deliver links via ActivityPub
-```
-
----
-
 ## 🔧 Code Quality
 
 ### Linting & Formatting

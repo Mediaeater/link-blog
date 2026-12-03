@@ -94,7 +94,6 @@ async function setupEnvFile() {
 async function setupDataFiles() {
   const dataDir = path.join(projectRoot, 'data');
   const linksPath = path.join(dataDir, 'links.json');
-  const activityPubDir = path.join(dataDir, 'activitypub');
 
   log('\n📄 Setting up data files...', 'blue');
 
@@ -112,12 +111,6 @@ async function setupDataFiles() {
     };
     fs.writeFileSync(linksPath, JSON.stringify(initialData, null, 2));
     log('   Created data/links.json', 'yellow');
-  }
-
-  // Create ActivityPub directory if missing
-  if (!fs.existsSync(activityPubDir)) {
-    fs.mkdirSync(activityPubDir, { recursive: true });
-    log('   Created data/activitypub/ directory', 'yellow');
   }
 
   // Ensure public/data exists
