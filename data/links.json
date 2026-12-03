@@ -1,6 +1,37 @@
 {
   "links": [
     {
+      "id": 1796302120017,
+      "url": "https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/",
+      "source": "Why the NSA wants you to hurry (Ryan Hurst)",
+      "pullQuote": "Hurst reads the NSA’s post-quantum push as pressure on buyers and vendors of systems that run for decades: “Equipment bought today may still be running in twenty years.” His explanation for the rush: “My bet is that the urgency has a simple explanation. AI is getting better at math.” Filippo Valsorda reads the same advisory as a warning that P-256 and Curve25519 are weaker than believed. Hurst isn’t sure, but agrees on the fix: hybrid ML-KEM now, ML-DSA next, because “by the time we have an attack everyone agrees is practical, we’ll wish we’d started years earlier.”",
+      "tags": [
+        "cryptography",
+        "security",
+        "ai",
+        "nsa"
+      ],
+      "isPinned": false,
+      "timestamp": "2026-12-03T12:48:40.017Z",
+      "visits": 0
+    },
+    {
+      "id": 1796302119837,
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "source": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
+      "pullQuote": "NSA tells owners, operators and vendors of National Security Systems to “immediately accelerate the transition to post-quantum cryptography.” The trigger isn’t quantum. Frontier AI companies disclosed “recent discoveries that impact the security of some cryptographic systems currently in use,” and quantum comes second, “alongside the existing concerns.” The release names no algorithm, no lost security margin and no attack cost. The concrete ask is about procurement: firmware signatures and hardware roots of trust “may be difficult or impossible to update after acquisition.”",
+      "tags": [
+        "cryptography",
+        "security",
+        "government",
+        "nsa",
+        "quantum"
+      ],
+      "isPinned": false,
+      "timestamp": "2026-12-03T12:48:39.837Z",
+      "visits": 0
+    },
+    {
       "id": 1796230226847,
       "url": "https://niyikiza.com/posts/eves-revenge/",
       "source": "Eve's Revenge: What if AI breaks RSA? (Niki A. Niyikiza)",
@@ -12146,5 +12177,5 @@
     }
   ],
   "version": "1.1.0",
-  "lastUpdated": "2026-12-02T16:50:26.847Z"
+  "lastUpdated": "2026-12-03T12:48:40.017Z"
 }

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://newsfeeds.net/</id>
     <title>Mediaeater Digest</title>
-    <updated>2026-12-02T16:50:26.847Z</updated>
+    <updated>2026-12-03T12:48:40.017Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Mediaeater</name>
@@ -11,6 +11,20 @@
     <link rel="alternate" href="https://newsfeeds.net/"/>
     <link rel="self" href="https://newsfeeds.net/feed.atom"/>
     <subtitle>Latest links and resources</subtitle>
+    <entry>
+        <title type="html"><![CDATA[Why the NSA wants you to hurry (Ryan Hurst)]]></title>
+        <id>tag:newsfeeds.net,2026:link/1796302120017</id>
+        <link href="https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/"/>
+        <updated>2026-12-03T12:48:40.017Z</updated>
+        <summary type="html"><![CDATA[Tags: cryptography, security, ai, nsa]]></summary>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems]]></title>
+        <id>tag:newsfeeds.net,2026:link/1796302119837</id>
+        <link href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"/>
+        <updated>2026-12-03T12:48:39.837Z</updated>
+        <summary type="html"><![CDATA[Tags: cryptography, security, government, nsa, quantum]]></summary>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Eve's Revenge: What if AI breaks RSA? (Niki A. Niyikiza)]]></title>
         <id>tag:newsfeeds.net,2026:link/1796230226847</id>
