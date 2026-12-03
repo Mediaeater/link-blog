@@ -18,7 +18,7 @@ function getTopTags(digestLinks, max = 5) {
 }
 
 export default function DigestView({ digests, links, selectedTags = [], onTagClick }) {
-  // Latest digest expanded by default, older ones collapsed
+  // All digests start collapsed (30607a5); the user expands one at a time
   const [expandedId, setExpandedId] = useState(null);
 
   // Build link lookup

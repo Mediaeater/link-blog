@@ -2,7 +2,7 @@
 # No effect on GitHub Pages
 
 /feed.xml
-  Content-Type: application/rss+xml; charset=utf-8
+  Content-Type: application/atom+xml; charset=utf-8
   Cache-Control: public, max-age=3600
 
 /feed.atom
@@ -14,7 +14,11 @@
   Cache-Control: public, max-age=3600
 
 /feed-digests.xml
-  Content-Type: application/rss+xml; charset=utf-8
+  Content-Type: application/atom+xml; charset=utf-8
+  Cache-Control: public, max-age=3600
+
+/feed-digests.atom
+  Content-Type: application/atom+xml; charset=utf-8
   Cache-Control: public, max-age=3600
 
 /sitemap.xml

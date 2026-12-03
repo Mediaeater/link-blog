@@ -19,7 +19,7 @@ const generateJSONFeed = async () => {
     feed_url: `${SITE_URL}/data/feed.json`,
     description: 'Latest links and resources - mediaeater - dispute the text',
     icon: `${SITE_URL}/favicon.png`,
-    favicon: `${SITE_URL}/favicon.ico`,
+    favicon: `${SITE_URL}/favicon.png`,
     language: 'en',
     authors: [
       {
