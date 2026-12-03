@@ -84,7 +84,7 @@
     "vitest": "^5.1.1"
   },
   "allowScripts": {
-    "puppeteer@25.10.0": true
+    "puppeteer@25.18.1": true
   },
   "overrides": {
     "postcss-selector-parser": "^7.1.7",
