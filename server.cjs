@@ -4,7 +4,6 @@ const path = require('path');
 const crypto = require('crypto');
 const cors = require('cors');
 const rateLimit = require('express-rate-limit');
-const { generateFeeds } = require('./utils/feed-generator.cjs');
 const activityPubRoutes = require('./routes/activitypub.cjs');
 const DigestManager = require('./utils/digest-manager.cjs');
 
@@ -283,28 +282,28 @@ function sendWithCache(res, body, contentType, maxAge) {
   res.send(body);
 }
 
-// Atom feed endpoints. /feed.xml and /atom.xml are legacy subscriber URLs and
-// serve the same Atom document as the canonical /feed.atom.
-app.get(['/feed.atom', '/feed.xml', '/atom.xml'], async (req, res) => {
-  try {
-    const feeds = await generateFeeds();
-    sendWithCache(res, feeds.atom, 'application/atom+xml; charset=utf-8', 3600);
-  } catch (error) {
-    console.error('Error generating Atom feed:', error);
-    res.status(500).send('Error generating Atom feed');
-  }
-});
+// Feed endpoints serve the files `npm run feeds` builds, the same bytes the
+// live site deploys. (A second in-process generator used to live here; it
+// drifted from the build scripts and had stopped working.) /feed.xml and
+// /atom.xml are legacy subscriber URLs for the same Atom document.
+function serveBuiltFile(relPath, contentType, maxAge) {
+  return async (req, res) => {
+    try {
+      const content = await fs.readFile(path.join(__dirname, 'public', relPath), 'utf8');
+      sendWithCache(res, content, contentType, maxAge);
+    } catch (error) {
+      console.error(`Error serving ${relPath}:`, error);
+      res.status(500).send(`Error serving ${relPath}. Run: npm run feeds`);
+    }
+  };
+}
+
+app.get(['/feed.atom', '/feed.xml', '/atom.xml'],
+  serveBuiltFile('feed.atom', 'application/atom+xml; charset=utf-8', 3600));
 
 // /data/feed.json is the URL index.html and the build advertise
-app.get(['/feed.json', '/data/feed.json'], async (req, res) => {
-  try {
-    const feeds = await generateFeeds();
-    sendWithCache(res, feeds.json, 'application/feed+json; charset=utf-8', 3600);
-  } catch (error) {
-    console.error('Error generating JSON feed:', error);
-    res.status(500).send('Error generating JSON feed');
-  }
-});
+app.get(['/feed.json', '/data/feed.json'],
+  serveBuiltFile('data/feed.json', 'application/feed+json; charset=utf-8', 3600));
 
 // Sitemap endpoint with 24h cache
 app.get('/sitemap.xml', async (req, res) => {
