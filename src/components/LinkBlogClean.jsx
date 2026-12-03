@@ -92,10 +92,15 @@ export default function LinkBlogClean() {
         console.log('Loaded JSON data:', jsonData);
 
         // Also check localStorage (may fail in some browsers)
+        // Corrupt localStorage must not discard the valid server JSON
         const stored = safeLocalStorage.getItem(STORAGE_KEY);
         let localData = null;
         if (stored) {
-          localData = JSON.parse(stored);
+          try {
+            localData = JSON.parse(stored);
+          } catch {
+            console.warn('Ignoring unparseable localStorage data');
+          }
         }
 
         // Use the most recent data with version check warning
@@ -176,7 +181,11 @@ export default function LinkBlogClean() {
     }
 
     // Then try to save to file
-    const isProduction = !['localhost', '127.0.0.1', 'newsfeeds.net'].some(h => window.location.hostname.includes(h));
+    // Hosts where the admin edits against the local API (dev servers, and
+    // newsfeeds.net with ?admin= while `npm run api` runs). Failures there get
+    // the red banner; any other host (previews, mirrors) only logs. Every
+    // caller is admin-gated, so visitors never reach this.
+    const expectsLocalApi = ['localhost', '127.0.0.1', 'newsfeeds.net'].some(h => window.location.hostname.includes(h));
 
     try {
       const response = await fetch('http://127.0.0.1:3001/api/save-links', {
@@ -193,10 +202,11 @@ export default function LinkBlogClean() {
       setSaveError(null);
       setDataWarning(null);
       console.log(`✅ Saved ${updatedLinks.length} links to server`);
+      return true;
     } catch (error) {
       console.error('Could not save to server:', error);
 
-      if (isProduction) {
+      if (!expectsLocalApi) {
         console.log('✓ Changes saved to browser localStorage (server sync not available on static hosting)');
       } else {
         // Show persistent error banner instead of alert
@@ -206,6 +216,7 @@ export default function LinkBlogClean() {
           timestamp: new Date().toLocaleTimeString()
         });
       }
+      return false;
     }
   }, []);
 
@@ -250,9 +261,9 @@ export default function LinkBlogClean() {
 
   // Set up auto-backup interval (every 5 minutes)
   useEffect(() => {
-    // Only run auto-backup for admin users in dev mode
-    const isProduction = !['localhost', '127.0.0.1', 'newsfeeds.net'].some(h => window.location.hostname.includes(h));
-    if (isProduction) return;
+    // Only admins edit links, so only they need the backup. (The old hostname
+    // check counted newsfeeds.net as a dev host, so it ran for every visitor.)
+    if (!isAdmin) return;
 
     // Initial backup after 30 seconds
     const initialBackup = setTimeout(() => {
@@ -270,7 +281,7 @@ export default function LinkBlogClean() {
         clearInterval(autoBackupRef.current);
       }
     };
-  }, [performAutoBackup]);
+  }, [isAdmin, performAutoBackup]);
 
   // Initialize
   // Load initial data and URL parameters
@@ -561,20 +572,17 @@ export default function LinkBlogClean() {
         if (confirmImport) {
           const mergedLinks = [...links, ...validNewLinks];
 
-          try {
-            setLinks(mergedLinks);
-            await saveToFile(mergedLinks);
-
+          setLinks(mergedLinks);
+          // saveToFile never throws: it reports failure via its return value
+          // and shows the save-error banner itself.
+          if (await saveToFile(mergedLinks)) {
             const successMsg = `Successfully imported ${validNewLinks.length} links!`;
             console.log(successMsg);
             alert(successMsg);
-
-          } catch (error) {
-            console.error('❌ Failed to save imported links:', error);
-            setLinks(mergedLinks);
+          } else {
             setSaveError({
-              message: `Imported ${validNewLinks.length} links to UI, but save failed.`,
-              details: 'Check if API server is running.',
+              message: `Imported ${validNewLinks.length} links to the browser, but the server save failed.`,
+              details: 'API server not responding. Start it with: npm run dev:save',
               timestamp: new Date().toLocaleTimeString()
             });
           }
@@ -754,7 +762,7 @@ export default function LinkBlogClean() {
       )}
 
       {/* Data Warning Banner */}
-      {dataWarning && (
+      {isAdmin && dataWarning && (
         <div className="sticky top-0 z-50 bg-amber-500 text-amber-950 px-4 py-3 shadow-lg" role="alert">
           <div className="container-width flex items-center justify-between">
             <div className="flex items-center gap-3">
@@ -762,14 +770,16 @@ export default function LinkBlogClean() {
               <p className="font-medium">{dataWarning.message}</p>
             </div>
             <div className="flex items-center gap-2">
-              <button
-                onClick={() => {
-                  saveToFile(links);
-                }}
-                className="px-3 py-1 bg-amber-700 text-white rounded-sm text-sm font-medium hover:bg-amber-800"
-              >
-                Sync Now
-              </button>
+              {!dataWarning.synced && (
+                <button
+                  onClick={() => {
+                    saveToFile(links);
+                  }}
+                  className="px-3 py-1 bg-amber-700 text-white rounded-sm text-sm font-medium hover:bg-amber-800"
+                >
+                  Sync Now
+                </button>
+              )}
               <button
                 onClick={() => setDataWarning(null)}
                 className="p-1 hover:bg-amber-600 rounded-sm"
@@ -1187,12 +1197,14 @@ export default function LinkBlogClean() {
                     }}
                     onBlur={() => {
                       setTimeout(() => {
-                        // Add current input as tag if not empty
-                        const tagToAdd = currentTagInput.trim().toLowerCase();
-                        if (tagToAdd && !newLink.tags?.includes(tagToAdd)) {
-                          setNewLink({
-                            ...newLink,
-                            tags: [...(newLink.tags || []), tagToAdd],
+                        // Read the input and form state as they are now, not as they
+                        // were at blur time: a click on Add/Update/Popular in the
+                        // meantime has already reset or changed them.
+                        const tagToAdd = (tagInputRef.current?.value || '').trim().toLowerCase();
+                        if (tagToAdd) {
+                          setNewLink(prev => prev.tags?.includes(tagToAdd) ? prev : {
+                            ...prev,
+                            tags: [...(prev.tags || []), tagToAdd],
                             tagInput: ''
                           });
                         }
