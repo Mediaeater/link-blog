@@ -25,13 +25,17 @@ const dataRoot = () => process.env.LINK_BLOG_DATA_ROOT || __dirname;
 const publicLinksPath = () => path.join(dataRoot(), 'public', 'data', 'links.json');
 const dataLinksPath = () => path.join(dataRoot(), 'data', 'links.json');
 
-// Rate limiting - prevent abuse
+// Rate limiting - prevent abuse. Skipped under Vitest: the limiter's counter
+// lives in this module, which survives vi.resetModules(), so requests from
+// every test in a run would add up and start returning 429.
+const skipInTests = () => Boolean(process.env.VITEST);
 const apiLimiter = rateLimit({
   windowMs: 15 * 60 * 1000, // 15 minutes
   max: 100, // limit each IP to 100 requests per window
   message: { error: 'Too many requests, please try again later' },
   standardHeaders: true,
   legacyHeaders: false,
+  skip: skipInTests,
 });
 
 // Stricter limit for write operations
@@ -41,6 +45,7 @@ const writeLimiter = rateLimit({
   message: { error: 'Too many save requests, please slow down' },
   standardHeaders: true,
   legacyHeaders: false,
+  skip: skipInTests,
 });
 
 // Input validation helper
