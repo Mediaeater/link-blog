@@ -96,9 +96,8 @@ jobs:
     - name: Run build
       run: npm run build
 
-    - name: Check for lint issues
-      run: npm run lint || true
-      continue-on-error: true
+    - name: Lint
+      run: npm run lint
 
     # Bookmark parser test removed - uses browser-specific DOMParser not available in Node
 

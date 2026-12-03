@@ -46,9 +46,6 @@ export default defineConfig(({ mode }) => {
         'Cache-Control': 'no-store', // Ensure no stale assets
       },
       open: true, // Automatically open the browser on dev server start
-      fs: {
-        strict: false, // Allow serving files outside root
-      },
     },
     build: {
       outDir: singlefile ? 'dist-single' : 'dist',
