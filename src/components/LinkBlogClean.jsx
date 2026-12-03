@@ -23,6 +23,9 @@ const ADMIN_USER = import.meta.env.VITE_ADMIN_PASSWORD || 'YourNewPassword';
 const STORAGE_KEY = 'linkBlogData';
 const MAX_TITLE_LENGTH = 120;
 
+// Links render as <a href>, so only http(s) may be saved (the API enforces the same)
+const isHttpUrl = (url) => /^https?:\/\//i.test((url || '').trim());
+
 const SORT_OPTIONS = {
   DATE_DESC: 'date-desc',
   DATE_ASC: 'date-asc',
@@ -383,6 +386,10 @@ export default function LinkBlogClean() {
   // Add link
   const addLink = async () => {
     if (!newLink.url || !newLink.source) return;
+    if (!isHttpUrl(newLink.url)) {
+      alert('URL must start with http:// or https://');
+      return;
+    }
 
     if (newLink.source.length > MAX_TITLE_LENGTH) {
       alert(`Title must be less than ${MAX_TITLE_LENGTH} characters`);
@@ -429,6 +436,10 @@ export default function LinkBlogClean() {
   // Update link
   const updateLink = async () => {
     if (!editingLink || !isAdmin) return;
+    if (!isHttpUrl(newLink.url)) {
+      alert('URL must start with http:// or https://');
+      return;
+    }
 
     setIsSaving(true);
 

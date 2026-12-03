@@ -62,9 +62,12 @@ function main() {
 
   let hostname;
   try {
-    hostname = new URL(args.url).hostname.replace(/^www\./, '');
+    const parsed = new URL(args.url);
+    // Only http(s): anything else (javascript:, data:) lands in an <a href>
+    if (parsed.protocol !== 'http:' && parsed.protocol !== 'https:') throw new Error('protocol');
+    hostname = parsed.hostname.replace(/^www\./, '');
   } catch {
-    console.error(`❌ Invalid URL: ${args.url}`);
+    console.error(`❌ Invalid URL (must be http or https): ${args.url}`);
     process.exit(1);
   }
 

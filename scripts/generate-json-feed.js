@@ -54,7 +54,7 @@ const generateJSONFeed = async () => {
     }
 
     if (link.tags && link.tags.length > 0) {
-      htmlParts.push(`<p><strong>Tags:</strong> ${link.tags.join(', ')}</p>`);
+      htmlParts.push(`<p><strong>Tags:</strong> ${escapeHtml(link.tags.join(', '))}</p>`);
     }
 
     if (link.isPinned) {

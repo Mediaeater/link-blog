@@ -70,6 +70,11 @@ function mergeLinks(localLinks, remoteLinks) {
 
   // Then, add new links from remote that don't exist locally
   remoteLinks.forEach(remoteLink => {
+    // Remote data is external input: only http(s) URLs may reach an <a href>
+    if (!/^https?:\/\//i.test(remoteLink.url || '')) {
+      console.warn(`⚠ Skipping remote link with non-http(s) URL: ${String(remoteLink.url).slice(0, 80)}`);
+      return;
+    }
     const normalizedUrl = normalizeUrl(remoteLink.url);
 
     if (!seenUrls.has(normalizedUrl)) {

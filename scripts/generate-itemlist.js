@@ -32,7 +32,9 @@ function generate() {
   }
 
   const data = JSON.parse(fs.readFileSync(CONFIG.linksPath, 'utf8'));
+  // A missing/invalid timestamp would make toISOString() throw; skip those
   const links = (data.links || [])
+    .filter(link => !Number.isNaN(Date.parse(link.timestamp)))
     .sort((a, b) => new Date(b.timestamp) - new Date(a.timestamp))
     .slice(0, CONFIG.maxItems);
 
@@ -60,7 +62,8 @@ function generate() {
   const scriptTag = [
     CONFIG.startMarker,
     `<script type="application/ld+json">`,
-    JSON.stringify(jsonLd, null, 2),
+    // Escape "<" so a title or quote containing "</script>" can't close the tag
+    JSON.stringify(jsonLd, null, 2).replace(/</g, '\\u003c'),
     `</script>`,
     CONFIG.endMarker,
   ].join('\n');

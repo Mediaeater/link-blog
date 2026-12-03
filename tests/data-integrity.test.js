@@ -37,4 +37,13 @@ describe('links.json integrity', () => {
       expect(Array.isArray(l.tags), `link ${l.id} tags not an array`).toBe(true);
     }
   });
+
+  // Every renderer (app, digests, prerender, feeds) puts link.url in an href,
+  // and the feed/itemlist generators need a parseable timestamp.
+  test.each(copies)('%s links have http(s) urls and valid timestamps', (rel) => {
+    for (const l of loadLinks(rel)) {
+      expect(l.url, `link ${l.id} url is not http(s)`).toMatch(/^https?:\/\//i);
+      expect(Number.isNaN(Date.parse(l.timestamp)), `link ${l.id} has invalid timestamp`).toBe(false);
+    }
+  });
 });
