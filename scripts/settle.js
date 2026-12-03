@@ -118,7 +118,8 @@ function restoreLocalLinks(localByUrl) {
   const merged = [...links, ...restored].sort(
     (a, b) => new Date(b.timestamp) - new Date(a.timestamp)
   );
-  fs.writeFileSync(primaryPath, JSON.stringify({ links: merged, lastUpdated: new Date().toISOString() }, null, 2));
+  // Keep the file's other top-level fields (e.g. version)
+  fs.writeFileSync(primaryPath, JSON.stringify({ ...data, links: merged, lastUpdated: new Date().toISOString() }, null, 2));
   log(`   Preserved ${restored.length} local link(s) not yet on remote`, 'green');
 }
 
@@ -151,9 +152,14 @@ function gitPull() {
   }
 
   // Only regenerable artifacts + link data are dirty: capture local links, reset, pull, restore.
+  const LINK_FILES = ['data/links.json', 'public/data/links.json'];
   const localByUrl = new Map();
-  for (const f of ['data/links.json', 'public/data/links.json']) {
-    for (const link of readLinks(path.join(projectRoot, f))) {
+  // Raw bytes too, so a failed pull can put the files back exactly as they were
+  const snapshots = new Map();
+  for (const f of LINK_FILES) {
+    const abs = path.join(projectRoot, f);
+    try { snapshots.set(abs, fs.readFileSync(abs)); } catch { /* file absent */ }
+    for (const link of readLinks(abs)) {
       if (link && link.url) localByUrl.set(normUrl(link.url), link);
     }
   }
@@ -166,7 +172,14 @@ function gitPull() {
     return 'ok';
   }
 
-  if (ffPull()) restoreLocalLinks(localByUrl);
+  if (ffPull()) {
+    restoreLocalLinks(localByUrl);
+  } else {
+    // The pull failed after the reset: undo the reset for the link data, or
+    // links added locally but not yet committed would silently vanish.
+    for (const [abs, bytes] of snapshots) fs.writeFileSync(abs, bytes);
+    if (snapshots.size > 0) log('   Restored local links.json changes (pull did not happen)', 'yellow');
+  }
   return 'ok';
 }
 
@@ -219,7 +232,7 @@ async function syncNewsfeeds() {
   for (const remoteLink of remoteLinks) {
     const normalized = remoteLink.url.toLowerCase().replace(/\/$/, '').trim();
     const localLink = localByUrl.get(normalized);
-    if (localLink && remoteLink.visits > localLink.visits) {
+    if (localLink && (remoteLink.visits || 0) > (localLink.visits || 0)) {
       localLink.visits = remoteLink.visits;
       updatedVisits++;
     }
