@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://newsfeeds.net/</id>
     <title>Mediaeater Digest</title>
-    <updated>2026-12-03T12:48:40.017Z</updated>
+    <updated>2026-12-07T16:13:08.981Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Mediaeater</name>
@@ -11,6 +11,48 @@
     <link rel="alternate" href="https://newsfeeds.net/"/>
     <link rel="self" href="https://newsfeeds.net/feed.atom"/>
     <subtitle>Latest links and resources</subtitle>
+    <entry>
+        <title type="html"><![CDATA[Intelligence as a Resource: How exactly should we think about artificial intelligence? (Sébastien Krier)]]></title>
+        <id>tag:newsfeeds.net,2026:link/1796659988981</id>
+        <link href="https://github.com/sebkrier/intelligence-as-a-resource/blob/main/Krier_2026_Intelligence_as_a_Resource.pdf"/>
+        <updated>2026-12-07T16:13:08.981Z</updated>
+        <summary type="html"><![CDATA[Tags: ai, safety, governance, agents, paper]]></summary>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OSIRIS: open-source real-time global intelligence dashboard]]></title>
+        <id>tag:newsfeeds.net,2026:link/1796659988836</id>
+        <link href="https://osirisai.live/"/>
+        <updated>2026-12-07T16:13:08.836Z</updated>
+        <summary type="html"><![CDATA[Tags: surveillance, open-source, palantir, tool, maps]]></summary>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[NSA, NIST, and post-quantum cryptography: Announcing my second lawsuit against the U.S. government (Daniel J. Bernstein, 2022)]]></title>
+        <id>tag:newsfeeds.net,2026:link/1796659988686</id>
+        <link href="https://blog.cr.yp.to/20220805-nsa.html"/>
+        <updated>2026-12-07T16:13:08.686Z</updated>
+        <summary type="html"><![CDATA[Tags: cryptography, nsa, quantum, government, standards]]></summary>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Literary World Is in Denial About AI (Stephen Marche, WSJ)]]></title>
+        <id>tag:newsfeeds.net,2026:link/1796659988538</id>
+        <link href="https://www.wsj.com/arts-culture/books/the-literary-world-is-in-denial-about-ai-28dc0870"/>
+        <updated>2026-12-07T16:13:08.538Z</updated>
+        <summary type="html"><![CDATA[Tags: books, publishing, authorship, ai, ai-backlash]]></summary>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GLUMLOT video, via TheJPEGGallery (@thepropgallery) on X]]></title>
+        <id>tag:newsfeeds.net,2026:link/1796659988395</id>
+        <link href="https://x.com/thepropgallery/status/2128939498113511517"/>
+        <updated>2026-12-07T16:13:08.395Z</updated>
+        <summary type="html"><![CDATA[Tags: video, art, artists]]></summary>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Local models are good enough now (Alec Potluri)]]></title>
+        <id>tag:newsfeeds.net,2026:link/1796659988248</id>
+        <link href="https://www.potluria.com/blog/local-models-are-good-enough-now"/>
+        <updated>2026-12-07T16:13:08.248Z</updated>
+        <summary type="html"><![CDATA[Tags: llm, local, open-weights, models, hardware]]></summary>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Why the NSA wants you to hurry (Ryan Hurst)]]></title>
         <id>tag:newsfeeds.net,2026:link/1796302120017</id>
