@@ -15,6 +15,124 @@
   ],
   "items": [
     {
+      "id": "1796659988981",
+      "url": "https://github.com/sebkrier/intelligence-as-a-resource/blob/main/Krier_2026_Intelligence_as_a_Resource.pdf",
+      "title": "Intelligence as a Resource: How exactly should we think about artificial intelligence? (Sébastien Krier)",
+      "date_published": "2026-12-07T16:13:08.981Z",
+      "tags": [
+        "ai",
+        "safety",
+        "governance",
+        "agents",
+        "paper"
+      ],
+      "content_text": "Krier, of Google DeepMind, argues that AI should be treated as \"a resource to be harnessed rather than a separate species to co-habit or compete with.\" Building on Drexler's Comprehensive AI Services, he describes modern AI as modular, task-bounded services that are controlled through segmentation and iterative engineering rather than by \"solving\" alignment. It is a 33-page working paper that invites criticism, and the press has read it as a rebuttal of doomerism.",
+      "summary": "Krier, of Google DeepMind, argues that AI should be treated as \"a resource to be harnessed rather than a separate species to co-habit or compete with....",
+      "content_html": "<blockquote>Krier, of Google DeepMind, argues that AI should be treated as &quot;a resource to be harnessed rather than a separate species to co-habit or compete with.&quot; Building on Drexler&#039;s Comprehensive AI Services, he describes modern AI as modular, task-bounded services that are controlled through segmentation and iterative engineering rather than by &quot;solving&quot; alignment. It is a 33-page working paper that invites criticism, and the press has read it as a rebuttal of doomerism.</blockquote>\n<p><strong>Tags:</strong> ai, safety, governance, agents, paper</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
+      "id": "1796659988836",
+      "url": "https://osirisai.live/",
+      "title": "OSIRIS: open-source real-time global intelligence dashboard",
+      "date_published": "2026-12-07T16:13:08.836Z",
+      "tags": [
+        "surveillance",
+        "open-source",
+        "palantir",
+        "tool",
+        "maps"
+      ],
+      "content_text": "It bills itself as an open-source \"Palantir alternative,\" but it is an aggregator of public feeds: OpenSky flights, DOT traffic cameras, USGS, NASA FIRMS, GDELT and OpenSanctions, plus in-browser recon tools. The README admits its conflict-zone layer is a \"list kept by hand, not a live measurement.\" The repo's description ends in what looks like a pump.fun token address, and the README's demo link points to a different domain than this one.",
+      "summary": "It bills itself as an open-source \"Palantir alternative,\" but it is an aggregator of public feeds: OpenSky flights, DOT traffic cameras, USGS, NASA FI...",
+      "content_html": "<blockquote>It bills itself as an open-source &quot;Palantir alternative,&quot; but it is an aggregator of public feeds: OpenSky flights, DOT traffic cameras, USGS, NASA FIRMS, GDELT and OpenSanctions, plus in-browser recon tools. The README admits its conflict-zone layer is a &quot;list kept by hand, not a live measurement.&quot; The repo&#039;s description ends in what looks like a pump.fun token address, and the README&#039;s demo link points to a different domain than this one.</blockquote>\n<p><strong>Tags:</strong> surveillance, open-source, palantir, tool, maps</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
+      "id": "1796659988686",
+      "url": "https://blog.cr.yp.to/20220805-nsa.html",
+      "title": "NSA, NIST, and post-quantum cryptography: Announcing my second lawsuit against the U.S. government (Daniel J. Bernstein, 2022)",
+      "date_published": "2026-12-07T16:13:08.686Z",
+      "tags": [
+        "cryptography",
+        "nsa",
+        "quantum",
+        "government",
+        "standards"
+      ],
+      "content_text": "Bernstein sued in August 2022 after NIST failed to answer his FOIA requests for its communications with NSA about the post-quantum standardization project. His precedent is DSA, an NSA design whose origin stayed hidden until a FOIA suit forced it out. Records released later showed NSA staff outnumbering NIST staff on the non-public pqc@nist.gov team in 2016.",
+      "summary": "Bernstein sued in August 2022 after NIST failed to answer his FOIA requests for its communications with NSA about the post-quantum standardization pro...",
+      "content_html": "<blockquote>Bernstein sued in August 2022 after NIST failed to answer his FOIA requests for its communications with NSA about the post-quantum standardization project. His precedent is DSA, an NSA design whose origin stayed hidden until a FOIA suit forced it out. Records released later showed NSA staff outnumbering NIST staff on the non-public pqc@nist.gov team in 2016.</blockquote>\n<p><strong>Tags:</strong> cryptography, nsa, quantum, government, standards</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
+      "id": "1796659988538",
+      "url": "https://www.wsj.com/arts-culture/books/the-literary-world-is-in-denial-about-ai-28dc0870",
+      "title": "The Literary World Is in Denial About AI (Stephen Marche, WSJ)",
+      "date_published": "2026-12-07T16:13:08.538Z",
+      "tags": [
+        "books",
+        "publishing",
+        "authorship",
+        "ai",
+        "ai-backlash"
+      ],
+      "content_text": "Marche, who built Death of an Author from LLM prompts in 2023, argues that the problem is unreflective AI use, not AI use, and that literary venues stopped welcoming disclosed AI work once ChatGPT arrived. He wants a firm line between generated and human writing: \"A generative text box is not a novel.\" Publisher Brooke Warner rejects the claim that publishing is in denial, and Ted Chiang's position is that generators leave too little room for choice to make art.",
+      "summary": "Marche, who built Death of an Author from LLM prompts in 2023, argues that the problem is unreflective AI use, not AI use, and that literary venues st...",
+      "content_html": "<blockquote>Marche, who built Death of an Author from LLM prompts in 2023, argues that the problem is unreflective AI use, not AI use, and that literary venues stopped welcoming disclosed AI work once ChatGPT arrived. He wants a firm line between generated and human writing: &quot;A generative text box is not a novel.&quot; Publisher Brooke Warner rejects the claim that publishing is in denial, and Ted Chiang&#039;s position is that generators leave too little room for choice to make art.</blockquote>\n<p><strong>Tags:</strong> books, publishing, authorship, ai, ai-backlash</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
+      "id": "1796659988395",
+      "url": "https://x.com/thepropgallery/status/2128939498113511517",
+      "title": "GLUMLOT video, via TheJPEGGallery (@thepropgallery) on X",
+      "date_published": "2026-12-07T16:13:08.395Z",
+      "tags": [
+        "video",
+        "art",
+        "artists"
+      ],
+      "content_text": "\"If you want to experience LSD and not actually take it then just watch this video.\" The video is by GLUMLOT (@glumlot_). One reply, citing two decades of experience, says it looks nothing like acid.",
+      "summary": "\"If you want to experience LSD and not actually take it then just watch this video.\" The video is by GLUMLOT (@glumlot_). One reply, citing two decade...",
+      "content_html": "<blockquote>&quot;If you want to experience LSD and not actually take it then just watch this video.&quot; The video is by GLUMLOT (@glumlot_). One reply, citing two decades of experience, says it looks nothing like acid.</blockquote>\n<p><strong>Tags:</strong> video, art, artists</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
+      "id": "1796659988248",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "title": "Local models are good enough now (Alec Potluri)",
+      "date_published": "2026-12-07T16:13:08.248Z",
+      "tags": [
+        "llm",
+        "local",
+        "open-weights",
+        "models",
+        "hardware"
+      ],
+      "content_text": "Potluri says Qwen3.8-27B and Inkling 2 Mini now carry most of his workload on a single 24GB GPU with 200K tokens of context, and he has cancelled his Claude subscription. He frames it as insurance against price hikes or losing hosted access. InfoWorld's counterpoint is that memory is the real constraint and frontier cloud models stay irreplaceable.",
+      "summary": "Potluri says Qwen3.8-27B and Inkling 2 Mini now carry most of his workload on a single 24GB GPU with 200K tokens of context, and he has cancelled his ...",
+      "content_html": "<blockquote>Potluri says Qwen3.8-27B and Inkling 2 Mini now carry most of his workload on a single 24GB GPU with 200K tokens of context, and he has cancelled his Claude subscription. He frames it as insurance against price hikes or losing hosted access. InfoWorld&#039;s counterpoint is that memory is the real constraint and frontier cloud models stay irreplaceable.</blockquote>\n<p><strong>Tags:</strong> llm, local, open-weights, models, hardware</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
       "id": "1796302120017",
       "url": "https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/",
       "title": "Why the NSA wants you to hurry (Ryan Hurst)",

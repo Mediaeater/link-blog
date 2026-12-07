@@ -1,6 +1,100 @@
 {
   "links": [
     {
+      "id": 1796659988981,
+      "url": "https://github.com/sebkrier/intelligence-as-a-resource/blob/main/Krier_2026_Intelligence_as_a_Resource.pdf",
+      "source": "Intelligence as a Resource: How exactly should we think about artificial intelligence? (Sébastien Krier)",
+      "pullQuote": "Krier, of Google DeepMind, argues that AI should be treated as \"a resource to be harnessed rather than a separate species to co-habit or compete with.\" Building on Drexler's Comprehensive AI Services, he describes modern AI as modular, task-bounded services that are controlled through segmentation and iterative engineering rather than by \"solving\" alignment. It is a 33-page working paper that invites criticism, and the press has read it as a rebuttal of doomerism.",
+      "tags": [
+        "ai",
+        "safety",
+        "governance",
+        "agents",
+        "paper"
+      ],
+      "isPinned": false,
+      "timestamp": "2026-12-07T16:13:08.981Z",
+      "visits": 0
+    },
+    {
+      "id": 1796659988836,
+      "url": "https://osirisai.live/",
+      "source": "OSIRIS: open-source real-time global intelligence dashboard",
+      "pullQuote": "It bills itself as an open-source \"Palantir alternative,\" but it is an aggregator of public feeds: OpenSky flights, DOT traffic cameras, USGS, NASA FIRMS, GDELT and OpenSanctions, plus in-browser recon tools. The README admits its conflict-zone layer is a \"list kept by hand, not a live measurement.\" The repo's description ends in what looks like a pump.fun token address, and the README's demo link points to a different domain than this one.",
+      "tags": [
+        "surveillance",
+        "open-source",
+        "palantir",
+        "tool",
+        "maps"
+      ],
+      "isPinned": false,
+      "timestamp": "2026-12-07T16:13:08.836Z",
+      "visits": 0
+    },
+    {
+      "id": 1796659988686,
+      "url": "https://blog.cr.yp.to/20220805-nsa.html",
+      "source": "NSA, NIST, and post-quantum cryptography: Announcing my second lawsuit against the U.S. government (Daniel J. Bernstein, 2022)",
+      "pullQuote": "Bernstein sued in August 2022 after NIST failed to answer his FOIA requests for its communications with NSA about the post-quantum standardization project. His precedent is DSA, an NSA design whose origin stayed hidden until a FOIA suit forced it out. Records released later showed NSA staff outnumbering NIST staff on the non-public pqc@nist.gov team in 2016.",
+      "tags": [
+        "cryptography",
+        "nsa",
+        "quantum",
+        "government",
+        "standards"
+      ],
+      "isPinned": false,
+      "timestamp": "2026-12-07T16:13:08.686Z",
+      "visits": 0
+    },
+    {
+      "id": 1796659988538,
+      "url": "https://www.wsj.com/arts-culture/books/the-literary-world-is-in-denial-about-ai-28dc0870",
+      "source": "The Literary World Is in Denial About AI (Stephen Marche, WSJ)",
+      "pullQuote": "Marche, who built Death of an Author from LLM prompts in 2023, argues that the problem is unreflective AI use, not AI use, and that literary venues stopped welcoming disclosed AI work once ChatGPT arrived. He wants a firm line between generated and human writing: \"A generative text box is not a novel.\" Publisher Brooke Warner rejects the claim that publishing is in denial, and Ted Chiang's position is that generators leave too little room for choice to make art.",
+      "tags": [
+        "books",
+        "publishing",
+        "authorship",
+        "ai",
+        "ai-backlash"
+      ],
+      "isPinned": false,
+      "timestamp": "2026-12-07T16:13:08.538Z",
+      "visits": 0
+    },
+    {
+      "id": 1796659988395,
+      "url": "https://x.com/thepropgallery/status/2128939498113511517",
+      "source": "GLUMLOT video, via TheJPEGGallery (@thepropgallery) on X",
+      "pullQuote": "\"If you want to experience LSD and not actually take it then just watch this video.\" The video is by GLUMLOT (@glumlot_). One reply, citing two decades of experience, says it looks nothing like acid.",
+      "tags": [
+        "video",
+        "art",
+        "artists"
+      ],
+      "isPinned": false,
+      "timestamp": "2026-12-07T16:13:08.395Z",
+      "visits": 0
+    },
+    {
+      "id": 1796659988248,
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "source": "Local models are good enough now (Alec Potluri)",
+      "pullQuote": "Potluri says Qwen3.8-27B and Inkling 2 Mini now carry most of his workload on a single 24GB GPU with 200K tokens of context, and he has cancelled his Claude subscription. He frames it as insurance against price hikes or losing hosted access. InfoWorld's counterpoint is that memory is the real constraint and frontier cloud models stay irreplaceable.",
+      "tags": [
+        "llm",
+        "local",
+        "open-weights",
+        "models",
+        "hardware"
+      ],
+      "isPinned": false,
+      "timestamp": "2026-12-07T16:13:08.248Z",
+      "visits": 0
+    },
+    {
       "id": 1796302120017,
       "url": "https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/",
       "source": "Why the NSA wants you to hurry (Ryan Hurst)",
@@ -12177,5 +12271,5 @@
     }
   ],
   "version": "1.1.0",
-  "lastUpdated": "2026-12-03T12:48:40.017Z"
+  "lastUpdated": "2026-12-07T16:13:08.981Z"
 }
