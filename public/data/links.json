@@ -1,6 +1,22 @@
 {
   "links": [
     {
+      "id": 1796677422737,
+      "url": "https://www.militarystrategymagazine.com/exclusives/strategy-and-ai-part-i-when-intelligence-is-no-longer-scarce/",
+      "source": "Strategy and AI, Part I: When Intelligence Is No Longer Scarce (M.L.R. Smith, Military Strategy Magazine)",
+      "pullQuote": "\"Strategic failure may arise from solving the wrong problem rather than failing to solve the one presented.\" Smith argues that AI makes analysis cheap and leaves judgement as the scarce part, with Iraq in 2003 as the case of brilliant planning serving a flawed frame: \"AI may enable bad strategy to be planned with unprecedented brilliance.\" He does not reserve judgement for people either: \"The necessity of judgement, however, establishes no permanent human monopoly over its exercise.\"",
+      "tags": [
+        "ai",
+        "intelligence",
+        "strategy",
+        "thinking",
+        "government"
+      ],
+      "isPinned": false,
+      "timestamp": "2026-12-07T21:03:42.737Z",
+      "visits": 0
+    },
+    {
       "id": 1796660163953,
       "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
       "source": "The Flattening of Culture Enters the A.I. Era (Kyle Chayka, The New Yorker)",
@@ -12287,5 +12303,5 @@
     }
   ],
   "version": "1.1.0",
-  "lastUpdated": "2026-12-07T16:16:03.953Z"
+  "lastUpdated": "2026-12-07T21:03:42.737Z"
 }
