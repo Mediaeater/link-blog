@@ -15,6 +15,26 @@
   ],
   "items": [
     {
+      "id": "1796660163953",
+      "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+      "title": "The Flattening of Culture Enters the A.I. Era (Kyle Chayka, The New Yorker)",
+      "date_published": "2026-12-07T16:16:03.953Z",
+      "tags": [
+        "culture",
+        "ai",
+        "internet",
+        "media",
+        "socialmedia"
+      ],
+      "content_text": "Chayka extends his Filterworld argument from algorithmic feeds to generative AI. The dek frames 2026 as a year of longing for non-generic experience, which online life frustrates by steering people into \"cultural cul-de-sacs.\"",
+      "summary": "Chayka extends his Filterworld argument from algorithmic feeds to generative AI. The dek frames 2026 as a year of longing for non-generic experience, ...",
+      "content_html": "<blockquote>Chayka extends his Filterworld argument from algorithmic feeds to generative AI. The dek frames 2026 as a year of longing for non-generic experience, which online life frustrates by steering people into &quot;cultural cul-de-sacs.&quot;</blockquote>\n<p><strong>Tags:</strong> culture, ai, internet, media, socialmedia</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
       "id": "1796659988981",
       "url": "https://github.com/sebkrier/intelligence-as-a-resource/blob/main/Krier_2026_Intelligence_as_a_Resource.pdf",
       "title": "Intelligence as a Resource: How exactly should we think about artificial intelligence? (Sébastien Krier)",
