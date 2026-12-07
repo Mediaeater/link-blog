@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://newsfeeds.net/</id>
     <title>Mediaeater Digest</title>
-    <updated>2026-12-07T16:16:03.953Z</updated>
+    <updated>2026-12-07T21:03:42.737Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Mediaeater</name>
@@ -11,6 +11,13 @@
     <link rel="alternate" href="https://newsfeeds.net/"/>
     <link rel="self" href="https://newsfeeds.net/feed.atom"/>
     <subtitle>Latest links and resources</subtitle>
+    <entry>
+        <title type="html"><![CDATA[Strategy and AI, Part I: When Intelligence Is No Longer Scarce (M.L.R. Smith, Military Strategy Magazine)]]></title>
+        <id>tag:newsfeeds.net,2026:link/1796677422737</id>
+        <link href="https://www.militarystrategymagazine.com/exclusives/strategy-and-ai-part-i-when-intelligence-is-no-longer-scarce/"/>
+        <updated>2026-12-07T21:03:42.737Z</updated>
+        <summary type="html"><![CDATA[Tags: ai, intelligence, strategy, thinking, government]]></summary>
+    </entry>
     <entry>
         <title type="html"><![CDATA[The Flattening of Culture Enters the A.I. Era (Kyle Chayka, The New Yorker)]]></title>
         <id>tag:newsfeeds.net,2026:link/1796660163953</id>
