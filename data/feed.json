@@ -15,6 +15,45 @@
   ],
   "items": [
     {
+      "id": "1797163409977",
+      "url": "https://cloud-lab-lovis.vercel.app/?experience=tide&cinema=1",
+      "title": "Cloud Lab · Volumetric skies",
+      "date_published": "2026-12-13T12:03:29.977Z",
+      "tags": [
+        "art",
+        "code",
+        "open-source",
+        "webgl",
+        "science"
+      ],
+      "content_text": "Lovis Odin's real-time volumetric cloud renderer for WebGL 2 pairs \"eight cloud families × seven lighting rigs\" with no build step and no runtime dependencies. This link opens the sunset fly-through in cinema mode. The README is candid about the shortcuts: multiple scattering is \"approximated by successive orders,\" and motion uses a time-varying coordinate field \"with no fluid solver.\" It cites the 1941 Henyey-Greenstein phase function the shader is built on.",
+      "summary": "Lovis Odin's real-time volumetric cloud renderer for WebGL 2 pairs \"eight cloud families × seven lighting rigs\" with no build step and no runtime depe...",
+      "content_html": "<blockquote>Lovis Odin&#039;s real-time volumetric cloud renderer for WebGL 2 pairs &quot;eight cloud families × seven lighting rigs&quot; with no build step and no runtime dependencies. This link opens the sunset fly-through in cinema mode. The README is candid about the shortcuts: multiple scattering is &quot;approximated by successive orders,&quot; and motion uses a time-varying coordinate field &quot;with no fluid solver.&quot; It cites the 1941 Henyey-Greenstein phase function the shader is built on.</blockquote>\n<p><strong>Tags:</strong> art, code, open-source, webgl, science</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
+      "id": "1797163409819",
+      "url": "https://www.simeonbarclay.co.uk/",
+      "title": "Simeon Barclay",
+      "date_published": "2026-12-13T12:03:29.819Z",
+      "tags": [
+        "art",
+        "artists",
+        "exhibition",
+        "photography"
+      ],
+      "content_text": "The site of the Huddersfield-born artist (b. 1975, \"lives and works in West Yorkshire\") gives almost nothing away. The homepage is a single zoomed-in image you scroll around inside, cycling through a dozen pictures that include the M62 under construction at Ainley Top. Navigation is four unlabeled glyphs: * © ∑ @. The CV behind ∑ runs from Art Now at Tate Britain (2017) to \"The Ruin\" at the Hepworth Wakefield and the ICA, and every line of it is struck through.",
+      "summary": "The site of the Huddersfield-born artist (b. 1975, \"lives and works in West Yorkshire\") gives almost nothing away. The homepage is a single zoomed-in ...",
+      "content_html": "<blockquote>The site of the Huddersfield-born artist (b. 1975, &quot;lives and works in West Yorkshire&quot;) gives almost nothing away. The homepage is a single zoomed-in image you scroll around inside, cycling through a dozen pictures that include the M62 under construction at Ainley Top. Navigation is four unlabeled glyphs: * © ∑ @. The CV behind ∑ runs from Art Now at Tate Britain (2017) to &quot;The Ruin&quot; at the Hepworth Wakefield and the ICA, and every line of it is struck through.</blockquote>\n<p><strong>Tags:</strong> art, artists, exhibition, photography</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
       "id": "1796677422737",
       "url": "https://www.militarystrategymagazine.com/exclusives/strategy-and-ai-part-i-when-intelligence-is-no-longer-scarce/",
       "title": "Strategy and AI, Part I: When Intelligence Is No Longer Scarce (M.L.R. Smith, Military Strategy Magazine)",
