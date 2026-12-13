@@ -1,6 +1,22 @@
 {
   "links": [
     {
+      "id": 1797167978591,
+      "url": "https://thehill.com/homenews/administration/6276743-trump-copyright-office-control-ai-infringement/",
+      "source": "Shutdown bill gives Trump control of U.S. Copyright Office",
+      "pullQuote": "A bipartisan bill to avert a government shutdown passed late Friday handed over control of the U.S. Copyright Office to the executive branch, putting the agency in the hands of President Trump as opposed to the Library of Congress.\n\nA Republican-backed resolution to allow the president to appoint the register of copyright was tucked into a continuing resolution (CR) to fund the government. Once the president signs the legislation, he will have the power to nominate the register of copyrights — who then appoints the office’s employees — for Senate approval.",
+      "tags": [
+        "copyright",
+        "ai",
+        "legislation",
+        "government",
+        "congress"
+      ],
+      "isPinned": false,
+      "timestamp": "2026-12-13T13:19:38.591Z",
+      "visits": 0
+    },
+    {
       "id": 1797163409977,
       "url": "https://cloud-lab-lovis.vercel.app/?experience=tide&cinema=1",
       "source": "Cloud Lab · Volumetric skies",
@@ -12335,5 +12351,5 @@
     }
   ],
   "version": "1.1.0",
-  "lastUpdated": "2026-12-13T12:03:29.977Z"
+  "lastUpdated": "2026-12-13T13:19:38.591Z"
 }
