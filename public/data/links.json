@@ -1,6 +1,37 @@
 {
   "links": [
     {
+      "id": 1797163409977,
+      "url": "https://cloud-lab-lovis.vercel.app/?experience=tide&cinema=1",
+      "source": "Cloud Lab · Volumetric skies",
+      "pullQuote": "Lovis Odin's real-time volumetric cloud renderer for WebGL 2 pairs \"eight cloud families × seven lighting rigs\" with no build step and no runtime dependencies. This link opens the sunset fly-through in cinema mode. The README is candid about the shortcuts: multiple scattering is \"approximated by successive orders,\" and motion uses a time-varying coordinate field \"with no fluid solver.\" It cites the 1941 Henyey-Greenstein phase function the shader is built on.",
+      "tags": [
+        "art",
+        "code",
+        "open-source",
+        "webgl",
+        "science"
+      ],
+      "isPinned": false,
+      "timestamp": "2026-12-13T12:03:29.977Z",
+      "visits": 0
+    },
+    {
+      "id": 1797163409819,
+      "url": "https://www.simeonbarclay.co.uk/",
+      "source": "Simeon Barclay",
+      "pullQuote": "The site of the Huddersfield-born artist (b. 1975, \"lives and works in West Yorkshire\") gives almost nothing away. The homepage is a single zoomed-in image you scroll around inside, cycling through a dozen pictures that include the M62 under construction at Ainley Top. Navigation is four unlabeled glyphs: * © ∑ @. The CV behind ∑ runs from Art Now at Tate Britain (2017) to \"The Ruin\" at the Hepworth Wakefield and the ICA, and every line of it is struck through.",
+      "tags": [
+        "art",
+        "artists",
+        "exhibition",
+        "photography"
+      ],
+      "isPinned": false,
+      "timestamp": "2026-12-13T12:03:29.819Z",
+      "visits": 0
+    },
+    {
       "id": 1796677422737,
       "url": "https://www.militarystrategymagazine.com/exclusives/strategy-and-ai-part-i-when-intelligence-is-no-longer-scarce/",
       "source": "Strategy and AI, Part I: When Intelligence Is No Longer Scarce (M.L.R. Smith, Military Strategy Magazine)",
@@ -12303,5 +12334,5 @@
     }
   ],
   "version": "1.1.0",
-  "lastUpdated": "2026-12-07T21:03:42.737Z"
+  "lastUpdated": "2026-12-13T12:03:29.977Z"
 }

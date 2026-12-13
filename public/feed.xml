@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://newsfeeds.net/</id>
     <title>Mediaeater Digest</title>
-    <updated>2026-12-07T21:03:42.737Z</updated>
+    <updated>2026-12-13T12:03:29.977Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Mediaeater</name>
@@ -11,6 +11,20 @@
     <link rel="alternate" href="https://newsfeeds.net/"/>
     <link rel="self" href="https://newsfeeds.net/feed.atom"/>
     <subtitle>Latest links and resources</subtitle>
+    <entry>
+        <title type="html"><![CDATA[Cloud Lab · Volumetric skies]]></title>
+        <id>tag:newsfeeds.net,2026:link/1797163409977</id>
+        <link href="https://cloud-lab-lovis.vercel.app/?experience=tide&amp;cinema=1"/>
+        <updated>2026-12-13T12:03:29.977Z</updated>
+        <summary type="html"><![CDATA[Tags: art, code, open-source, webgl, science]]></summary>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Simeon Barclay]]></title>
+        <id>tag:newsfeeds.net,2026:link/1797163409819</id>
+        <link href="https://www.simeonbarclay.co.uk/"/>
+        <updated>2026-12-13T12:03:29.819Z</updated>
+        <summary type="html"><![CDATA[Tags: art, artists, exhibition, photography]]></summary>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Strategy and AI, Part I: When Intelligence Is No Longer Scarce (M.L.R. Smith, Military Strategy Magazine)]]></title>
         <id>tag:newsfeeds.net,2026:link/1796677422737</id>
