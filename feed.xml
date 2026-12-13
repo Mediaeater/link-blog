@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://newsfeeds.net/</id>
     <title>Mediaeater Digest</title>
-    <updated>2026-12-13T12:03:29.977Z</updated>
+    <updated>2026-12-13T13:19:38.591Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Mediaeater</name>
@@ -11,6 +11,13 @@
     <link rel="alternate" href="https://newsfeeds.net/"/>
     <link rel="self" href="https://newsfeeds.net/feed.atom"/>
     <subtitle>Latest links and resources</subtitle>
+    <entry>
+        <title type="html"><![CDATA[Shutdown bill gives Trump control of U.S. Copyright Office]]></title>
+        <id>tag:newsfeeds.net,2026:link/1797167978591</id>
+        <link href="https://thehill.com/homenews/administration/6276743-trump-copyright-office-control-ai-infringement/"/>
+        <updated>2026-12-13T13:19:38.591Z</updated>
+        <summary type="html"><![CDATA[Tags: copyright, ai, legislation, government, congress]]></summary>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Cloud Lab · Volumetric skies]]></title>
         <id>tag:newsfeeds.net,2026:link/1797163409977</id>
