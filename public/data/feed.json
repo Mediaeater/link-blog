@@ -15,6 +15,26 @@
   ],
   "items": [
     {
+      "id": "1797248913220",
+      "url": "https://humanrights.berkeley.edu/publications/an-international-analysis-of-the-human-rights-impacts-of-large-language-models/",
+      "title": "An International Analysis of the Human Rights Impacts of Large Language Models (UC Berkeley Human Rights Center)",
+      "date_published": "2026-12-14T11:48:33.220Z",
+      "tags": [
+        "llm",
+        "harms",
+        "rights",
+        "report",
+        "policy"
+      ],
+      "content_text": "To effectively mitigate the human rights risks posed by LLMs, different actors must jointly implement measures. Key recommendations include establishing clear remediation processes to identify, assign responsibility for, and remedy harms; requiring comprehensive human rights risk assessments across the AI lifecycle; and creating regulations that target specific high-risk use cases rather than banning LLMs altogether. We also recommend diversifying datasets to better represent global communities, designing refusal mechanisms and response tones based on the severity of human rights risks, and developing profession-specific LLMs to address field-specific challenges. Finally, LLM developers and deployers as well as industry groups and policymakers should collectively support the development of users’ AI literacy.",
+      "summary": "To effectively mitigate the human rights risks posed by LLMs, different actors must jointly implement measures. Key recommendations include establishi...",
+      "content_html": "<blockquote>To effectively mitigate the human rights risks posed by LLMs, different actors must jointly implement measures. Key recommendations include establishing clear remediation processes to identify, assign responsibility for, and remedy harms; requiring comprehensive human rights risk assessments across the AI lifecycle; and creating regulations that target specific high-risk use cases rather than banning LLMs altogether. We also recommend diversifying datasets to better represent global communities, designing refusal mechanisms and response tones based on the severity of human rights risks, and developing profession-specific LLMs to address field-specific challenges. Finally, LLM developers and deployers as well as industry groups and policymakers should collectively support the development of users’ AI literacy.</blockquote>\n<p><strong>Tags:</strong> llm, harms, rights, report, policy</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
       "id": "1797167978591",
       "url": "https://thehill.com/homenews/administration/6276743-trump-copyright-office-control-ai-infringement/",
       "title": "Shutdown bill gives Trump control of U.S. Copyright Office",

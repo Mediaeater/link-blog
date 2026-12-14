@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://newsfeeds.net/</id>
     <title>Mediaeater Digest</title>
-    <updated>2026-12-13T13:19:38.591Z</updated>
+    <updated>2026-12-14T11:48:33.220Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Mediaeater</name>
@@ -11,6 +11,13 @@
     <link rel="alternate" href="https://newsfeeds.net/"/>
     <link rel="self" href="https://newsfeeds.net/feed.atom"/>
     <subtitle>Latest links and resources</subtitle>
+    <entry>
+        <title type="html"><![CDATA[An International Analysis of the Human Rights Impacts of Large Language Models (UC Berkeley Human Rights Center)]]></title>
+        <id>tag:newsfeeds.net,2026:link/1797248913220</id>
+        <link href="https://humanrights.berkeley.edu/publications/an-international-analysis-of-the-human-rights-impacts-of-large-language-models/"/>
+        <updated>2026-12-14T11:48:33.220Z</updated>
+        <summary type="html"><![CDATA[Tags: llm, harms, rights, report, policy]]></summary>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Shutdown bill gives Trump control of U.S. Copyright Office]]></title>
         <id>tag:newsfeeds.net,2026:link/1797167978591</id>

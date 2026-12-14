@@ -1,6 +1,22 @@
 {
   "links": [
     {
+      "id": 1797248913220,
+      "url": "https://humanrights.berkeley.edu/publications/an-international-analysis-of-the-human-rights-impacts-of-large-language-models/",
+      "source": "An International Analysis of the Human Rights Impacts of Large Language Models (UC Berkeley Human Rights Center)",
+      "pullQuote": "To effectively mitigate the human rights risks posed by LLMs, different actors must jointly implement measures. Key recommendations include establishing clear remediation processes to identify, assign responsibility for, and remedy harms; requiring comprehensive human rights risk assessments across the AI lifecycle; and creating regulations that target specific high-risk use cases rather than banning LLMs altogether. We also recommend diversifying datasets to better represent global communities, designing refusal mechanisms and response tones based on the severity of human rights risks, and developing profession-specific LLMs to address field-specific challenges. Finally, LLM developers and deployers as well as industry groups and policymakers should collectively support the development of users’ AI literacy.",
+      "tags": [
+        "llm",
+        "harms",
+        "rights",
+        "report",
+        "policy"
+      ],
+      "isPinned": false,
+      "timestamp": "2026-12-14T11:48:33.220Z",
+      "visits": 0
+    },
+    {
       "id": 1797167978591,
       "url": "https://thehill.com/homenews/administration/6276743-trump-copyright-office-control-ai-infringement/",
       "source": "Shutdown bill gives Trump control of U.S. Copyright Office",
@@ -12351,5 +12367,5 @@
     }
   ],
   "version": "1.1.0",
-  "lastUpdated": "2026-12-13T13:19:38.591Z"
+  "lastUpdated": "2026-12-14T11:48:33.220Z"
 }
