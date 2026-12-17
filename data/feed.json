@@ -15,6 +15,45 @@
   ],
   "items": [
     {
+      "id": "1797510777747",
+      "url": "https://www.ams.org/publicoutreach/feature-column/fc-2016-10",
+      "title": "Surface Topology in Bach Canons, I: The Möbius Strip (Tony Phillips, AMS Feature Column)",
+      "date_published": "2026-12-17T12:32:57.747Z",
+      "tags": [
+        "music",
+        "mathematics",
+        "geometry",
+        "patterns"
+      ],
+      "content_text": "\"Any periodic text with glide-reflection symmetry can be encoded on a Möbius strip.\" Phillips shows that two of the 14 canons (BWV 1087) found in 1974 in Bach's own copy of the Goldberg Variations qualify: \"their steady states can be read from Möbius strips.\" He also debunks the popular Crab Canon video, which he says \"really has nothing to do with a Möbius strip\" because its score ends up on both sides, making it \"really written on the connected double cover of the Möbius strip, i.e. a cylinder.\"",
+      "summary": "\"Any periodic text with glide-reflection symmetry can be encoded on a Möbius strip.\" Phillips shows that two of the 14 canons (BWV 1087) found in 1974...",
+      "content_html": "<blockquote>&quot;Any periodic text with glide-reflection symmetry can be encoded on a Möbius strip.&quot; Phillips shows that two of the 14 canons (BWV 1087) found in 1974 in Bach&#039;s own copy of the Goldberg Variations qualify: &quot;their steady states can be read from Möbius strips.&quot; He also debunks the popular Crab Canon video, which he says &quot;really has nothing to do with a Möbius strip&quot; because its score ends up on both sides, making it &quot;really written on the connected double cover of the Möbius strip, i.e. a cylinder.&quot;</blockquote>\n<p><strong>Tags:</strong> music, mathematics, geometry, patterns</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
+      "id": "1797248913220",
+      "url": "https://humanrights.berkeley.edu/publications/an-international-analysis-of-the-human-rights-impacts-of-large-language-models/",
+      "title": "An International Analysis of the Human Rights Impacts of Large Language Models (UC Berkeley Human Rights Center)",
+      "date_published": "2026-12-14T11:48:33.220Z",
+      "tags": [
+        "llm",
+        "harms",
+        "rights",
+        "report",
+        "policy"
+      ],
+      "content_text": "To effectively mitigate the human rights risks posed by LLMs, different actors must jointly implement measures. Key recommendations include establishing clear remediation processes to identify, assign responsibility for, and remedy harms; requiring comprehensive human rights risk assessments across the AI lifecycle; and creating regulations that target specific high-risk use cases rather than banning LLMs altogether. We also recommend diversifying datasets to better represent global communities, designing refusal mechanisms and response tones based on the severity of human rights risks, and developing profession-specific LLMs to address field-specific challenges. Finally, LLM developers and deployers as well as industry groups and policymakers should collectively support the development of users’ AI literacy.",
+      "summary": "To effectively mitigate the human rights risks posed by LLMs, different actors must jointly implement measures. Key recommendations include establishi...",
+      "content_html": "<blockquote>To effectively mitigate the human rights risks posed by LLMs, different actors must jointly implement measures. Key recommendations include establishing clear remediation processes to identify, assign responsibility for, and remedy harms; requiring comprehensive human rights risk assessments across the AI lifecycle; and creating regulations that target specific high-risk use cases rather than banning LLMs altogether. We also recommend diversifying datasets to better represent global communities, designing refusal mechanisms and response tones based on the severity of human rights risks, and developing profession-specific LLMs to address field-specific challenges. Finally, LLM developers and deployers as well as industry groups and policymakers should collectively support the development of users’ AI literacy.</blockquote>\n<p><strong>Tags:</strong> llm, harms, rights, report, policy</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
       "id": "1797167978591",
       "url": "https://thehill.com/homenews/administration/6276743-trump-copyright-office-control-ai-infringement/",
       "title": "Shutdown bill gives Trump control of U.S. Copyright Office",
