@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://newsfeeds.net/</id>
     <title>Mediaeater Digest</title>
-    <updated>2026-12-17T12:32:57.747Z</updated>
+    <updated>2026-12-17T13:26:24.833Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Mediaeater</name>
@@ -11,6 +11,20 @@
     <link rel="alternate" href="https://newsfeeds.net/"/>
     <link rel="self" href="https://newsfeeds.net/feed.atom"/>
     <subtitle>Latest links and resources</subtitle>
+    <entry>
+        <title type="html"><![CDATA[Benedict Evans: Presentations]]></title>
+        <id>tag:newsfeeds.net,2026:link/1797513984833</id>
+        <link href="https://www.ben-evans.com/presentations"/>
+        <updated>2026-12-17T13:26:24.833Z</updated>
+        <summary type="html"><![CDATA[Tags: ai, technology, business, trends]]></summary>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI and Cybersecurity: Five Questions Policymakers Must Grapple With (Stanford HAI)]]></title>
+        <id>tag:newsfeeds.net,2026:link/1797511871366</id>
+        <link href="https://hai.stanford.edu/news/ai-and-cybersecurity-five-questions-policymakers-must-grapple-with"/>
+        <updated>2026-12-17T12:51:11.366Z</updated>
+        <summary type="html"><![CDATA[Tags: ai, security, policy, authorship, open-weights]]></summary>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Surface Topology in Bach Canons, I: The Möbius Strip (Tony Phillips, AMS Feature Column)]]></title>
         <id>tag:newsfeeds.net,2026:link/1797510777747</id>

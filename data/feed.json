@@ -15,6 +15,45 @@
   ],
   "items": [
     {
+      "id": "1797513984833",
+      "url": "https://www.ben-evans.com/presentations",
+      "title": "Benedict Evans: Presentations",
+      "date_published": "2026-12-17T13:26:24.833Z",
+      "tags": [
+        "ai",
+        "technology",
+        "business",
+        "trends"
+      ],
+      "content_text": "Benedict Evans's twice-yearly decks on \"macro and strategic trends in the tech industry,\" free as PDFs and going back to 2013. Read in order, the titles tell their own story: three editions of \"Mobile is Eating the World,\" then four editions of \"AI eats the world\" from 2024 through spring 2026. The newest, given at Slush in November 2026, is \"AI Questions.\" After four editions announcing that AI eats the world, the latest title is a question.",
+      "summary": "Benedict Evans's twice-yearly decks on \"macro and strategic trends in the tech industry,\" free as PDFs and going back to 2013. Read in order, the titl...",
+      "content_html": "<blockquote>Benedict Evans&#039;s twice-yearly decks on &quot;macro and strategic trends in the tech industry,&quot; free as PDFs and going back to 2013. Read in order, the titles tell their own story: three editions of &quot;Mobile is Eating the World,&quot; then four editions of &quot;AI eats the world&quot; from 2024 through spring 2026. The newest, given at Slush in November 2026, is &quot;AI Questions.&quot; After four editions announcing that AI eats the world, the latest title is a question.</blockquote>\n<p><strong>Tags:</strong> ai, technology, business, trends</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
+      "id": "1797511871366",
+      "url": "https://hai.stanford.edu/news/ai-and-cybersecurity-five-questions-policymakers-must-grapple-with",
+      "title": "AI and Cybersecurity: Five Questions Policymakers Must Grapple With (Stanford HAI)",
+      "date_published": "2026-12-17T12:51:11.366Z",
+      "tags": [
+        "ai",
+        "security",
+        "policy",
+        "authorship",
+        "open-weights"
+      ],
+      "content_text": "Stanford HAI collects comments from ten of its own experts on AI-driven attacks, open versus closed models, and policy. The most concrete advice comes from Zakir Durumeric: \"Every tool useful in security has both defensive and offensive uses,\" so \"we should be exceedingly wary of trying to criminalize the tools,\" while labs should owe disclosure: \"When you learn that your model attacked somebody else, you should disclose that.\" The buried detail sits in italics at the very bottom: \"This story was written with assistance from GPT-6.2 Sol.\" An AI institute's piece on AI policy was co-written by an AI model, and it says so only in the last line.",
+      "summary": "Stanford HAI collects comments from ten of its own experts on AI-driven attacks, open versus closed models, and policy. The most concrete advice comes...",
+      "content_html": "<blockquote>Stanford HAI collects comments from ten of its own experts on AI-driven attacks, open versus closed models, and policy. The most concrete advice comes from Zakir Durumeric: &quot;Every tool useful in security has both defensive and offensive uses,&quot; so &quot;we should be exceedingly wary of trying to criminalize the tools,&quot; while labs should owe disclosure: &quot;When you learn that your model attacked somebody else, you should disclose that.&quot; The buried detail sits in italics at the very bottom: &quot;This story was written with assistance from GPT-6.2 Sol.&quot; An AI institute&#039;s piece on AI policy was co-written by an AI model, and it says so only in the last line.</blockquote>\n<p><strong>Tags:</strong> ai, security, policy, authorship, open-weights</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
       "id": "1797510777747",
       "url": "https://www.ams.org/publicoutreach/feature-column/fc-2016-10",
       "title": "Surface Topology in Bach Canons, I: The Möbius Strip (Tony Phillips, AMS Feature Column)",
