@@ -70,16 +70,12 @@
     "globals": "^17.15.0",
     "postcss": "^8.5.32",
     "prettier": "^3.10.2",
-    "puppeteer": "^25.18.1",
     "serve": "^14.2.8",
     "supertest": "^7.3.2",
     "tailwindcss": "^4.3.5",
     "vite": "^8.4.0",
     "vite-plugin-singlefile": "^2.3.4",
     "vitest": "^5.1.2"
-  },
-  "allowScripts": {
-    "puppeteer@25.18.1": true
   },
   "overrides": {
     "postcss-selector-parser": "^7.1.7",

@@ -93,12 +93,6 @@ node scripts/sync-from-browser.cjs
 ```
 Manually sync localStorage to JSON files.
 
-#### `fetch-and-save.js`
-```bash
-node scripts/fetch-and-save.js
-```
-Automated sync using Puppeteer (headless browser).
-
 #### `sync-links.js`
 ```bash
 node scripts/sync-links.js
