@@ -1,6 +1,38 @@
 {
   "links": [
     {
+      "id": 1797625767633,
+      "url": "https://google.github.io/GNM/",
+      "source": "GNM: Generative aNthropometric Model (Google)",
+      "pullQuote": "An open-source (Apache 2.0) 3D model of the human head, released under Google's GitHub organization and pitched as \"the blueprint for digital humans.\" The project page gives no numbers, but the GNM Head technical report does: scans of about 5,000 people, a 17,821-vertex mesh covering face, eyeballs, teeth and tongue, and a mean scan-fitting error of 0.748 mm against 0.971 mm for FLAME, the standard academic head model. The page promises \"only consented or synthetic data\" and says \"predicted parameters are not uniquely identifying,\" but the paper describes its 22-camera capture rig without any consent statement.",
+      "tags": [
+        "ai",
+        "open-source",
+        "google",
+        "research",
+        "privacy"
+      ],
+      "isPinned": false,
+      "timestamp": "2026-12-18T20:29:27.633Z",
+      "visits": 0
+    },
+    {
+      "id": 1797624608760,
+      "url": "https://documents.pclob.gov/prod/Documents/OversightReport/e83599d0-9e21-434a-b129-2d9e10843a7a/PCLOB%202026%20Review%20of%20the%20E.O.%2014086%20Redress%20Mechanism.pdf",
+      "source": "First Annual Review of the E.O. 14086 Signals Intelligence Redress Mechanism (PCLOB staff report)",
+      "pullQuote": "The redress mechanism behind the EU's July 2023 adequacy decision for U.S. data transfers received three complaints in three years. PCLOB staff \"certifies that the redress mechanism ... is processing complaints consistent with the Executive Order\" based on \"the only qualifying complaint whose review became final.\" That complaint, filed through Austria's data protection authority, took a year and got the stock reply that the review \"either did not identify any covered violation or I ... issued a determination requiring appropriate remediation.\" The safeguards and compliance findings are classified, and the report, listing a single Board member, \"has not been voted on or approved by a quorate Board.\"",
+      "tags": [
+        "surveillance",
+        "privacy",
+        "intelligence",
+        "eu",
+        "government"
+      ],
+      "isPinned": false,
+      "timestamp": "2026-12-18T20:10:08.760Z",
+      "visits": 0
+    },
+    {
       "id": 1797513984833,
       "url": "https://www.ben-evans.com/presentations",
       "source": "Benedict Evans: Presentations",
@@ -12413,5 +12445,5 @@
     }
   ],
   "version": "1.1.0",
-  "lastUpdated": "2026-12-17T13:26:24.833Z"
+  "lastUpdated": "2026-12-18T20:29:27.633Z"
 }
