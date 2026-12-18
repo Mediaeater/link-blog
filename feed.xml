@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://newsfeeds.net/</id>
     <title>Mediaeater Digest</title>
-    <updated>2026-12-17T13:26:24.833Z</updated>
+    <updated>2026-12-18T20:29:27.633Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Mediaeater</name>
@@ -11,6 +11,20 @@
     <link rel="alternate" href="https://newsfeeds.net/"/>
     <link rel="self" href="https://newsfeeds.net/feed.atom"/>
     <subtitle>Latest links and resources</subtitle>
+    <entry>
+        <title type="html"><![CDATA[GNM: Generative aNthropometric Model (Google)]]></title>
+        <id>tag:newsfeeds.net,2026:link/1797625767633</id>
+        <link href="https://google.github.io/GNM/"/>
+        <updated>2026-12-18T20:29:27.633Z</updated>
+        <summary type="html"><![CDATA[Tags: ai, open-source, google, research, privacy]]></summary>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[First Annual Review of the E.O. 14086 Signals Intelligence Redress Mechanism (PCLOB staff report)]]></title>
+        <id>tag:newsfeeds.net,2026:link/1797624608760</id>
+        <link href="https://documents.pclob.gov/prod/Documents/OversightReport/e83599d0-9e21-434a-b129-2d9e10843a7a/PCLOB%202026%20Review%20of%20the%20E.O.%2014086%20Redress%20Mechanism.pdf"/>
+        <updated>2026-12-18T20:10:08.760Z</updated>
+        <summary type="html"><![CDATA[Tags: surveillance, privacy, intelligence, eu, government]]></summary>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Benedict Evans: Presentations]]></title>
         <id>tag:newsfeeds.net,2026:link/1797513984833</id>
