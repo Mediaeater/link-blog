@@ -15,6 +15,25 @@
   ],
   "items": [
     {
+      "id": "1797767616673",
+      "url": "https://muse.jhu.edu/pub/1/article/1010131",
+      "title": "The Ideological Totalism of AI Eschatology (Elke Schwarz, Theory & Event)",
+      "date_published": "2026-12-20T11:53:36.673Z",
+      "tags": [
+        "ai",
+        "agi",
+        "ethics",
+        "longtermism"
+      ],
+      "content_text": "Elke Schwarz argues that AI hype and AI doom are one \"contemporary variant of techno-eschatology,\" held up by \"a mathematical scaffolding in the form of probabilistic reasoning.\" Longtermism, \"with its leveraging of expected value theory, furnishes a moral mandate to prepare for the advent of Artificial General Intelligence in the name of distant future humans astronomical in number.\" The result is \"a comprehensive ideological totalism, drawing stakeholders and bystanders alike into an architecture of closure that sutures shut the future.\"",
+      "summary": "Elke Schwarz argues that AI hype and AI doom are one \"contemporary variant of techno-eschatology,\" held up by \"a mathematical scaffolding in the form ...",
+      "content_html": "<blockquote>Elke Schwarz argues that AI hype and AI doom are one &quot;contemporary variant of techno-eschatology,&quot; held up by &quot;a mathematical scaffolding in the form of probabilistic reasoning.&quot; Longtermism, &quot;with its leveraging of expected value theory, furnishes a moral mandate to prepare for the advent of Artificial General Intelligence in the name of distant future humans astronomical in number.&quot; The result is &quot;a comprehensive ideological totalism, drawing stakeholders and bystanders alike into an architecture of closure that sutures shut the future.&quot;</blockquote>\n<p><strong>Tags:</strong> ai, agi, ethics, longtermism</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
       "id": "1797767205058",
       "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
       "title": "Why Europe's Search Data Sharing Mandate Puts Users' Privacy at Risk (Google Research)",
