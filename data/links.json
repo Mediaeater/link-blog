@@ -1,6 +1,21 @@
 {
   "links": [
     {
+      "id": 1797767616673,
+      "url": "https://muse.jhu.edu/pub/1/article/1010131",
+      "source": "The Ideological Totalism of AI Eschatology (Elke Schwarz, Theory & Event)",
+      "pullQuote": "Elke Schwarz argues that AI hype and AI doom are one \"contemporary variant of techno-eschatology,\" held up by \"a mathematical scaffolding in the form of probabilistic reasoning.\" Longtermism, \"with its leveraging of expected value theory, furnishes a moral mandate to prepare for the advent of Artificial General Intelligence in the name of distant future humans astronomical in number.\" The result is \"a comprehensive ideological totalism, drawing stakeholders and bystanders alike into an architecture of closure that sutures shut the future.\"",
+      "tags": [
+        "ai",
+        "agi",
+        "ethics",
+        "longtermism"
+      ],
+      "isPinned": false,
+      "timestamp": "2026-12-20T11:53:36.673Z",
+      "visits": 0
+    },
+    {
       "id": 1797767205058,
       "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
       "source": "Why Europe's Search Data Sharing Mandate Puts Users' Privacy at Risk (Google Research)",
@@ -12461,5 +12476,5 @@
     }
   ],
   "version": "1.1.0",
-  "lastUpdated": "2026-12-20T11:46:45.058Z"
+  "lastUpdated": "2026-12-20T11:53:36.673Z"
 }

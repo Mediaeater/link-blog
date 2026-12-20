@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://newsfeeds.net/</id>
     <title>Mediaeater Digest</title>
-    <updated>2026-12-20T11:46:45.058Z</updated>
+    <updated>2026-12-20T11:53:36.673Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Mediaeater</name>
@@ -11,6 +11,13 @@
     <link rel="alternate" href="https://newsfeeds.net/"/>
     <link rel="self" href="https://newsfeeds.net/feed.atom"/>
     <subtitle>Latest links and resources</subtitle>
+    <entry>
+        <title type="html"><![CDATA[The Ideological Totalism of AI Eschatology (Elke Schwarz, Theory & Event)]]></title>
+        <id>tag:newsfeeds.net,2026:link/1797767616673</id>
+        <link href="https://muse.jhu.edu/pub/1/article/1010131"/>
+        <updated>2026-12-20T11:53:36.673Z</updated>
+        <summary type="html"><![CDATA[Tags: ai, agi, ethics, longtermism]]></summary>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Why Europe's Search Data Sharing Mandate Puts Users' Privacy at Risk (Google Research)]]></title>
         <id>tag:newsfeeds.net,2026:link/1797767205058</id>
