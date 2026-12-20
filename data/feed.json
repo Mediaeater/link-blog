@@ -15,6 +15,26 @@
   ],
   "items": [
     {
+      "id": "1797767205058",
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+      "title": "Why Europe's Search Data Sharing Mandate Puts Users' Privacy at Risk (Google Research)",
+      "date_published": "2026-12-20T11:46:45.058Z",
+      "tags": [
+        "google",
+        "privacy",
+        "eu",
+        "regulation",
+        "search"
+      ],
+      "content_text": "Google Research says the European Commission's anonymization rules for DMA search-data sharing \"force a huge volume of personal information to be released word for word\": over 2.8 billion distinct queries with detected personal information in 30 days, and an AI model that located 79% of local searches in Ireland to within a median 2.9 km. You know it's bad when Google is the one calling it out, though it's the pot calling the kettle black. The post never mentions Google's stake in not handing its search data to rivals, says nothing about how Google itself keeps those same logs, and offers instead: \"At Google, we have decades of experience safely handling these queries.\" Most of its figures measure what is exposed or linkable, not confirmed re-identifications.",
+      "summary": "Google Research says the European Commission's anonymization rules for DMA search-data sharing \"force a huge volume of personal information to be rele...",
+      "content_html": "<blockquote>Google Research says the European Commission&#039;s anonymization rules for DMA search-data sharing &quot;force a huge volume of personal information to be released word for word&quot;: over 2.8 billion distinct queries with detected personal information in 30 days, and an AI model that located 79% of local searches in Ireland to within a median 2.9 km. You know it&#039;s bad when Google is the one calling it out, though it&#039;s the pot calling the kettle black. The post never mentions Google&#039;s stake in not handing its search data to rivals, says nothing about how Google itself keeps those same logs, and offers instead: &quot;At Google, we have decades of experience safely handling these queries.&quot; Most of its figures measure what is exposed or linkable, not confirmed re-identifications.</blockquote>\n<p><strong>Tags:</strong> google, privacy, eu, regulation, search</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
       "id": "1797625767633",
       "url": "https://google.github.io/GNM/",
       "title": "GNM: Generative aNthropometric Model (Google)",

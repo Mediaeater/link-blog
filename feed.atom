@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://newsfeeds.net/</id>
     <title>Mediaeater Digest</title>
-    <updated>2026-12-18T20:29:27.633Z</updated>
+    <updated>2026-12-20T11:46:45.058Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Mediaeater</name>
@@ -11,6 +11,13 @@
     <link rel="alternate" href="https://newsfeeds.net/"/>
     <link rel="self" href="https://newsfeeds.net/feed.atom"/>
     <subtitle>Latest links and resources</subtitle>
+    <entry>
+        <title type="html"><![CDATA[Why Europe's Search Data Sharing Mandate Puts Users' Privacy at Risk (Google Research)]]></title>
+        <id>tag:newsfeeds.net,2026:link/1797767205058</id>
+        <link href="https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/"/>
+        <updated>2026-12-20T11:46:45.058Z</updated>
+        <summary type="html"><![CDATA[Tags: google, privacy, eu, regulation, search]]></summary>
+    </entry>
     <entry>
         <title type="html"><![CDATA[GNM: Generative aNthropometric Model (Google)]]></title>
         <id>tag:newsfeeds.net,2026:link/1797625767633</id>

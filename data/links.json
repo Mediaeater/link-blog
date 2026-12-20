@@ -1,6 +1,22 @@
 {
   "links": [
     {
+      "id": 1797767205058,
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+      "source": "Why Europe's Search Data Sharing Mandate Puts Users' Privacy at Risk (Google Research)",
+      "pullQuote": "Google Research says the European Commission's anonymization rules for DMA search-data sharing \"force a huge volume of personal information to be released word for word\": over 2.8 billion distinct queries with detected personal information in 30 days, and an AI model that located 79% of local searches in Ireland to within a median 2.9 km. You know it's bad when Google is the one calling it out, though it's the pot calling the kettle black. The post never mentions Google's stake in not handing its search data to rivals, says nothing about how Google itself keeps those same logs, and offers instead: \"At Google, we have decades of experience safely handling these queries.\" Most of its figures measure what is exposed or linkable, not confirmed re-identifications.",
+      "tags": [
+        "google",
+        "privacy",
+        "eu",
+        "regulation",
+        "search"
+      ],
+      "isPinned": false,
+      "timestamp": "2026-12-20T11:46:45.058Z",
+      "visits": 0
+    },
+    {
       "id": 1797625767633,
       "url": "https://google.github.io/GNM/",
       "source": "GNM: Generative aNthropometric Model (Google)",
@@ -12445,5 +12461,5 @@
     }
   ],
   "version": "1.1.0",
-  "lastUpdated": "2026-12-18T20:29:27.633Z"
+  "lastUpdated": "2026-12-20T11:46:45.058Z"
 }
