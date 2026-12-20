@@ -1,6 +1,22 @@
 {
   "links": [
     {
+      "id": 1797803349430,
+      "url": "https://singularity-index.org/",
+      "source": "Singularity Index: What Changed After ChatGPT?",
+      "pullQuote": "Will DePue's open-source dashboard tracks 140 live charts. They run from GitHub pushes, arXiv submissions and CVEs to translation jobs, FDA approvals and Waymo rides, each compared before and after ChatGPT's launch, with a \"hockey sticks\" ranking of the sharpest rises and falls. Only 21 of those metrics feed the headline index. The project names its own limits: \"The shape alone cannot tell us what caused the change,\" and \"A flat trend alone cannot rule out an AI effect.\" It shows timing, not cause. The most useful part may be the \"What stayed flat?\" section.",
+      "tags": [
+        "ai",
+        "chatgpt",
+        "dataviz",
+        "data",
+        "workforce"
+      ],
+      "isPinned": false,
+      "timestamp": "2026-12-20T21:49:09.430Z",
+      "visits": 0
+    },
+    {
       "id": 1797771303395,
       "url": "https://github.com/the-shop/mitnc",
       "source": "MITNC-1.0: an MIT license that excludes Anthropic",
@@ -12492,5 +12508,5 @@
     }
   ],
   "version": "1.1.0",
-  "lastUpdated": "2026-12-20T12:55:03.395Z"
+  "lastUpdated": "2026-12-20T21:49:09.430Z"
 }

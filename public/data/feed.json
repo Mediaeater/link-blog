@@ -15,6 +15,26 @@
   ],
   "items": [
     {
+      "id": "1797803349430",
+      "url": "https://singularity-index.org/",
+      "title": "Singularity Index: What Changed After ChatGPT?",
+      "date_published": "2026-12-20T21:49:09.430Z",
+      "tags": [
+        "ai",
+        "chatgpt",
+        "dataviz",
+        "data",
+        "workforce"
+      ],
+      "content_text": "Will DePue's open-source dashboard tracks 140 live charts. They run from GitHub pushes, arXiv submissions and CVEs to translation jobs, FDA approvals and Waymo rides, each compared before and after ChatGPT's launch, with a \"hockey sticks\" ranking of the sharpest rises and falls. Only 21 of those metrics feed the headline index. The project names its own limits: \"The shape alone cannot tell us what caused the change,\" and \"A flat trend alone cannot rule out an AI effect.\" It shows timing, not cause. The most useful part may be the \"What stayed flat?\" section.",
+      "summary": "Will DePue's open-source dashboard tracks 140 live charts. They run from GitHub pushes, arXiv submissions and CVEs to translation jobs, FDA approvals ...",
+      "content_html": "<blockquote>Will DePue&#039;s open-source dashboard tracks 140 live charts. They run from GitHub pushes, arXiv submissions and CVEs to translation jobs, FDA approvals and Waymo rides, each compared before and after ChatGPT&#039;s launch, with a &quot;hockey sticks&quot; ranking of the sharpest rises and falls. Only 21 of those metrics feed the headline index. The project names its own limits: &quot;The shape alone cannot tell us what caused the change,&quot; and &quot;A flat trend alone cannot rule out an AI effect.&quot; It shows timing, not cause. The most useful part may be the &quot;What stayed flat?&quot; section.</blockquote>\n<p><strong>Tags:</strong> ai, chatgpt, dataviz, data, workforce</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
       "id": "1797771303395",
       "url": "https://github.com/the-shop/mitnc",
       "title": "MITNC-1.0: an MIT license that excludes Anthropic",
