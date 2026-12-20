@@ -1,6 +1,22 @@
 {
   "links": [
     {
+      "id": 1797771303395,
+      "url": "https://github.com/the-shop/mitnc",
+      "source": "MITNC-1.0: an MIT license that excludes Anthropic",
+      "pullQuote": "A one-commit repo with ~7.6k stars: \"Permissive MIT-style terms for everyone — except Anthropic, PBC.\" The authors frame it as protest, arguing builders shouldn't \"donate code, research, benchmarks, or prose to a lab that restricts public AI R&D while keeping its own internal research models unrestricted.\" The README admits the catch itself: a license that singles out one organization fails the Open Source Definition, so MITNC is \"source-available,\" not open source. Still untested: whether excluding a single party holds up in court, or reaches training on public code at all.",
+      "tags": [
+        "anthropic",
+        "open-source",
+        "legal",
+        "ai-backlash",
+        "training"
+      ],
+      "isPinned": false,
+      "timestamp": "2026-12-20T12:55:03.395Z",
+      "visits": 0
+    },
+    {
       "id": 1797767616673,
       "url": "https://muse.jhu.edu/pub/1/article/1010131",
       "source": "The Ideological Totalism of AI Eschatology (Elke Schwarz, Theory & Event)",
@@ -12476,5 +12492,5 @@
     }
   ],
   "version": "1.1.0",
-  "lastUpdated": "2026-12-20T11:53:36.673Z"
+  "lastUpdated": "2026-12-20T12:55:03.395Z"
 }
