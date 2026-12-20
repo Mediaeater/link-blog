@@ -15,6 +15,26 @@
   ],
   "items": [
     {
+      "id": "1797771303395",
+      "url": "https://github.com/the-shop/mitnc",
+      "title": "MITNC-1.0: an MIT license that excludes Anthropic",
+      "date_published": "2026-12-20T12:55:03.395Z",
+      "tags": [
+        "anthropic",
+        "open-source",
+        "legal",
+        "ai-backlash",
+        "training"
+      ],
+      "content_text": "A one-commit repo with ~7.6k stars: \"Permissive MIT-style terms for everyone — except Anthropic, PBC.\" The authors frame it as protest, arguing builders shouldn't \"donate code, research, benchmarks, or prose to a lab that restricts public AI R&D while keeping its own internal research models unrestricted.\" The README admits the catch itself: a license that singles out one organization fails the Open Source Definition, so MITNC is \"source-available,\" not open source. Still untested: whether excluding a single party holds up in court, or reaches training on public code at all.",
+      "summary": "A one-commit repo with ~7.6k stars: \"Permissive MIT-style terms for everyone — except Anthropic, PBC.\" The authors frame it as protest, arguing builde...",
+      "content_html": "<blockquote>A one-commit repo with ~7.6k stars: &quot;Permissive MIT-style terms for everyone — except Anthropic, PBC.&quot; The authors frame it as protest, arguing builders shouldn&#039;t &quot;donate code, research, benchmarks, or prose to a lab that restricts public AI R&amp;D while keeping its own internal research models unrestricted.&quot; The README admits the catch itself: a license that singles out one organization fails the Open Source Definition, so MITNC is &quot;source-available,&quot; not open source. Still untested: whether excluding a single party holds up in court, or reaches training on public code at all.</blockquote>\n<p><strong>Tags:</strong> anthropic, open-source, legal, ai-backlash, training</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
       "id": "1797767616673",
       "url": "https://muse.jhu.edu/pub/1/article/1010131",
       "title": "The Ideological Totalism of AI Eschatology (Elke Schwarz, Theory & Event)",
