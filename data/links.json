@@ -1,6 +1,22 @@
 {
   "links": [
     {
+      "id": 1797908850338,
+      "url": "https://law-and-economy.law.columbia.edu/content/legal-risks-posed-ai-agents-accessing-bank-accounts",
+      "source": "The Legal Risks Posed by AI Agents Accessing Bank Accounts",
+      "pullQuote": "AI agents are logging into bank accounts with consumers' own credentials, \"to access online bank accounts as if they are consumers.\" Brian Shearer argues that \"whether or not an AI agent is 'authorized' by the consumer is far from the only legal issue.\" \"Banks are also liable for 'errors' under the Electronic Fund Transfer Act (EFTA), even if authorized,\" and \"AI companies that give financial advice are now 'financial institutions' with their own compliance obligations.\" The bank may pay first, but the AI company could end up holding the loss.",
+      "tags": [
+        "ai",
+        "agents",
+        "financial",
+        "legal",
+        "regulation"
+      ],
+      "isPinned": false,
+      "timestamp": "2026-12-22T03:07:30.338Z",
+      "visits": 0
+    },
+    {
       "id": 1797803349430,
       "url": "https://singularity-index.org/",
       "source": "Singularity Index: What Changed After ChatGPT?",
@@ -12508,5 +12524,5 @@
     }
   ],
   "version": "1.1.0",
-  "lastUpdated": "2026-12-20T21:49:09.430Z"
+  "lastUpdated": "2026-12-22T03:07:30.338Z"
 }

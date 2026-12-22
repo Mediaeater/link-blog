@@ -15,6 +15,26 @@
   ],
   "items": [
     {
+      "id": "1797908850338",
+      "url": "https://law-and-economy.law.columbia.edu/content/legal-risks-posed-ai-agents-accessing-bank-accounts",
+      "title": "The Legal Risks Posed by AI Agents Accessing Bank Accounts",
+      "date_published": "2026-12-22T03:07:30.338Z",
+      "tags": [
+        "ai",
+        "agents",
+        "financial",
+        "legal",
+        "regulation"
+      ],
+      "content_text": "AI agents are logging into bank accounts with consumers' own credentials, \"to access online bank accounts as if they are consumers.\" Brian Shearer argues that \"whether or not an AI agent is 'authorized' by the consumer is far from the only legal issue.\" \"Banks are also liable for 'errors' under the Electronic Fund Transfer Act (EFTA), even if authorized,\" and \"AI companies that give financial advice are now 'financial institutions' with their own compliance obligations.\" The bank may pay first, but the AI company could end up holding the loss.",
+      "summary": "AI agents are logging into bank accounts with consumers' own credentials, \"to access online bank accounts as if they are consumers.\" Brian Shearer arg...",
+      "content_html": "<blockquote>AI agents are logging into bank accounts with consumers&#039; own credentials, &quot;to access online bank accounts as if they are consumers.&quot; Brian Shearer argues that &quot;whether or not an AI agent is &#039;authorized&#039; by the consumer is far from the only legal issue.&quot; &quot;Banks are also liable for &#039;errors&#039; under the Electronic Fund Transfer Act (EFTA), even if authorized,&quot; and &quot;AI companies that give financial advice are now &#039;financial institutions&#039; with their own compliance obligations.&quot; The bank may pay first, but the AI company could end up holding the loss.</blockquote>\n<p><strong>Tags:</strong> ai, agents, financial, legal, regulation</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
       "id": "1797803349430",
       "url": "https://singularity-index.org/",
       "title": "Singularity Index: What Changed After ChatGPT?",
