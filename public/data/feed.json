@@ -15,6 +15,26 @@
   ],
   "items": [
     {
+      "id": "1797969868644",
+      "url": "https://www.hewa.is/articles/2026/12/21/chinese-cyber-espionage-operation-targeted-us-journalists.html",
+      "title": "Chinese Cyber-Espionage Operation Targeted U.S. Journalists (Hewa Network)",
+      "date_published": "2026-12-22T20:04:28.644Z",
+      "tags": [
+        "opsec",
+        "journalism",
+        "cn",
+        "intelligence",
+        "security"
+      ],
+      "content_text": "Whoever hijacked The Intercept's Signal tip line spent months answering its sources, until Hewa reporters posed as a US intelligence whistleblower and ran a five-month sting back at them. The operators hid behind Japanese proxies but left their devices on Simplified Chinese and UTC+8, would \"only engage with our reporters between Monday and Friday during normal office hours in China,\" and sent a crew to collect a GPS-bugged hard drive from a London park in front of hidden cameras. Hewa calls the operation \"sophisticated\" while documenting the opposite, and concedes that \"firm attribution of a cyberattack is rarely possible\": the China link rests on circumstantial tells, and the account is Hewa's alone.",
+      "summary": "Whoever hijacked The Intercept's Signal tip line spent months answering its sources, until Hewa reporters posed as a US intelligence whistleblower and...",
+      "content_html": "<blockquote>Whoever hijacked The Intercept&#039;s Signal tip line spent months answering its sources, until Hewa reporters posed as a US intelligence whistleblower and ran a five-month sting back at them. The operators hid behind Japanese proxies but left their devices on Simplified Chinese and UTC+8, would &quot;only engage with our reporters between Monday and Friday during normal office hours in China,&quot; and sent a crew to collect a GPS-bugged hard drive from a London park in front of hidden cameras. Hewa calls the operation &quot;sophisticated&quot; while documenting the opposite, and concedes that &quot;firm attribution of a cyberattack is rarely possible&quot;: the China link rests on circumstantial tells, and the account is Hewa&#039;s alone.</blockquote>\n<p><strong>Tags:</strong> opsec, journalism, cn, intelligence, security</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
       "id": "1797908850338",
       "url": "https://law-and-economy.law.columbia.edu/content/legal-risks-posed-ai-agents-accessing-bank-accounts",
       "title": "The Legal Risks Posed by AI Agents Accessing Bank Accounts",
