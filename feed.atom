@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://newsfeeds.net/</id>
     <title>Mediaeater Digest</title>
-    <updated>2026-12-20T21:49:09.430Z</updated>
+    <updated>2026-12-22T03:07:30.338Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Mediaeater</name>
@@ -11,6 +11,13 @@
     <link rel="alternate" href="https://newsfeeds.net/"/>
     <link rel="self" href="https://newsfeeds.net/feed.atom"/>
     <subtitle>Latest links and resources</subtitle>
+    <entry>
+        <title type="html"><![CDATA[The Legal Risks Posed by AI Agents Accessing Bank Accounts]]></title>
+        <id>tag:newsfeeds.net,2026:link/1797908850338</id>
+        <link href="https://law-and-economy.law.columbia.edu/content/legal-risks-posed-ai-agents-accessing-bank-accounts"/>
+        <updated>2026-12-22T03:07:30.338Z</updated>
+        <summary type="html"><![CDATA[Tags: ai, agents, financial, legal, regulation]]></summary>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Singularity Index: What Changed After ChatGPT?]]></title>
         <id>tag:newsfeeds.net,2026:link/1797803349430</id>
