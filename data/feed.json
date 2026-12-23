@@ -15,6 +15,26 @@
   ],
   "items": [
     {
+      "id": "1798036015759",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf",
+      "title": "Super Intelligence Force memo: Coordinating the Enforcement of Federal Law to Protect America and the American People (White House)",
+      "date_published": "2026-12-23T14:26:55.759Z",
+      "tags": [
+        "government",
+        "ai",
+        "regulation",
+        "legal",
+        "pdf"
+      ],
+      "content_text": "An 18-page, undated memo from the White House \"Super Intelligence Force\" to agency heads that creates no new rules: it is an inventory of statutes the FTC, DOJ, Treasury, SEC, Commerce, CISA and the \"Department of War\" already hold, with everything from robocalls to chatbots rebranded \"SI.\" It opens by saying government \"should not unnecessarily impede SI development with poorly conceived or unduly burdensome regulation,\" then leans the other way on liability: \"Where an SI firm designs a product in an unlawful manner, it must be held responsible,\" and how a company monitors and safeguards its autonomous systems may show it was \"willfully blind.\" The closing boilerplate says the memo \"does not create any right or benefit\" enforceable by anyone.",
+      "summary": "An 18-page, undated memo from the White House \"Super Intelligence Force\" to agency heads that creates no new rules: it is an inventory of statutes the...",
+      "content_html": "<blockquote>An 18-page, undated memo from the White House &quot;Super Intelligence Force&quot; to agency heads that creates no new rules: it is an inventory of statutes the FTC, DOJ, Treasury, SEC, Commerce, CISA and the &quot;Department of War&quot; already hold, with everything from robocalls to chatbots rebranded &quot;SI.&quot; It opens by saying government &quot;should not unnecessarily impede SI development with poorly conceived or unduly burdensome regulation,&quot; then leans the other way on liability: &quot;Where an SI firm designs a product in an unlawful manner, it must be held responsible,&quot; and how a company monitors and safeguards its autonomous systems may show it was &quot;willfully blind.&quot; The closing boilerplate says the memo &quot;does not create any right or benefit&quot; enforceable by anyone.</blockquote>\n<p><strong>Tags:</strong> government, ai, regulation, legal, pdf</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
       "id": "1798029121529",
       "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
       "title": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems (METR)",

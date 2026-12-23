@@ -1,6 +1,22 @@
 {
   "links": [
     {
+      "id": 1798036015759,
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf",
+      "source": "Super Intelligence Force memo: Coordinating the Enforcement of Federal Law to Protect America and the American People (White House)",
+      "pullQuote": "An 18-page, undated memo from the White House \"Super Intelligence Force\" to agency heads that creates no new rules: it is an inventory of statutes the FTC, DOJ, Treasury, SEC, Commerce, CISA and the \"Department of War\" already hold, with everything from robocalls to chatbots rebranded \"SI.\" It opens by saying government \"should not unnecessarily impede SI development with poorly conceived or unduly burdensome regulation,\" then leans the other way on liability: \"Where an SI firm designs a product in an unlawful manner, it must be held responsible,\" and how a company monitors and safeguards its autonomous systems may show it was \"willfully blind.\" The closing boilerplate says the memo \"does not create any right or benefit\" enforceable by anyone.",
+      "tags": [
+        "government",
+        "ai",
+        "regulation",
+        "legal",
+        "pdf"
+      ],
+      "isPinned": false,
+      "timestamp": "2026-12-23T14:26:55.759Z",
+      "visits": 0
+    },
+    {
       "id": 1798029121529,
       "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
       "source": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems (METR)",
@@ -12571,5 +12587,5 @@
     }
   ],
   "version": "1.1.0",
-  "lastUpdated": "2026-12-23T12:32:01.529Z"
+  "lastUpdated": "2026-12-23T14:26:55.759Z"
 }

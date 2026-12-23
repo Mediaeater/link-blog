@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://newsfeeds.net/</id>
     <title>Mediaeater Digest</title>
-    <updated>2026-12-23T12:32:01.529Z</updated>
+    <updated>2026-12-23T14:26:55.759Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Mediaeater</name>
@@ -11,6 +11,13 @@
     <link rel="alternate" href="https://newsfeeds.net/"/>
     <link rel="self" href="https://newsfeeds.net/feed.atom"/>
     <subtitle>Latest links and resources</subtitle>
+    <entry>
+        <title type="html"><![CDATA[Super Intelligence Force memo: Coordinating the Enforcement of Federal Law to Protect America and the American People (White House)]]></title>
+        <id>tag:newsfeeds.net,2026:link/1798036015759</id>
+        <link href="https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf"/>
+        <updated>2026-12-23T14:26:55.759Z</updated>
+        <summary type="html"><![CDATA[Tags: government, ai, regulation, legal, pdf]]></summary>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Independent Assessment of Anthropic's Agent Control and Monitoring Systems (METR)]]></title>
         <id>tag:newsfeeds.net,2026:link/1798029121529</id>
