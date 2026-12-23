@@ -68,7 +68,7 @@
     "feed": "^6.0.0",
     "gh-pages": "^6.3.0",
     "globals": "^17.15.0",
-    "postcss": "^8.5.32",
+    "postcss": "^8.5.35",
     "prettier": "^3.10.2",
     "serve": "^14.2.8",
     "supertest": "^7.3.2",
