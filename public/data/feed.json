@@ -15,6 +15,26 @@
   ],
   "items": [
     {
+      "id": "1798037350791",
+      "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+      "title": "Making sense of Anthropic's crypto dump (Symbolic Software)",
+      "date_published": "2026-12-23T14:49:10.791Z",
+      "tags": [
+        "anthropic",
+        "cryptography",
+        "claude",
+        "audit",
+        "ai"
+      ],
+      "content_text": "Anthropic released 222 Claude-written cryptography and maths notes at once, nearly all stamped \"proved in Lean,\" and Symbolic Software read every one to list the ten worst. The pattern is real proofs of the wrong thing: an ML-DSA quantum reduction slower than breaking the scheme outright, a post-quantum password bound that goes vacuous after about 80,700 logins, and \"verified constant-time\" code that leaks on Apple M2 and AMD Zen 5. Most of the damning lines come from the notes' own SOUNDNESS.md files, so the caveats were disclosed and the complaint is the packaging: \"titles and 'proved in Lean' badges travel far faster than anyone can check the fine print.\" Symbolic sells audits and plugs its own work throughout, but concedes \"some of the pure-math and complexity notes in this repository check out cleanly.\"",
+      "summary": "Anthropic released 222 Claude-written cryptography and maths notes at once, nearly all stamped \"proved in Lean,\" and Symbolic Software read every one ...",
+      "content_html": "<blockquote>Anthropic released 222 Claude-written cryptography and maths notes at once, nearly all stamped &quot;proved in Lean,&quot; and Symbolic Software read every one to list the ten worst. The pattern is real proofs of the wrong thing: an ML-DSA quantum reduction slower than breaking the scheme outright, a post-quantum password bound that goes vacuous after about 80,700 logins, and &quot;verified constant-time&quot; code that leaks on Apple M2 and AMD Zen 5. Most of the damning lines come from the notes&#039; own SOUNDNESS.md files, so the caveats were disclosed and the complaint is the packaging: &quot;titles and &#039;proved in Lean&#039; badges travel far faster than anyone can check the fine print.&quot; Symbolic sells audits and plugs its own work throughout, but concedes &quot;some of the pure-math and complexity notes in this repository check out cleanly.&quot;</blockquote>\n<p><strong>Tags:</strong> anthropic, cryptography, claude, audit, ai</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
       "id": "1798036015759",
       "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf",
       "title": "Super Intelligence Force memo: Coordinating the Enforcement of Federal Law to Protect America and the American People (White House)",

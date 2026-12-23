@@ -1,6 +1,22 @@
 {
   "links": [
     {
+      "id": 1798037350791,
+      "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+      "source": "Making sense of Anthropic's crypto dump (Symbolic Software)",
+      "pullQuote": "Anthropic released 222 Claude-written cryptography and maths notes at once, nearly all stamped \"proved in Lean,\" and Symbolic Software read every one to list the ten worst. The pattern is real proofs of the wrong thing: an ML-DSA quantum reduction slower than breaking the scheme outright, a post-quantum password bound that goes vacuous after about 80,700 logins, and \"verified constant-time\" code that leaks on Apple M2 and AMD Zen 5. Most of the damning lines come from the notes' own SOUNDNESS.md files, so the caveats were disclosed and the complaint is the packaging: \"titles and 'proved in Lean' badges travel far faster than anyone can check the fine print.\" Symbolic sells audits and plugs its own work throughout, but concedes \"some of the pure-math and complexity notes in this repository check out cleanly.\"",
+      "tags": [
+        "anthropic",
+        "cryptography",
+        "claude",
+        "audit",
+        "ai"
+      ],
+      "isPinned": false,
+      "timestamp": "2026-12-23T14:49:10.791Z",
+      "visits": 0
+    },
+    {
       "id": 1798036015759,
       "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf",
       "source": "Super Intelligence Force memo: Coordinating the Enforcement of Federal Law to Protect America and the American People (White House)",
@@ -12587,5 +12603,5 @@
     }
   ],
   "version": "1.1.0",
-  "lastUpdated": "2026-12-23T14:26:55.759Z"
+  "lastUpdated": "2026-12-23T14:49:10.791Z"
 }
