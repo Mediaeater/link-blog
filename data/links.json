@@ -1,6 +1,22 @@
 {
   "links": [
     {
+      "id": 1798116082373,
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "source": "We are entering the software singularity (Boris Cherny)",
+      "pullQuote": "Boris Cherny, who started the Claude Code team at Anthropic, defines the software singularity narrowly as \"the point at which software becomes faster to build than to plan.\" His evidence is internal and unaudited: Claude went from a low single-digit share of merged code to \"nearly 100%,\" one product engineer now does the work of \"10-100 engineers,\" and the team gave up on roadmaps after they shrank from six months to one. The detail that cuts the other way is his own: \"In March I shipped a bug that made Claude forgetful for two weeks, a change that made it past every human and automated check we had.\" It's a case made by the person whose product it sells, and he says the remaining bottleneck is \"articulating what should be built.\"",
+      "tags": [
+        "anthropic",
+        "claude",
+        "coding",
+        "agents",
+        "ai"
+      ],
+      "isPinned": false,
+      "timestamp": "2026-12-24T12:41:22.373Z",
+      "visits": 0
+    },
+    {
       "id": 1798111648827,
       "url": "https://www.fermionresearch.com/research/neutrino-2/",
       "source": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB (Fermion Research)",
@@ -12648,5 +12664,5 @@
     }
   ],
   "version": "1.1.0",
-  "lastUpdated": "2026-12-24T11:27:28.827Z"
+  "lastUpdated": "2026-12-24T12:41:22.373Z"
 }
