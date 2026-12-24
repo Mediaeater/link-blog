@@ -15,6 +15,26 @@
   ],
   "items": [
     {
+      "id": "1798124482325",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands (Reuters)",
+      "date_published": "2026-12-24T15:01:22.325Z",
+      "tags": [
+        "meta",
+        "smart-glasses",
+        "privacy",
+        "surveillance",
+        "legal"
+      ],
+      "content_text": "The Amsterdam District Court has ordered Meta's smart glasses off the Dutch market immediately, in a case brought by the consumer association Consumentenbond with the rights groups Offlimits and The Firewall. The order reaches past sales: Meta may not process recordings of Dutch residents or train AI models on them, and fines of €100,000 a day start on January 18, capped at €10 million. Meta argued that misuse was the wearer's responsibility, and the judges held the company accountable for selling the glasses without effective safeguards for bystanders. The ruling is provisional and covers one country, and a €10 million cap is small next to Meta's revenue.",
+      "summary": "The Amsterdam District Court has ordered Meta's smart glasses off the Dutch market immediately, in a case brought by the consumer association Consumen...",
+      "content_html": "<blockquote>The Amsterdam District Court has ordered Meta&#039;s smart glasses off the Dutch market immediately, in a case brought by the consumer association Consumentenbond with the rights groups Offlimits and The Firewall. The order reaches past sales: Meta may not process recordings of Dutch residents or train AI models on them, and fines of €100,000 a day start on January 18, capped at €10 million. Meta argued that misuse was the wearer&#039;s responsibility, and the judges held the company accountable for selling the glasses without effective safeguards for bystanders. The ruling is provisional and covers one country, and a €10 million cap is small next to Meta&#039;s revenue.</blockquote>\n<p><strong>Tags:</strong> meta, smart-glasses, privacy, surveillance, legal</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
       "id": "1798116082373",
       "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
       "title": "We are entering the software singularity (Boris Cherny)",
