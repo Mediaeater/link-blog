@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://newsfeeds.net/</id>
     <title>Mediaeater Digest</title>
-    <updated>2026-12-24T12:41:22.373Z</updated>
+    <updated>2026-12-24T15:01:22.325Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Mediaeater</name>
@@ -11,6 +11,13 @@
     <link rel="alternate" href="https://newsfeeds.net/"/>
     <link rel="self" href="https://newsfeeds.net/feed.atom"/>
     <subtitle>Latest links and resources</subtitle>
+    <entry>
+        <title type="html"><![CDATA[Dutch court orders Meta to halt sales of smart glasses in the Netherlands (Reuters)]]></title>
+        <id>tag:newsfeeds.net,2026:link/1798124482325</id>
+        <link href="https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"/>
+        <updated>2026-12-24T15:01:22.325Z</updated>
+        <summary type="html"><![CDATA[Tags: meta, smart-glasses, privacy, surveillance, legal]]></summary>
+    </entry>
     <entry>
         <title type="html"><![CDATA[We are entering the software singularity (Boris Cherny)]]></title>
         <id>tag:newsfeeds.net,2026:link/1798116082373</id>
