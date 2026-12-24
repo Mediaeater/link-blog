@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://newsfeeds.net/</id>
     <title>Mediaeater Digest</title>
-    <updated>2026-12-23T14:49:10.791Z</updated>
+    <updated>2026-12-24T11:27:28.827Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Mediaeater</name>
@@ -11,6 +11,27 @@
     <link rel="alternate" href="https://newsfeeds.net/"/>
     <link rel="self" href="https://newsfeeds.net/feed.atom"/>
     <subtitle>Latest links and resources</subtitle>
+    <entry>
+        <title type="html"><![CDATA[Neutrino-2: Frontier 26B Reasoning in 4.8 GB (Fermion Research)]]></title>
+        <id>tag:newsfeeds.net,2026:link/1798111648827</id>
+        <link href="https://www.fermionresearch.com/research/neutrino-2/"/>
+        <updated>2026-12-24T11:27:28.827Z</updated>
+        <summary type="html"><![CDATA[Tags: llm, open-weights, models, ai]]></summary>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[He Says AI Will Take Every Job by 2030 (Full Documentary) (Christian Eaves)]]></title>
+        <id>tag:newsfeeds.net,2026:link/1798111648689</id>
+        <link href="https://www.youtube.com/watch?v=cgYHjA0GwUU"/>
+        <updated>2026-12-24T11:27:28.689Z</updated>
+        <summary type="html"><![CDATA[Tags: ai, agi, workforce, video]]></summary>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Murmuration Simulator: Birds of a feather (Timour Kosters)]]></title>
+        <id>tag:newsfeeds.net,2026:link/1798111648532</id>
+        <link href="https://www.timourkosters.com/explorations/murmuration-simulator"/>
+        <updated>2026-12-24T11:27:28.532Z</updated>
+        <summary type="html"><![CDATA[Tags: science, art, code, emergence]]></summary>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Making sense of Anthropic's crypto dump (Symbolic Software)]]></title>
         <id>tag:newsfeeds.net,2026:link/1798037350791</id>

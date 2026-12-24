@@ -15,6 +15,63 @@
   ],
   "items": [
     {
+      "id": "1798111648827",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB (Fermion Research)",
+      "date_published": "2026-12-24T11:27:28.827Z",
+      "tags": [
+        "llm",
+        "open-weights",
+        "models",
+        "ai"
+      ],
+      "content_text": "Fermion says it squeezed a 26.4B looped reasoning model (Thinking Machines' Inkling-2-Mini) into 4.8 GB while keeping \"98.8% of the official release's accuracy,\" running at 102 tok/s on a fanless MacBook Air. The average hides where it gives: GPQA-Diamond, the hardest reasoning test in the set, drops from 85.6% to 78.8%, and the speed figure needs a separate draft head on an M5 (44.4 tok/s without it, and older Macs \"take the biggest hit\"). \"Beats open models up to 142× its size\" means one benchmark against a non-reasoning Mistral. Every head-to-head number is Fermion's own run, and the \"open\" weights are free only for research, personal use and companies under US$1M in revenue and funding.",
+      "summary": "Fermion says it squeezed a 26.4B looped reasoning model (Thinking Machines' Inkling-2-Mini) into 4.8 GB while keeping \"98.8% of the official release's...",
+      "content_html": "<blockquote>Fermion says it squeezed a 26.4B looped reasoning model (Thinking Machines&#039; Inkling-2-Mini) into 4.8 GB while keeping &quot;98.8% of the official release&#039;s accuracy,&quot; running at 102 tok/s on a fanless MacBook Air. The average hides where it gives: GPQA-Diamond, the hardest reasoning test in the set, drops from 85.6% to 78.8%, and the speed figure needs a separate draft head on an M5 (44.4 tok/s without it, and older Macs &quot;take the biggest hit&quot;). &quot;Beats open models up to 142× its size&quot; means one benchmark against a non-reasoning Mistral. Every head-to-head number is Fermion&#039;s own run, and the &quot;open&quot; weights are free only for research, personal use and companies under US$1M in revenue and funding.</blockquote>\n<p><strong>Tags:</strong> llm, open-weights, models, ai</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
+      "id": "1798111648689",
+      "url": "https://www.youtube.com/watch?v=cgYHjA0GwUU",
+      "title": "He Says AI Will Take Every Job by 2030 (Full Documentary) (Christian Eaves)",
+      "date_published": "2026-12-24T11:27:28.689Z",
+      "tags": [
+        "ai",
+        "agi",
+        "workforce",
+        "video"
+      ],
+      "content_text": "A 29-minute film that is one uninterrupted monologue: David Scott Patterson narrates his \"end state\" theory with no second voice, no data source and three links to his book and film sites in the description. He admits up front that \"no one agrees with me on all of it,\" then schedules AGI for the end of 2026, a possible 2027 stock crash, the \"first UHI election\" in 2028 and the last human job in 2030, with every disease cured and a $70,000 universal income. It ends in theology, where superintelligence \"will be like communicating directly with God.\" His own closing line is the fair test: \"Everything I have said has a date on it. If I'm wrong, time will soon tell.\"",
+      "summary": "A 29-minute film that is one uninterrupted monologue: David Scott Patterson narrates his \"end state\" theory with no second voice, no data source and t...",
+      "content_html": "<blockquote>A 29-minute film that is one uninterrupted monologue: David Scott Patterson narrates his &quot;end state&quot; theory with no second voice, no data source and three links to his book and film sites in the description. He admits up front that &quot;no one agrees with me on all of it,&quot; then schedules AGI for the end of 2026, a possible 2027 stock crash, the &quot;first UHI election&quot; in 2028 and the last human job in 2030, with every disease cured and a $70,000 universal income. It ends in theology, where superintelligence &quot;will be like communicating directly with God.&quot; His own closing line is the fair test: &quot;Everything I have said has a date on it. If I&#039;m wrong, time will soon tell.&quot;</blockquote>\n<p><strong>Tags:</strong> ai, agi, workforce, video</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
+      "id": "1798111648532",
+      "url": "https://www.timourkosters.com/explorations/murmuration-simulator",
+      "title": "Murmuration Simulator: Birds of a feather (Timour Kosters)",
+      "date_published": "2026-12-24T11:27:28.532Z",
+      "tags": [
+        "science",
+        "art",
+        "code",
+        "emergence"
+      ],
+      "content_text": "A browser toy with real ornithology under it: \"Ten thousand birds are in the air at sunset, and you are one of them.\" Each bird watches its seven nearest neighbours, \"as measured over Rome by Ballerini and colleagues in 2008,\" the flight physics follow a 2010 model, and turns travel at speeds filmed in 2014. You fly in step with your seven until you can lead, then pull back to steer the whole flock or send in a falcon, and the page says which parts are invented: \"The music, and wings beating in time around you, are ours.\"",
+      "summary": "A browser toy with real ornithology under it: \"Ten thousand birds are in the air at sunset, and you are one of them.\" Each bird watches its seven near...",
+      "content_html": "<blockquote>A browser toy with real ornithology under it: &quot;Ten thousand birds are in the air at sunset, and you are one of them.&quot; Each bird watches its seven nearest neighbours, &quot;as measured over Rome by Ballerini and colleagues in 2008,&quot; the flight physics follow a 2010 model, and turns travel at speeds filmed in 2014. You fly in step with your seven until you can lead, then pull back to steer the whole flock or send in a falcon, and the page says which parts are invented: &quot;The music, and wings beating in time around you, are ours.&quot;</blockquote>\n<p><strong>Tags:</strong> science, art, code, emergence</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
       "id": "1798037350791",
       "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
       "title": "Making sense of Anthropic's crypto dump (Symbolic Software)",
