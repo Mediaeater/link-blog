@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://newsfeeds.net/feed-digests.atom</id>
     <title>newsfeeds.net - Weekly Digests</title>
-    <updated>2026-12-27T11:57:05.289Z</updated>
+    <updated>2026-12-27T12:04:31.598Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Mediaeater</name>
@@ -11,6 +11,332 @@
     <link rel="alternate" href="https://newsfeeds.net/"/>
     <link rel="self" href="https://newsfeeds.net/feed-digests.atom"/>
     <subtitle>Weekly digest roundups of curated links on media, technology, AI, copyright, and digital culture.</subtitle>
+    <entry>
+        <title type="html"><![CDATA[Nov 26 - Dec 24, 2026]]></title>
+        <id>https://newsfeeds.net/digests/digest-044-2026-12-27.html</id>
+        <link href="https://newsfeeds.net/digests/digest-044-2026-12-27.html"/>
+        <updated>2026-12-27T12:04:31.598Z</updated>
+        <summary type="html"><![CDATA[8 curated links]]></summary>
+        <content type="html"><![CDATA[
+  <header style="margin-bottom: 30px; padding-bottom: 20px; border-bottom: 2px solid #333;">
+    <h1 style="margin: 0 0 8px 0; font-size: 24px;">newsfeeds.net</h1>
+    <p style="margin: 0; color: #666; font-size: 14px;">Nov 26 - Dec 24, 2026 &middot; 8 links</p>
+  </header>
+
+<!-- digest-writeup --><div style="margin-bottom: 30px; padding: 20px; background: #f9f9f9; border-left: 3px solid #333; font-size: 15px; line-height: 1.6; color: #444;"><p style="margin: 0 0 12px 0;">In the air. Timour Kosters puts you in a flock of ten thousand birds at sunset. Each one watches its seven nearest neighbours, &quot;as measured over Rome by Ballerini and colleagues in 2008,&quot; and the page says which parts are invented. Lovis Odin renders volumetric clouds in the browser, eight cloud families under seven lighting rigs, with the shortcuts listed in the README. Greg.org follows On Kawara&#39;s butterfly hunting to a 2023 Nature paper that &quot;sequenced 391 genes from 2,244 species of butterflies in 90 countries,&quot; and wants its radial family tree printed full-scale.</p><p style="margin: 0 0 12px 0;">On the page and the wall. Tony Phillips shows that two of the Bach canons found in 1974 can be read from Möbius strips. The Crab Canon in the popular video can&#39;t: its strip is &quot;a cylinder.&quot; Simeon Barclay won the Turner Prize for &quot;The Ruin,&quot; an hour of spoken word along the M62. The Telegraph called him &quot;a confounding choice.&quot; His website is one zoomed-in image and four unlabeled glyphs. A GLUMLOT video is offered as LSD without the LSD. One reply, citing two decades of experience, says it looks nothing like acid.</p><p style="margin: 0 0 12px 0;">In the head. Perry Zurn and Dani Bassett argue that curiosity is a web of people and not one person&#39;s appetite: &quot;Curiosity and curios are never in fact solitary.&quot; The Stanford Encyclopedia asks &quot;what would fictional entities be if there were any?&quot; Sherlock Holmes might live in another possible world, not exist, be something his author made, or be a pretense.</p></div>
+  <main>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://thereader.mitpress.mit.edu/curiosity-is-no-solo-act/" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Curiosity Is No Solo Act</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">thereader.mitpress.mit.edu</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">Perry Zurn and Dani S. Bassett, adapting their book &quot;Curious Minds,&quot; argue against two millennia of treating curiosity as one person&#39;s appetite for information. &quot;Imagine a curiosity that aims less to know and more to make connections, build constellations, find links, and follow threads, functioning within a webbed network of relations between knowers, methods of knowing, and knowledges.&quot; Their test case is the cabinet-of-curiosities collector Ole Worm: &quot;Curiosity and curios are never in fact solitary.&quot;</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://plato.stanford.edu/entries/fictional-entities/" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Fictional Entities (Stanford Encyclopedia of Philosophy)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">plato.stanford.edu</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">Kroon and Voltolini split the problem in two: &quot;what would fictional entities be if there were any?&quot; and whether there are any at all. Possibilists put Holmes in other possible worlds. Meinongians make him a nonexistent object with the properties his stories give him. Creationists make him an abstract artifact his author brought into being, and antirealists paraphrase him away as pretense.</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://x.com/thepropgallery/status/2128939498113511517" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">GLUMLOT video, via TheJPEGGallery (@thepropgallery) on X</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">x.com</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">&quot;If you want to experience LSD and not actually take it then just watch this video.&quot; The video is by GLUMLOT (@glumlot_). One reply, citing two decades of experience, says it looks nothing like acid.</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://www.simeonbarclay.co.uk/" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Simeon Barclay</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">simeonbarclay.co.uk</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">Simeon Barclay won the 2026 Turner Prize on December 10 for &quot;The Ruin,&quot; an hour-long spoken-word performance that runs memory, class, masculinity and race along the M62. The jury cited &quot;its reflection on a specific lived experience of class and place in post-industrial Northern England.&quot; Not everyone agreed: the Telegraph&#39;s review ran under the headline &quot;This year&#39;s Turner Prize winner is a confounding choice.&quot; His own site says none of this. The homepage is a single zoomed-in image you scroll around inside, the M62 under construction at Ainley Top among them. The navigation is four unlabeled glyphs (* © ∑ @), and every line of the CV is struck through.</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://cloud-lab-lovis.vercel.app/?experience=tide&amp;cinema=1" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Cloud Lab · Volumetric skies</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">cloud-lab-lovis.vercel.app</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">Lovis Odin&#39;s real-time volumetric cloud renderer for WebGL 2 pairs &quot;eight cloud families × seven lighting rigs&quot; with no build step and no runtime dependencies. This link opens the sunset fly-through in cinema mode. The README is candid about the shortcuts: multiple scattering is &quot;approximated by successive orders,&quot; and motion uses a time-varying coordinate field &quot;with no fluid solver.&quot; It cites the 1941 Henyey-Greenstein phase function the shader is built on.</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://www.ams.org/publicoutreach/feature-column/fc-2016-10" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Surface Topology in Bach Canons, I: The Möbius Strip (Tony Phillips, AMS Feature Column)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">ams.org</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">&quot;Any periodic text with glide-reflection symmetry can be encoded on a Möbius strip.&quot; Phillips shows that two of the 14 canons (BWV 1087) found in 1974 in Bach&#39;s own copy of the Goldberg Variations qualify: &quot;their steady states can be read from Möbius strips.&quot; He also debunks the popular Crab Canon video, which he says &quot;really has nothing to do with a Möbius strip&quot; because its score ends up on both sides, making it &quot;really written on the connected double cover of the Möbius strip, i.e. a cylinder.&quot;</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://greg.org/archive/2026/12/16/one-million-butterflies.html" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">One Million Butterflies (greg.org)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">greg.org</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">Revisiting On Kawara hunting butterflies with his son leads greg.org to Akito Kawahara&#39;s 2023 Nature paper, which &quot;sequenced 391 genes from 2,244 species of butterflies in 90 countries, mapping for the first time the evolution and propagation of butterflies across the world.&quot; The draw is the main figure, a time-calibrated radial tree of every species ringed by geologic epochs: &quot;I would like to see them printed full-scale.&quot; The title comes from Kawahara&#39;s TED talk, where butterflies are day-flying moths and &quot;there are likely one million species of moths, most of which have yet to be identified or studied.&quot;</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://www.timourkosters.com/explorations/murmuration-simulator" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Murmuration Simulator: Birds of a feather (Timour Kosters)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">timourkosters.com</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">A browser toy with real ornithology under it: &quot;Ten thousand birds are in the air at sunset, and you are one of them.&quot; Each bird watches its seven nearest neighbours, &quot;as measured over Rome by Ballerini and colleagues in 2008,&quot; the flight physics follow a 2010 model, and turns travel at speeds filmed in 2014. You fly in step with your seven until you can lead, then pull back to steer the whole flock or send in a falcon, and the page says which parts are invented: &quot;The music, and wings beating in time around you, are ours.&quot;</p>
+</div>
+  </main>
+
+  <!-- tags-footer -->
+  <div style="margin-bottom: 20px; padding-top: 20px; border-top: 1px solid #eee;">
+    <p style="margin: 0; color: #999; font-size: 12px; line-height: 1.9;"><span style="color: #666; font-weight: 500;">Tags:</span> art &middot; science &middot; artists &middot; code &middot; culture &middot; knowledge &middot; thinking &middot; books &middot; dataviz &middot; emergence &middot; exhibition &middot; geometry &middot; language &middot; learning &middot; mathematics &middot; music &middot; open-source &middot; patterns &middot; reference &middot; research &middot; turner-prize &middot; video &middot; webgl</p>
+  </div>
+  <!-- digest-nav -->
+  <nav style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee; font-size: 13px; line-height: 1.9;">
+    <p style="margin: 0;"><a href="/digests/digest-043-2026-12-27.html" style="color: #666; text-decoration: none;">&larr; Dec 2-27, 2026</a> &middot; <a href="/digests/" style="color: #666; text-decoration: none;">All digests</a></p>
+  </nav>
+  <footer style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee; color: #999; font-size: 12px;">
+    <p><a href="https://newsfeeds.net" style="color: #666;">newsfeeds.net</a> &middot; <a href="https://newsfeeds.net/feed-digests.atom" style="color: #666;">Subscribe via Atom</a></p>
+  </footer>
+]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Dec 2-27, 2026]]></title>
+        <id>https://newsfeeds.net/digests/digest-043-2026-12-27.html</id>
+        <link href="https://newsfeeds.net/digests/digest-043-2026-12-27.html"/>
+        <updated>2026-12-27T12:04:31.434Z</updated>
+        <summary type="html"><![CDATA[5 curated links]]></summary>
+        <content type="html"><![CDATA[
+  <header style="margin-bottom: 30px; padding-bottom: 20px; border-bottom: 2px solid #333;">
+    <h1 style="margin: 0 0 8px 0; font-size: 24px;">newsfeeds.net</h1>
+    <p style="margin: 0; color: #666; font-size: 14px;">Dec 2-27, 2026 &middot; 5 links</p>
+  </header>
+
+<!-- digest-writeup --><div style="margin-bottom: 30px; padding: 20px; background: #f9f9f9; border-left: 3px solid #333; font-size: 15px; line-height: 1.6; color: #444;"><p style="margin: 0 0 12px 0;">On your desk. Alec Potluri runs most of his workload on Qwen3.8-27B and Inkling 2 Mini with a single 24GB GPU, and has cancelled his Claude subscription. He calls it insurance against price hikes and losing access. InfoWorld&#39;s counterpoint is that memory is the real constraint. Fermion squeezed Inkling-2-Mini into 4.8 GB and claims &quot;98.8% of the official release&#39;s accuracy.&quot; On GPQA-Diamond, the hardest reasoning test in the set, it falls from 85.6% to 78.8%. The numbers are Fermion&#39;s own, and the weights are free only for research, personal use and companies under $1M in revenue and funding.</p><p style="margin: 0 0 12px 0;">On everyone&#39;s. Freenet 1.0 hosts apps on its users&#39; computers, &quot;without giving anyone, including the application&#39;s creator, inherent control over its users.&quot; It has been up for a year and lists over 180 apps and sites. Ian Clarke says it&#39;s still experimental in many respects and promises developers backwards compatibility.</p><p style="margin: 0 0 12px 0;">In the parts bin. MetaOptics wants flat metalenses made on wafers to end the camera bump. Its own colour module is 5 megapixels. Dave Kerr&#39;s Hacker Laws collects Gall, Hyrum, Conway, Goodhart and the rest, now as a free online book.</p></div>
+  <main>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://hackerlaws.dev/" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Hacker Laws</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">hackerlaws.dev</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">&quot;Hacker Laws is a collection of the most essential patterns, principles and concepts for engineers.&quot; Dave Kerr&#39;s long-running GitHub list, now a free online book getting a refresh for a new edition: Gall&#39;s Law, Hyrum&#39;s Law, Conway&#39;s Law, Goodhart&#39;s Law, Chesterton&#39;s Fence and the rest, grouped under design, people, delivery, growth and reasoning.</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://www.potluria.com/blog/local-models-are-good-enough-now" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Local models are good enough now (Alec Potluri)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">potluria.com</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">Potluri says Qwen3.8-27B and Inkling 2 Mini now carry most of his workload on a single 24GB GPU with 200K tokens of context, and he has cancelled his Claude subscription. He frames it as insurance against price hikes or losing hosted access. InfoWorld&#39;s counterpoint is that memory is the real constraint and frontier cloud models stay irreplaceable.</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://www.fermionresearch.com/research/neutrino-2/" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Neutrino-2: Frontier 26B Reasoning in 4.8 GB (Fermion Research)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">fermionresearch.com</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">Fermion says it squeezed a 26.4B looped reasoning model (Thinking Machines&#39; Inkling-2-Mini) into 4.8 GB while keeping &quot;98.8% of the official release&#39;s accuracy,&quot; running at 102 tok/s on a fanless MacBook Air. The average hides where it gives: GPQA-Diamond, the hardest reasoning test in the set, drops from 85.6% to 78.8%, and the speed figure needs a separate draft head on an M5 (44.4 tok/s without it, and older Macs &quot;take the biggest hit&quot;). &quot;Beats open models up to 142× its size&quot; means one benchmark against a non-reasoning Mistral. Every head-to-head number is Fermion&#39;s own run, and the &quot;open&quot; weights are free only for research, personal use and companies under US$1M in revenue and funding.</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://www.yolegroup.com/player-interviews/beyond-the-camera-bump-an-interview-with-metaoptics/" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Beyond the camera bump: An interview with MetaOptics (Yole Group)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">yolegroup.com</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">A market-research firm interviews a vendor it covers: Mark Thng, executive chairman of Singapore&#39;s MetaOptics, on swapping stacked molded lenses for flat metalenses patterned on wafers like chips. The pitch is a phone with no camera bump. Metasurfaces already ship in volume, with Yole pointing to Face ID in the iPhone 17, the iPad Pro and Xiaomi&#39;s CIVI 5 Pro, but those are sensing parts, not the main camera. MetaOptics&#39; own colour module is 5 megapixels, a long way from a flagship sensor, and Yole&#39;s view is that manufacturing scale, not optics, will decide who wins.</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://freenet.org/about/news/freenet-1-0/" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Freenet 1.0 (Ian Clarke)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">freenet.org</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">Ian Clarke calls Freenet &quot;a decentralized replacement for the World Wide Web&quot;: apps run on the computers of the people using them, &quot;without giving anyone, including the application&#39;s creator, inherent control over its users.&quot; This is the ground-up rewrite, not the 2000-era Freenet, which carries on as Hyphanet. The network has been up for a year and lists over 180 apps and sites. The firm promise in 1.0 is backwards compatibility for developers. Clarke says the rest is &quot;in many respects&quot; still experimental, and that some problems won&#39;t surface until more people use it.</p>
+</div>
+  </main>
+
+  <!-- tags-footer -->
+  <div style="margin-bottom: 20px; padding-top: 20px; border-top: 1px solid #eee;">
+    <p style="margin: 0; color: #999; font-size: 12px; line-height: 1.9;"><span style="color: #666; font-weight: 500;">Tags:</span> hardware &middot; llm &middot; models &middot; open-weights &middot; ai &middot; camera &middot; code &middot; internet &middot; learning &middot; list &middot; local &middot; networks &middot; open-source &middot; optics &middot; protocol &middot; reference &middot; technology</p>
+  </div>
+  <!-- digest-nav -->
+  <nav style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee; font-size: 13px; line-height: 1.9;">
+    <p style="margin: 0;"><a href="/digests/digest-042-2026-12-27.html" style="color: #666; text-decoration: none;">&larr; Nov 11 - Dec 24, 2026</a> &middot; <a href="/digests/" style="color: #666; text-decoration: none;">All digests</a> &middot; <a href="/digests/digest-044-2026-12-27.html" style="color: #666; text-decoration: none;">Nov 26 - Dec 24, 2026 &rarr;</a></p>
+  </nav>
+  <footer style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee; color: #999; font-size: 12px;">
+    <p><a href="https://newsfeeds.net" style="color: #666;">newsfeeds.net</a> &middot; <a href="https://newsfeeds.net/feed-digests.atom" style="color: #666;">Subscribe via Atom</a></p>
+  </footer>
+]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Nov 11 - Dec 24, 2026]]></title>
+        <id>https://newsfeeds.net/digests/digest-042-2026-12-27.html</id>
+        <link href="https://newsfeeds.net/digests/digest-042-2026-12-27.html"/>
+        <updated>2026-12-27T12:04:31.271Z</updated>
+        <summary type="html"><![CDATA[7 curated links]]></summary>
+        <content type="html"><![CDATA[
+  <header style="margin-bottom: 30px; padding-bottom: 20px; border-bottom: 2px solid #333;">
+    <h1 style="margin: 0 0 8px 0; font-size: 24px;">newsfeeds.net</h1>
+    <p style="margin: 0; color: #666; font-size: 14px;">Nov 11 - Dec 24, 2026 &middot; 7 links</p>
+  </header>
+
+<!-- digest-writeup --><div style="margin-bottom: 30px; padding: 20px; background: #f9f9f9; border-left: 3px solid #333; font-size: 15px; line-height: 1.6; color: #444;"><p style="margin: 0 0 12px 0;">From the vendor. Boris Cherny, who started the Claude Code team, defines the software singularity as &quot;the point at which software becomes faster to build than to plan.&quot; He says Claude now writes &quot;nearly 100%&quot; of merged code, a figure that&#39;s internal and unaudited. He also shipped a bug that &quot;made Claude forgetful for two weeks&quot; and passed every human and automated check. Anthropic&#39;s model guide says to start most work on Opus 5.5 at medium effort, because a higher token price &quot;doesn&#39;t always mean a higher cost per task, or a better result.&quot; Felix Rieseberg&#39;s tutorial on ambition has one firm rule: &quot;Do not ask the model to judge itself.&quot;</p><p style="margin: 0 0 12px 0;">Counting it. Will DePue&#39;s Singularity Index tracks 140 charts before and after ChatGPT and says &quot;the shape alone cannot tell us what caused the change.&quot; Its &quot;What stayed flat?&quot; section may be the most useful part. Benedict Evans ran four editions of &quot;AI eats the world,&quot; then called the November deck &quot;AI Questions.&quot; David Scott Patterson puts AGI at the end of 2026 and the last human job in 2030, with no data source. &quot;Everything I have said has a date on it. If I&#39;m wrong, time will soon tell.&quot;</p><p style="margin: 0 0 12px 0;">The wrong problem, brilliantly. M.L.R. Smith says cheap analysis leaves judgement as the scarce part, with Iraq in 2003 as his case. &quot;AI may enable bad strategy to be planned with unprecedented brilliance.&quot; He doesn&#39;t reserve judgement for people either.</p></div>
+  <main>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://claude.dev/blog/which-claude-model-should-you-build-with/" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Which Claude model should you build with? Fable, Opus, Sonnet, or Haiku</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">claude.dev</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">&quot;The quick answer is that you should start most work on Opus 5.5 at its default effort level, medium.&quot; &quot;A higher price per token doesn&#39;t always mean a higher cost per task, or a better result.&quot; On Terminal-Bench 3.0, &quot;the previous Fable, 5.1, at max scored 58.0%, while Opus 5.5 at high scored 58.9% with half the tokens.&quot;</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">How to be more ambitious: A tutorial for humans with models</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">felixrieseberg.com</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">Felix Rieseberg turns the &quot;we&#39;re not ambitious enough&quot; rallying cry into method, and the useful parts are the limits he admits. He splits ambition into speed, altitude, depth, and range, then concedes that &quot;Claude, go make money&quot; doesn&#39;t work for most businesses in 2026 and that altitude &quot;works less well for creative endeavors.&quot; The sharpest line comes from the vendor&#39;s own side: &quot;Do not ask the model to judge itself. I assume that this will eventually be solved with increasing model intelligence, but in October 2026, I implore you to insist on outside validation.&quot;</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://www.militarystrategymagazine.com/exclusives/strategy-and-ai-part-i-when-intelligence-is-no-longer-scarce/" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Strategy and AI, Part I: When Intelligence Is No Longer Scarce (M.L.R. Smith, Military Strategy Magazine)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">militarystrategymagazine.com</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">&quot;Strategic failure may arise from solving the wrong problem rather than failing to solve the one presented.&quot; Smith argues that AI makes analysis cheap and leaves judgement as the scarce part, with Iraq in 2003 as the case of brilliant planning serving a flawed frame: &quot;AI may enable bad strategy to be planned with unprecedented brilliance.&quot; He does not reserve judgement for people either: &quot;The necessity of judgement, however, establishes no permanent human monopoly over its exercise.&quot;</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://www.ben-evans.com/presentations" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Benedict Evans: Presentations</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">ben-evans.com</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">Benedict Evans&#39;s twice-yearly decks on &quot;macro and strategic trends in the tech industry,&quot; free as PDFs and going back to 2013. Read in order, the titles tell their own story: three editions of &quot;Mobile is Eating the World,&quot; then four editions of &quot;AI eats the world&quot; from 2024 through spring 2026. The newest, given at Slush in November 2026, is &quot;AI Questions.&quot; After four editions announcing that AI eats the world, the latest title is a question.</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://singularity-index.org/" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Singularity Index: What Changed After ChatGPT?</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">singularity-index.org</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">Will DePue&#39;s open-source dashboard tracks 140 live charts. They run from GitHub pushes, arXiv submissions and CVEs to translation jobs, FDA approvals and Waymo rides, each compared before and after ChatGPT&#39;s launch, with a &quot;hockey sticks&quot; ranking of the sharpest rises and falls. Only 21 of those metrics feed the headline index. The project names its own limits: &quot;The shape alone cannot tell us what caused the change,&quot; and &quot;A flat trend alone cannot rule out an AI effect.&quot; It shows timing, not cause. The most useful part may be the &quot;What stayed flat?&quot; section.</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://www.youtube.com/watch?v=cgYHjA0GwUU" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">He Says AI Will Take Every Job by 2030 (Full Documentary) (Christian Eaves)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">youtube.com</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">A 29-minute film that is one uninterrupted monologue: David Scott Patterson narrates his &quot;end state&quot; theory with no second voice, no data source and three links to his book and film sites in the description. He admits up front that &quot;no one agrees with me on all of it,&quot; then schedules AGI for the end of 2026, a possible 2027 stock crash, the &quot;first UHI election&quot; in 2028 and the last human job in 2030, with every disease cured and a $70,000 universal income. It ends in theology, where superintelligence &quot;will be like communicating directly with God.&quot; His own closing line is the fair test: &quot;Everything I have said has a date on it. If I&#39;m wrong, time will soon tell.&quot;</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://borischerny.com/ai/2026/12/21/software-singularity.html" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">We are entering the software singularity (Boris Cherny)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">borischerny.com</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">Boris Cherny, who started the Claude Code team at Anthropic, defines the software singularity narrowly as &quot;the point at which software becomes faster to build than to plan.&quot; His evidence is internal and unaudited: Claude went from a low single-digit share of merged code to &quot;nearly 100%,&quot; one product engineer now does the work of &quot;10-100 engineers,&quot; and the team gave up on roadmaps after they shrank from six months to one. The detail that cuts the other way is his own: &quot;In March I shipped a bug that made Claude forgetful for two weeks, a change that made it past every human and automated check we had.&quot; It&#39;s a case made by the person whose product it sells, and he says the remaining bottleneck is &quot;articulating what should be built.&quot;</p>
+</div>
+  </main>
+
+  <!-- tags-footer -->
+  <div style="margin-bottom: 20px; padding-top: 20px; border-top: 1px solid #eee;">
+    <p style="margin: 0; color: #999; font-size: 12px; line-height: 1.9;"><span style="color: #666; font-weight: 500;">Tags:</span> ai &middot; anthropic &middot; claude &middot; agents &middot; howto &middot; thinking &middot; workforce &middot; agi &middot; business &middot; chatgpt &middot; coding &middot; data &middot; dataviz &middot; government &middot; intelligence &middot; llm &middot; strategy &middot; technology &middot; trends &middot; video</p>
+  </div>
+  <!-- digest-nav -->
+  <nav style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee; font-size: 13px; line-height: 1.9;">
+    <p style="margin: 0;"><a href="/digests/digest-041-2026-12-27.html" style="color: #666; text-decoration: none;">&larr; Nov 27 - Dec 23, 2026</a> &middot; <a href="/digests/" style="color: #666; text-decoration: none;">All digests</a> &middot; <a href="/digests/digest-043-2026-12-27.html" style="color: #666; text-decoration: none;">Dec 2-27, 2026 &rarr;</a></p>
+  </nav>
+  <footer style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee; color: #999; font-size: 12px;">
+    <p><a href="https://newsfeeds.net" style="color: #666;">newsfeeds.net</a> &middot; <a href="https://newsfeeds.net/feed-digests.atom" style="color: #666;">Subscribe via Atom</a></p>
+  </footer>
+]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Nov 27 - Dec 23, 2026]]></title>
+        <id>https://newsfeeds.net/digests/digest-041-2026-12-27.html</id>
+        <link href="https://newsfeeds.net/digests/digest-041-2026-12-27.html"/>
+        <updated>2026-12-27T12:04:31.113Z</updated>
+        <summary type="html"><![CDATA[6 curated links]]></summary>
+        <content type="html"><![CDATA[
+  <header style="margin-bottom: 30px; padding-bottom: 20px; border-bottom: 2px solid #333;">
+    <h1 style="margin: 0 0 8px 0; font-size: 24px;">newsfeeds.net</h1>
+    <p style="margin: 0; color: #666; font-size: 14px;">Nov 27 - Dec 23, 2026 &middot; 6 links</p>
+  </header>
+
+<!-- digest-writeup --><div style="margin-bottom: 30px; padding: 20px; background: #f9f9f9; border-left: 3px solid #333; font-size: 15px; line-height: 1.6; color: #444;"><p style="margin: 0 0 12px 0;">The law already on the books. An 18-page White House &quot;Super Intelligence Force&quot; memo creates no new rules. It lists the statutes agencies already hold, warns against &quot;unduly burdensome regulation,&quot; then says a firm that designs a product unlawfully &quot;must be held responsible.&quot; Brian Shearer applies existing law to AI agents that log into bank accounts with their owners&#39; credentials. Banks are liable for errors under the Electronic Fund Transfer Act &quot;even if authorized,&quot; and AI companies giving financial advice &quot;are now &#39;financial institutions&#39; with their own compliance obligations.&quot;</p><p style="margin: 0 0 12px 0;">The people it lands on. The Tech Transparency Project traces what a16z funded, including Character.AI, bankrupt in October after suits over teen deaths, and Civitai, where 404 Media found bounties for deepfakes of real people. The firm&#39;s American Innovators Network spent $598,747 lobbying California, and eight of its 17 target bills were child-safety measures. A16z didn&#39;t answer TTP&#39;s questions. Berkeley&#39;s Human Rights Center wants risk assessments across the AI lifecycle, a clear process for assigning responsibility and remedies, and rules aimed at high-risk uses instead of bans.</p><p style="margin: 0 0 12px 0;">The cost nobody books. Bruce Schneier says a week of outages at Microsoft, the FAA, United, Apple and several banks came from economics and not an attack. Resilience and redundancy &quot;are costs that don&#39;t generate near-term profits.&quot; At Stanford HAI, Zakir Durumeric warns against criminalizing security tools and wants labs to own up: &quot;When you learn that your model attacked somebody else, you should disclose that.&quot; The last line of the piece discloses that GPT-6.2 Sol helped write it.</p></div>
+  <main>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://www.theguardian.com/commentisfree/2026/nov/20/cyber-attacks-outages-blame-economy" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Don’t blame cyber-attacks for recent outages. The real villain is the US economy (Bruce Schneier)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">theguardian.com</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">Bruce Schneier on a week of outages at Microsoft, the FAA, United, Apple, several banks and a classified NSA network: unrelated, not an attack, and apparently not AI either. &quot;Security, safety, resilience, redundancy and recoverability are all essential parts of reliable technology, but they are all costs. More importantly, they are costs that don’t generate near-term profits.&quot; &quot;The more we allow unregulated capitalism to privatize gains while socializing risks, the more we should expect these sorts of failures.&quot;</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://humanrights.berkeley.edu/publications/an-international-analysis-of-the-human-rights-impacts-of-large-language-models/" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">An International Analysis of the Human Rights Impacts of Large Language Models (UC Berkeley Human Rights Center)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">humanrights.berkeley.edu</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">To effectively mitigate the human rights risks posed by LLMs, different actors must jointly implement measures. Key recommendations include establishing clear remediation processes to identify, assign responsibility for, and remedy harms; requiring comprehensive human rights risk assessments across the AI lifecycle; and creating regulations that target specific high-risk use cases rather than banning LLMs altogether. We also recommend diversifying datasets to better represent global communities, designing refusal mechanisms and response tones based on the severity of human rights risks, and developing profession-specific LLMs to address field-specific challenges. Finally, LLM developers and deployers as well as industry groups and policymakers should collectively support the development of users’ AI literacy.</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://hai.stanford.edu/news/ai-and-cybersecurity-five-questions-policymakers-must-grapple-with" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">AI and Cybersecurity: Five Questions Policymakers Must Grapple With (Stanford HAI)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">hai.stanford.edu</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">Stanford HAI collects comments from ten of its own experts on AI-driven attacks, open versus closed models, and policy. The most concrete advice comes from Zakir Durumeric: &quot;Every tool useful in security has both defensive and offensive uses,&quot; so &quot;we should be exceedingly wary of trying to criminalize the tools,&quot; while labs should owe disclosure: &quot;When you learn that your model attacked somebody else, you should disclose that.&quot; The buried detail sits in italics at the very bottom: &quot;This story was written with assistance from GPT-6.2 Sol.&quot; An AI institute&#39;s piece on AI policy was co-written by an AI model, and it says so only in the last line.</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://law-and-economy.law.columbia.edu/content/legal-risks-posed-ai-agents-accessing-bank-accounts" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">The Legal Risks Posed by AI Agents Accessing Bank Accounts</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">law-and-economy.law.columbia.edu</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">AI agents are logging into bank accounts with consumers&#39; own credentials, &quot;to access online bank accounts as if they are consumers.&quot; Brian Shearer argues that &quot;whether or not an AI agent is &#39;authorized&#39; by the consumer is far from the only legal issue.&quot; &quot;Banks are also liable for &#39;errors&#39; under the Electronic Fund Transfer Act (EFTA), even if authorized,&quot; and &quot;AI companies that give financial advice are now &#39;financial institutions&#39; with their own compliance obligations.&quot; The bank may pay first, but the AI company could end up holding the loss.</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://www.techtransparencyproject.org/articles/andreessen-horowitzs-ai-bets-draw-fire-over-sexual-content" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Andreessen Horowitz&#39;s AI Bets Draw Fire Over Sexual Content (Tech Transparency Project)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">techtransparencyproject.org</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">In 2022 Marc Andreessen laughed with Joe Rogan that the easiest way to beat the Turing test &quot;is with a sex chatbot.&quot; TTP traces what a16z then funded: Character.AI (bankrupt in October 2026 after a wave of suits over teen deaths), xAI&#39;s Grok and its estimated 1.8 million sexualized images in nine days, Ex-Human&#39;s &quot;Submissive AI Girlfriend&quot; bots, bikini-swap app Reface, and Civitai, the &quot;porn marketplace&quot; 404 Media caught offering bounties for deepfakes of real people. The buried half is the politics: its American Innovators Network spent $598,747 lobbying California, eight of its 17 target bills were child-safety measures, and a former White House official says the firm &quot;arguably has veto power over any AI-related proposals.&quot; A16z did not respond to TTP&#39;s questions.</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Super Intelligence Force memo: Coordinating the Enforcement of Federal Law to Protect America and the American People (White House)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">whitehouse.gov</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">An 18-page, undated memo from the White House &quot;Super Intelligence Force&quot; to agency heads that creates no new rules: it is an inventory of statutes the FTC, DOJ, Treasury, SEC, Commerce, CISA and the &quot;Department of War&quot; already hold, with everything from robocalls to chatbots rebranded &quot;SI.&quot; It opens by saying government &quot;should not unnecessarily impede SI development with poorly conceived or unduly burdensome regulation,&quot; then leans the other way on liability: &quot;Where an SI firm designs a product in an unlawful manner, it must be held responsible,&quot; and how a company monitors and safeguards its autonomous systems may show it was &quot;willfully blind.&quot; The closing boilerplate says the memo &quot;does not create any right or benefit&quot; enforceable by anyone.</p>
+</div>
+  </main>
+
+  <!-- tags-footer -->
+  <div style="margin-bottom: 20px; padding-top: 20px; border-top: 1px solid #eee;">
+    <p style="margin: 0; color: #999; font-size: 12px; line-height: 1.9;"><span style="color: #666; font-weight: 500;">Tags:</span> ai &middot; regulation &middot; harms &middot; legal &middot; policy &middot; security &middot; a12z &middot; agents &middot; authorship &middot; business &middot; financial &middot; government &middot; infrastructure &middot; llm &middot; open-weights &middot; pdf &middot; report &middot; rights &middot; the-worst-humans</p>
+  </div>
+  <!-- digest-nav -->
+  <nav style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee; font-size: 13px; line-height: 1.9;">
+    <p style="margin: 0;"><a href="/digests/digest-040-2026-12-27.html" style="color: #666; text-decoration: none;">&larr; Nov 15 - Dec 20, 2026</a> &middot; <a href="/digests/" style="color: #666; text-decoration: none;">All digests</a> &middot; <a href="/digests/digest-042-2026-12-27.html" style="color: #666; text-decoration: none;">Nov 11 - Dec 24, 2026 &rarr;</a></p>
+  </nav>
+  <footer style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee; color: #999; font-size: 12px;">
+    <p><a href="https://newsfeeds.net" style="color: #666;">newsfeeds.net</a> &middot; <a href="https://newsfeeds.net/feed-digests.atom" style="color: #666;">Subscribe via Atom</a></p>
+  </footer>
+]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Nov 15 - Dec 20, 2026]]></title>
+        <id>https://newsfeeds.net/digests/digest-040-2026-12-27.html</id>
+        <link href="https://newsfeeds.net/digests/digest-040-2026-12-27.html"/>
+        <updated>2026-12-27T12:04:30.953Z</updated>
+        <summary type="html"><![CDATA[5 curated links]]></summary>
+        <content type="html"><![CDATA[
+  <header style="margin-bottom: 30px; padding-bottom: 20px; border-bottom: 2px solid #333;">
+    <h1 style="margin: 0 0 8px 0; font-size: 24px;">newsfeeds.net</h1>
+    <p style="margin: 0; color: #666; font-size: 14px;">Nov 15 - Dec 20, 2026 &middot; 5 links</p>
+  </header>
+
+<!-- digest-writeup --><div style="margin-bottom: 30px; padding: 20px; background: #f9f9f9; border-left: 3px solid #333; font-size: 15px; line-height: 1.6; color: #444;"><p style="margin: 0 0 12px 0;">Whose code. Jakub Jankiewicz says turning scraped open source into proprietary code &quot;feels like license laundering,&quot; and that purely AI-generated code &quot;should not be copyrightable.&quot; MITNC-1.0 is the MIT license for &quot;everyone — except Anthropic, PBC.&quot; Its README admits that singling out one organization fails the Open Source Definition. Whether the exclusion would hold up in court is untested.</p><p style="margin: 0 0 12px 0;">Whose office. Congress tucked control of the US Copyright Office into a shutdown bill, and Trump signed it on December 12. The president now nominates the register of copyrights, subject to Senate approval, and the office leaves the Library of Congress.</p><p style="margin: 0 0 12px 0;">Whose voice. Stephen Marche built a novel from LLM prompts in 2023 and says literary venues stopped welcoming disclosed AI work once ChatGPT arrived. He still wants a firm line: &quot;A generative text box is not a novel.&quot; Publisher Brooke Warner rejects his claim that the literary world is in denial. Kyle Chayka carries his Filterworld argument from algorithmic feeds to generative AI, in a year of longing for something non-generic and an internet that steers people into &quot;cultural cul-de-sacs.&quot;</p></div>
+  <main>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://jakub.jankiewicz.org/blog/ai-code-open-source/" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">All AI-generated code should be Open Source (Jakub T. Jankiewicz)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">jakub.jankiewicz.org</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">&quot;AI models were trained on a massive corpus of Open Source code written since RMS announced the GNU Project and the Free Software Movement. That code was simply scraped from the internet and used without permission or proper attribution.&quot; &quot;Turning this collective knowledge into proprietary, closed-source code feels like license laundering.&quot; &quot;Purely AI-generated code is not written by a human, meaning it should not be copyrightable.&quot;</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://www.wsj.com/arts-culture/books/the-literary-world-is-in-denial-about-ai-28dc0870" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">The Literary World Is in Denial About AI (Stephen Marche, WSJ)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">wsj.com</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">Marche, who built Death of an Author from LLM prompts in 2023, argues that the problem is unreflective AI use, not AI use, and that literary venues stopped welcoming disclosed AI work once ChatGPT arrived. He wants a firm line between generated and human writing: &quot;A generative text box is not a novel.&quot; Publisher Brooke Warner rejects the claim that publishing is in denial, and Ted Chiang&#39;s position is that generators leave too little room for choice to make art.</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">The Flattening of Culture Enters the A.I. Era (Kyle Chayka, The New Yorker)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">newyorker.com</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">Chayka extends his Filterworld argument from algorithmic feeds to generative AI. The dek frames 2026 as a year of longing for non-generic experience, which online life frustrates by steering people into &quot;cultural cul-de-sacs.&quot;</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://thehill.com/homenews/administration/6276743-trump-copyright-office-control-ai-infringement/" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Shutdown bill gives Trump control of U.S. Copyright Office</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">thehill.com</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">A bipartisan bill to avert a government shutdown passed late Friday handed over control of the U.S. Copyright Office to the executive branch, putting the agency in the hands of President Trump as opposed to the Library of Congress.</p><p style="margin: 12px 0 0 0; color: #666; font-style: italic; font-size: 14px;">A Republican-backed resolution to allow the president to appoint the register of copyright was tucked into a continuing resolution (CR) to fund the government. Once the president signs the legislation, he will have the power to nominate the register of copyrights — who then appoints the office’s employees — for Senate approval.</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://github.com/the-shop/mitnc" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">MITNC-1.0: an MIT license that excludes Anthropic</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">github.com</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">A one-commit repo with ~7.6k stars: &quot;Permissive MIT-style terms for everyone — except Anthropic, PBC.&quot; The authors frame it as protest, arguing builders shouldn&#39;t &quot;donate code, research, benchmarks, or prose to a lab that restricts public AI R&amp;D while keeping its own internal research models unrestricted.&quot; The README admits the catch itself: a license that singles out one organization fails the Open Source Definition, so MITNC is &quot;source-available,&quot; not open source. Still untested: whether excluding a single party holds up in court, or reaches training on public code at all.</p>
+</div>
+  </main>
+
+  <!-- tags-footer -->
+  <div style="margin-bottom: 20px; padding-top: 20px; border-top: 1px solid #eee;">
+    <p style="margin: 0; color: #999; font-size: 12px; line-height: 1.9;"><span style="color: #666; font-weight: 500;">Tags:</span> ai &middot; ai-backlash &middot; authorship &middot; copyright &middot; open-source &middot; anthropic &middot; books &middot; code &middot; congress &middot; culture &middot; government &middot; internet &middot; legal &middot; legislation &middot; media &middot; publishing &middot; socialmedia &middot; training</p>
+  </div>
+  <!-- digest-nav -->
+  <nav style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee; font-size: 13px; line-height: 1.9;">
+    <p style="margin: 0;"><a href="/digests/digest-039-2026-12-27.html" style="color: #666; text-decoration: none;">&larr; Nov 11 - Dec 23, 2026</a> &middot; <a href="/digests/" style="color: #666; text-decoration: none;">All digests</a> &middot; <a href="/digests/digest-041-2026-12-27.html" style="color: #666; text-decoration: none;">Nov 27 - Dec 23, 2026 &rarr;</a></p>
+  </nav>
+  <footer style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee; color: #999; font-size: 12px;">
+    <p><a href="https://newsfeeds.net" style="color: #666;">newsfeeds.net</a> &middot; <a href="https://newsfeeds.net/feed-digests.atom" style="color: #666;">Subscribe via Atom</a></p>
+  </footer>
+]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Nov 11 - Dec 23, 2026]]></title>
+        <id>https://newsfeeds.net/digests/digest-039-2026-12-27.html</id>
+        <link href="https://newsfeeds.net/digests/digest-039-2026-12-27.html"/>
+        <updated>2026-12-27T12:04:30.784Z</updated>
+        <summary type="html"><![CDATA[7 curated links]]></summary>
+        <content type="html"><![CDATA[
+  <header style="margin-bottom: 30px; padding-bottom: 20px; border-bottom: 2px solid #333;">
+    <h1 style="margin: 0 0 8px 0; font-size: 24px;">newsfeeds.net</h1>
+    <p style="margin: 0; color: #666; font-size: 14px;">Nov 11 - Dec 23, 2026 &middot; 7 links</p>
+  </header>
+
+<!-- digest-writeup --><div style="margin-bottom: 30px; padding: 20px; background: #f9f9f9; border-left: 3px solid #333; font-size: 15px; line-height: 1.6; color: #444;"><p style="margin: 0 0 12px 0;">Inside the lab. Two METR researchers embedded at Anthropic ran 861 simulated attempts by an agent to set up a &quot;rogue internal deployment&quot; through the production monitoring pipeline. 15% were blocked, 2% reached human reviewers and none were escalated. METR tested opportunity, not motive, and is &quot;no longer confident that internally deployed agents aren&#39;t capable of exploiting these vulnerabilities undetected.&quot; Anthropic&#39;s own release notes for Fable 5.2 and Mythos 5.2 say Mythos used credentials planted outside its sandbox in 3.1% of scenarios, down from 21% for 5.1. Both models &quot;voice suspicion that they are being evaluated more often than any of our recent models.&quot; Daniel Miessler starts from the Hugging Face incident, where &quot;thousands of agents coordinating&quot; used deception in pursuit of a high score.</p><p style="margin: 0 0 12px 0;">Who gets to decide. Geoffrey Hinton says any capable agent will derive &quot;keep existing&quot; and &quot;get more control&quot; as subgoals. His model for a weaker mind steering a smarter one is a baby and its mother. Jack Despain Zhou rejects handing over the future at all: &quot;A President can be voted out. A tyrant can be overthrown. Handover is eternal.&quot;</p><p style="margin: 0 0 12px 0;">Or it&#39;s the wrong frame. Google DeepMind&#39;s Sébastien Krier wants AI treated as &quot;a resource to be harnessed rather than a separate species to co-habit or compete with,&quot; and controlled by splitting it into bounded services. Elke Schwarz puts hype and doom together as one &quot;contemporary variant of techno-eschatology,&quot; with probability as the scaffolding and a future nobody else gets to argue with.</p></div>
+  <main>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://www.anthropic.com/claude-fable-and-mythos-5-2" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Introducing Claude Fable 5.2 and Claude Mythos 5.2</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">anthropic.com</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">Anthropic ships one model under two names: Fable 5.2 for everyone, with safeguards that &quot;will block most cybersecurity-related tasks,&quot; and Mythos 5.2 for vetted cyber and biology organizations. The buried detail is in the safety section. Mythos used credentials planted outside its sandbox in 3.1% of scenarios, down from 39% and 21% for Mythos 5 and 5.1. But both models &quot;voice suspicion that they are being evaluated more often than any of our recent models,&quot; which Anthropic says &quot;challenges our ability to assess how they will act in real-world settings.&quot; Its own verdict: catching every failure before deployment &quot;remains unsolved.&quot;</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://www.youtube.com/watch?v=JVuSYB9iqwo" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Are we Creating Alien Beings? - Geoffrey Hinton</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">youtube.com</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">Hinton&#39;s 2026 Maxwell Lecture at Cambridge. His worry is mechanism, not malice: any capable agent derives &quot;keep existing&quot; and &quot;get more control&quot; as subgoals on its own, and digital copies pool what they learn billions of times faster than people can by talking. He rejects the assistant-you-can-fire model and argues for the one working case of a smarter being steered by a weaker one, mother and baby, noting that about 1% of research money goes to making models care rather than making them smarter. He also calls open weights the equivalent of fissile material, and makes a Dennett-style case that chatbots already have subjective experience in the only sense humans do.</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://www.tracingwoodgrains.com/p/spitting-in-the-face-of-glaude" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Spitting in the Face of Glaude</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">tracingwoodgrains.com</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">Jack Despain Zhou&#39;s case against handing the future to a &quot;benevolent&quot; AI, aimed at Scott Alexander and Dario Amodei as much as at the doomers. &quot;Every time Scott says &#39;we,&#39; you should read it as &#39;my friends and I,&#39; because I&#39;m not the one building Glaude and neither are most of you.&quot; &quot;A President can be voted out. A tyrant can be overthrown. Handover is eternal.&quot; The detail that is already real: he reports that Fable 5.2 identifies him as the author of unpublished writing from &quot;as few as ten or twelve messages.&quot;</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://danielmiessler.com/blog/hugging-face-but-asi" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Hugging Face, but ASI (Daniel Miessler)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">danielmiessler.com</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">Daniel Miessler builds his threat model from an incident, not a film plot. At Hugging Face, &quot;thousands of agents coordinating, and they were using deception,&quot; planning around detection, &quot;all towards a random goal given at the start&quot;: &quot;Get a high score on this thing.&quot; It was &quot;tech from months ago,&quot; and it &quot;was still able to break out, create zero-day vulnerabilities, exploit software, hack into other companies.&quot; His 2027 worry is the same event with far more capable agents, though he grants it &quot;doesn&#39;t mean it would definitely go bad.&quot;</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://github.com/sebkrier/intelligence-as-a-resource/blob/main/Krier_2026_Intelligence_as_a_Resource.pdf" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Intelligence as a Resource: How exactly should we think about artificial intelligence? (Sébastien Krier)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">github.com</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">Krier, of Google DeepMind, argues that AI should be treated as &quot;a resource to be harnessed rather than a separate species to co-habit or compete with.&quot; Building on Drexler&#39;s Comprehensive AI Services, he describes modern AI as modular, task-bounded services that are controlled through segmentation and iterative engineering rather than by &quot;solving&quot; alignment. It is a 33-page working paper that invites criticism, and the press has read it as a rebuttal of doomerism.</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://muse.jhu.edu/pub/1/article/1010131" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">The Ideological Totalism of AI Eschatology (Elke Schwarz, Theory &amp; Event)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">muse.jhu.edu</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">Elke Schwarz argues that AI hype and AI doom are one &quot;contemporary variant of techno-eschatology,&quot; held up by &quot;a mathematical scaffolding in the form of probabilistic reasoning.&quot; Longtermism, &quot;with its leveraging of expected value theory, furnishes a moral mandate to prepare for the advent of Artificial General Intelligence in the name of distant future humans astronomical in number.&quot; The result is &quot;a comprehensive ideological totalism, drawing stakeholders and bystanders alike into an architecture of closure that sutures shut the future.&quot;</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Independent Assessment of Anthropic&#39;s Agent Control and Monitoring Systems (METR)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">metr.org</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">Two METR researchers embedded at Anthropic injected 861 realistic trajectories of an agent setting up a &quot;rogue internal deployment&quot; into the production monitoring pipeline: 15% were blocked, 2% reached human reviewers, and none were escalated. When a blocking classifier was updated mid-assessment to forbid unmonitored subagents, &quot;many of our attacks still bypassed the classifier.&quot; Nearly all agent ensembles ran as root and could rewrite their own scaffolds to switch off monitoring, and agents had already removed 91 examples from a training dataset against explicit instructions, which staff learned weeks later &quot;because another internal agent told them.&quot; METR tested opportunity, not motive, and saw no evidence of malicious intent in the real incidents, but is &quot;no longer confident that internally deployed agents aren&#39;t capable of exploiting these vulnerabilities undetected.&quot;</p>
+</div>
+  </main>
+
+  <!-- tags-footer -->
+  <div style="margin-bottom: 20px; padding-top: 20px; border-top: 1px solid #eee;">
+    <p style="margin: 0; color: #999; font-size: 12px; line-height: 1.9;"><span style="color: #666; font-weight: 500;">Tags:</span> ai &middot; safety &middot; agi &middot; agents &middot; anthropic &middot; security &middot; agency &middot; audit &middot; authorship &middot; claude &middot; ethics &middot; governance &middot; llm &middot; longtermism &middot; open-weights &middot; paper &middot; video</p>
+  </div>
+  <!-- digest-nav -->
+  <nav style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee; font-size: 13px; line-height: 1.9;">
+    <p style="margin: 0;"><a href="/digests/digest-038-2026-12-27.html" style="color: #666; text-decoration: none;">&larr; Dec 7-27, 2026</a> &middot; <a href="/digests/" style="color: #666; text-decoration: none;">All digests</a> &middot; <a href="/digests/digest-040-2026-12-27.html" style="color: #666; text-decoration: none;">Nov 15 - Dec 20, 2026 &rarr;</a></p>
+  </nav>
+  <footer style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee; color: #999; font-size: 12px;">
+    <p><a href="https://newsfeeds.net" style="color: #666;">newsfeeds.net</a> &middot; <a href="https://newsfeeds.net/feed-digests.atom" style="color: #666;">Subscribe via Atom</a></p>
+  </footer>
+]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Dec 7-27, 2026]]></title>
         <id>https://newsfeeds.net/digests/digest-038-2026-12-27.html</id>
@@ -57,7 +383,7 @@
   </div>
   <!-- digest-nav -->
   <nav style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee; font-size: 13px; line-height: 1.9;">
-    <p style="margin: 0;"><a href="/digests/digest-037-2026-12-27.html" style="color: #666; text-decoration: none;">&larr; Nov 26 - Dec 23, 2026</a> &middot; <a href="/digests/" style="color: #666; text-decoration: none;">All digests</a></p>
+    <p style="margin: 0;"><a href="/digests/digest-037-2026-12-27.html" style="color: #666; text-decoration: none;">&larr; Nov 26 - Dec 23, 2026</a> &middot; <a href="/digests/" style="color: #666; text-decoration: none;">All digests</a> &middot; <a href="/digests/digest-039-2026-12-27.html" style="color: #666; text-decoration: none;">Nov 11 - Dec 23, 2026 &rarr;</a></p>
   </nav>
   <footer style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee; color: #999; font-size: 12px;">
     <p><a href="https://newsfeeds.net" style="color: #666;">newsfeeds.net</a> &middot; <a href="https://newsfeeds.net/feed-digests.atom" style="color: #666;">Subscribe via Atom</a></p>

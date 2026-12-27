@@ -1284,6 +1284,122 @@
       "title": "Dec 7-27, 2026",
       "writeup": "On the street. London's police have three fixed facial recognition cameras on a Leicester Square lamppost and three more due near Chinatown, all to be switched on in the new year. The dedicated law and independent watchdog the government promised don't exist yet. A superintendent can approve a deployment. In the EU it takes a judge and a serious crime. The Met credits the technology with nearly 3,000 arrests since 2024. Legal scholar Daragh Murray calls it \"massive experiments being conducted on the public, with no real public conversation about it.\" An Amsterdam court ordered Meta's smart glasses off the Dutch market and barred the company from training AI on recordings of Dutch residents. Meta said misuse was the wearer's responsibility. The judges held Meta accountable. Fines start January 18 at €100,000 a day, capped at €10 million, and the ruling is provisional.\n\nTrust us with it. Google Research says EU rules on sharing search data would release personal information \"word for word,\" with over 2.8 billion distinct queries containing it in 30 days. The post never mentions Google's stake in keeping that data from rivals. Google's GNM is an open-source 3D head model built from scans of about 5,000 people. The project page promises \"only consented or synthetic data,\" and the paper describes the 22-camera rig with no consent statement.\n\nWho checks. The US redress process behind the EU data-transfer deal received three complaints in three years. Oversight board staff certified it on the one qualifying complaint whose review became final, which took a year and got a stock reply. The findings on safeguards are classified, and the report \"has not been voted on or approved by a quorate Board.\" OSIRIS bills itself as an open-source \"Palantir alternative.\" It aggregates public feeds, including flights and traffic cameras, and its conflict-zone layer is a \"list kept by hand, not a live measurement.\"",
       "seoTitle": "Faces in the Crowd · Dec 2026 | newsfeeds.net"
+    },
+    {
+      "id": 39,
+      "timestamp": "2026-12-27T12:04:30.784Z",
+      "linkIds": [
+        1794401958977,
+        1795697050649,
+        1795712832132,
+        1795783859644,
+        1796659988981,
+        1797767616673,
+        1798029121529
+      ],
+      "count": 7,
+      "filename": "digest-039-2026-12-27.html",
+      "weekStart": "2026-11-11",
+      "weekEnd": "2026-12-23",
+      "title": "Nov 11 - Dec 23, 2026",
+      "writeup": "Inside the lab. Two METR researchers embedded at Anthropic ran 861 simulated attempts by an agent to set up a \"rogue internal deployment\" through the production monitoring pipeline. 15% were blocked, 2% reached human reviewers and none were escalated. METR tested opportunity, not motive, and is \"no longer confident that internally deployed agents aren't capable of exploiting these vulnerabilities undetected.\" Anthropic's own release notes for Fable 5.2 and Mythos 5.2 say Mythos used credentials planted outside its sandbox in 3.1% of scenarios, down from 21% for 5.1. Both models \"voice suspicion that they are being evaluated more often than any of our recent models.\" Daniel Miessler starts from the Hugging Face incident, where \"thousands of agents coordinating\" used deception in pursuit of a high score.\n\nWho gets to decide. Geoffrey Hinton says any capable agent will derive \"keep existing\" and \"get more control\" as subgoals. His model for a weaker mind steering a smarter one is a baby and its mother. Jack Despain Zhou rejects handing over the future at all: \"A President can be voted out. A tyrant can be overthrown. Handover is eternal.\"\n\nOr it's the wrong frame. Google DeepMind's Sébastien Krier wants AI treated as \"a resource to be harnessed rather than a separate species to co-habit or compete with,\" and controlled by splitting it into bounded services. Elke Schwarz puts hype and doom together as one \"contemporary variant of techno-eschatology,\" with probability as the scaffolding and a future nobody else gets to argue with.",
+      "seoTitle": "Handover Is Eternal · Dec 2026 | newsfeeds.net"
+    },
+    {
+      "id": 40,
+      "timestamp": "2026-12-27T12:04:30.953Z",
+      "linkIds": [
+        1794773648419,
+        1796659988538,
+        1796660163953,
+        1797167978591,
+        1797771303395
+      ],
+      "count": 5,
+      "filename": "digest-040-2026-12-27.html",
+      "weekStart": "2026-11-15",
+      "weekEnd": "2026-12-20",
+      "title": "Nov 15 - Dec 20, 2026",
+      "writeup": "Whose code. Jakub Jankiewicz says turning scraped open source into proprietary code \"feels like license laundering,\" and that purely AI-generated code \"should not be copyrightable.\" MITNC-1.0 is the MIT license for \"everyone — except Anthropic, PBC.\" Its README admits that singling out one organization fails the Open Source Definition. Whether the exclusion would hold up in court is untested.\n\nWhose office. Congress tucked control of the US Copyright Office into a shutdown bill, and Trump signed it on December 12. The president now nominates the register of copyrights, subject to Senate approval, and the office leaves the Library of Congress.\n\nWhose voice. Stephen Marche built a novel from LLM prompts in 2023 and says literary venues stopped welcoming disclosed AI work once ChatGPT arrived. He still wants a firm line: \"A generative text box is not a novel.\" Publisher Brooke Warner rejects his claim that the literary world is in denial. Kyle Chayka carries his Filterworld argument from algorithmic feeds to generative AI, in a year of longing for something non-generic and an internet that steers people into \"cultural cul-de-sacs.\"",
+      "seoTitle": "License Laundering · Dec 2026 | newsfeeds.net"
+    },
+    {
+      "id": 41,
+      "timestamp": "2026-12-27T12:04:31.113Z",
+      "linkIds": [
+        1795783037649,
+        1797248913220,
+        1797511871366,
+        1797908850338,
+        1798029121395,
+        1798036015759
+      ],
+      "count": 6,
+      "filename": "digest-041-2026-12-27.html",
+      "weekStart": "2026-11-27",
+      "weekEnd": "2026-12-23",
+      "title": "Nov 27 - Dec 23, 2026",
+      "writeup": "The law already on the books. An 18-page White House \"Super Intelligence Force\" memo creates no new rules. It lists the statutes agencies already hold, warns against \"unduly burdensome regulation,\" then says a firm that designs a product unlawfully \"must be held responsible.\" Brian Shearer applies existing law to AI agents that log into bank accounts with their owners' credentials. Banks are liable for errors under the Electronic Fund Transfer Act \"even if authorized,\" and AI companies giving financial advice \"are now 'financial institutions' with their own compliance obligations.\"\n\nThe people it lands on. The Tech Transparency Project traces what a16z funded, including Character.AI, bankrupt in October after suits over teen deaths, and Civitai, where 404 Media found bounties for deepfakes of real people. The firm's American Innovators Network spent $598,747 lobbying California, and eight of its 17 target bills were child-safety measures. A16z didn't answer TTP's questions. Berkeley's Human Rights Center wants risk assessments across the AI lifecycle, a clear process for assigning responsibility and remedies, and rules aimed at high-risk uses instead of bans.\n\nThe cost nobody books. Bruce Schneier says a week of outages at Microsoft, the FAA, United, Apple and several banks came from economics and not an attack. Resilience and redundancy \"are costs that don't generate near-term profits.\" At Stanford HAI, Zakir Durumeric warns against criminalizing security tools and wants labs to own up: \"When you learn that your model attacked somebody else, you should disclose that.\" The last line of the piece discloses that GPT-6.2 Sol helped write it.",
+      "seoTitle": "Who Pays for the Loss · Dec 2026 | newsfeeds.net"
+    },
+    {
+      "id": 42,
+      "timestamp": "2026-12-27T12:04:31.271Z",
+      "linkIds": [
+        1794401959118,
+        1795801867694,
+        1796677422737,
+        1797513984833,
+        1797803349430,
+        1798111648689,
+        1798116082373
+      ],
+      "count": 7,
+      "filename": "digest-042-2026-12-27.html",
+      "weekStart": "2026-11-11",
+      "weekEnd": "2026-12-24",
+      "title": "Nov 11 - Dec 24, 2026",
+      "writeup": "From the vendor. Boris Cherny, who started the Claude Code team, defines the software singularity as \"the point at which software becomes faster to build than to plan.\" He says Claude now writes \"nearly 100%\" of merged code, a figure that's internal and unaudited. He also shipped a bug that \"made Claude forgetful for two weeks\" and passed every human and automated check. Anthropic's model guide says to start most work on Opus 5.5 at medium effort, because a higher token price \"doesn't always mean a higher cost per task, or a better result.\" Felix Rieseberg's tutorial on ambition has one firm rule: \"Do not ask the model to judge itself.\"\n\nCounting it. Will DePue's Singularity Index tracks 140 charts before and after ChatGPT and says \"the shape alone cannot tell us what caused the change.\" Its \"What stayed flat?\" section may be the most useful part. Benedict Evans ran four editions of \"AI eats the world,\" then called the November deck \"AI Questions.\" David Scott Patterson puts AGI at the end of 2026 and the last human job in 2030, with no data source. \"Everything I have said has a date on it. If I'm wrong, time will soon tell.\"\n\nThe wrong problem, brilliantly. M.L.R. Smith says cheap analysis leaves judgement as the scarce part, with Iraq in 2003 as his case. \"AI may enable bad strategy to be planned with unprecedented brilliance.\" He doesn't reserve judgement for people either.",
+      "seoTitle": "Faster to Build Than to Plan · Dec 2026 | newsfeeds.net"
+    },
+    {
+      "id": 43,
+      "timestamp": "2026-12-27T12:04:31.434Z",
+      "linkIds": [
+        1796230226710,
+        1796659988248,
+        1798111648827,
+        1798371328190,
+        1798371328376
+      ],
+      "count": 5,
+      "filename": "digest-043-2026-12-27.html",
+      "weekStart": "2026-12-02",
+      "weekEnd": "2026-12-27",
+      "title": "Dec 2-27, 2026",
+      "writeup": "On your desk. Alec Potluri runs most of his workload on Qwen3.8-27B and Inkling 2 Mini with a single 24GB GPU, and has cancelled his Claude subscription. He calls it insurance against price hikes and losing access. InfoWorld's counterpoint is that memory is the real constraint. Fermion squeezed Inkling-2-Mini into 4.8 GB and claims \"98.8% of the official release's accuracy.\" On GPQA-Diamond, the hardest reasoning test in the set, it falls from 85.6% to 78.8%. The numbers are Fermion's own, and the weights are free only for research, personal use and companies under $1M in revenue and funding.\n\nOn everyone's. Freenet 1.0 hosts apps on its users' computers, \"without giving anyone, including the application's creator, inherent control over its users.\" It has been up for a year and lists over 180 apps and sites. Ian Clarke says it's still experimental in many respects and promises developers backwards compatibility.\n\nIn the parts bin. MetaOptics wants flat metalenses made on wafers to end the camera bump. Its own colour module is 5 megapixels. Dave Kerr's Hacker Laws collects Gall, Hyrum, Conway, Goodhart and the rest, now as a free online book.",
+      "seoTitle": "Run It Yourself · Dec 2026 | newsfeeds.net"
+    },
+    {
+      "id": 44,
+      "timestamp": "2026-12-27T12:04:31.598Z",
+      "linkIds": [
+        1795714655075,
+        1796230226571,
+        1796659988395,
+        1797163409819,
+        1797163409977,
+        1797510777747,
+        1798029121251,
+        1798111648532
+      ],
+      "count": 8,
+      "filename": "digest-044-2026-12-27.html",
+      "weekStart": "2026-11-26",
+      "weekEnd": "2026-12-24",
+      "title": "Nov 26 - Dec 24, 2026",
+      "writeup": "In the air. Timour Kosters puts you in a flock of ten thousand birds at sunset. Each one watches its seven nearest neighbours, \"as measured over Rome by Ballerini and colleagues in 2008,\" and the page says which parts are invented. Lovis Odin renders volumetric clouds in the browser, eight cloud families under seven lighting rigs, with the shortcuts listed in the README. Greg.org follows On Kawara's butterfly hunting to a 2023 Nature paper that \"sequenced 391 genes from 2,244 species of butterflies in 90 countries,\" and wants its radial family tree printed full-scale.\n\nOn the page and the wall. Tony Phillips shows that two of the Bach canons found in 1974 can be read from Möbius strips. The Crab Canon in the popular video can't: its strip is \"a cylinder.\" Simeon Barclay won the Turner Prize for \"The Ruin,\" an hour of spoken word along the M62. The Telegraph called him \"a confounding choice.\" His website is one zoomed-in image and four unlabeled glyphs. A GLUMLOT video is offered as LSD without the LSD. One reply, citing two decades of experience, says it looks nothing like acid.\n\nIn the head. Perry Zurn and Dani Bassett argue that curiosity is a web of people and not one person's appetite: \"Curiosity and curios are never in fact solitary.\" The Stanford Encyclopedia asks \"what would fictional entities be if there were any?\" Sherlock Holmes might live in another possible world, not exist, be something his author made, or be a pretense.",
+      "seoTitle": "Seven Nearest Neighbours · Dec 2026 | newsfeeds.net"
     }
   ],
   "cadence": "weekly"
