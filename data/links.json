@@ -1,6 +1,36 @@
 {
   "links": [
     {
+      "id": 1798371328376,
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "source": "Freenet 1.0 (Ian Clarke)",
+      "pullQuote": "Ian Clarke calls Freenet \"a decentralized replacement for the World Wide Web\": apps run on the computers of the people using them, \"without giving anyone, including the application's creator, inherent control over its users.\" This is the ground-up rewrite, not the 2000-era Freenet, which carries on as Hyphanet. The network has been up for a year and lists over 180 apps and sites. The firm promise in 1.0 is backwards compatibility for developers. Clarke says the rest is \"in many respects\" still experimental, and that some problems won't surface until more people use it.",
+      "tags": [
+        "internet",
+        "networks",
+        "protocol",
+        "open-source"
+      ],
+      "isPinned": false,
+      "timestamp": "2026-12-27T11:35:28.376Z",
+      "visits": 0
+    },
+    {
+      "id": 1798371328190,
+      "url": "https://www.yolegroup.com/player-interviews/beyond-the-camera-bump-an-interview-with-metaoptics/",
+      "source": "Beyond the camera bump: An interview with MetaOptics (Yole Group)",
+      "pullQuote": "A market-research firm interviews a vendor it covers: Mark Thng, executive chairman of Singapore's MetaOptics, on swapping stacked molded lenses for flat metalenses patterned on wafers like chips. The pitch is a phone with no camera bump. Metasurfaces already ship in volume, with Yole pointing to Face ID in the iPhone 17, the iPad Pro and Xiaomi's CIVI 5 Pro, but those are sensing parts, not the main camera. MetaOptics' own colour module is 5 megapixels, a long way from a flagship sensor, and Yole's view is that manufacturing scale, not optics, will decide who wins.",
+      "tags": [
+        "hardware",
+        "technology",
+        "optics",
+        "camera"
+      ],
+      "isPinned": false,
+      "timestamp": "2026-12-27T11:35:28.190Z",
+      "visits": 0
+    },
+    {
       "id": 1798124482325,
       "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
       "source": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands (Reuters)",
@@ -12680,5 +12710,5 @@
     }
   ],
   "version": "1.1.0",
-  "lastUpdated": "2026-12-24T15:01:22.325Z"
+  "lastUpdated": "2026-12-27T11:35:28.376Z"
 }

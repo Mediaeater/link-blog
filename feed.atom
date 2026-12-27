@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://newsfeeds.net/</id>
     <title>Mediaeater Digest</title>
-    <updated>2026-12-24T15:01:22.325Z</updated>
+    <updated>2026-12-27T11:35:28.376Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Mediaeater</name>
@@ -11,6 +11,20 @@
     <link rel="alternate" href="https://newsfeeds.net/"/>
     <link rel="self" href="https://newsfeeds.net/feed.atom"/>
     <subtitle>Latest links and resources</subtitle>
+    <entry>
+        <title type="html"><![CDATA[Freenet 1.0 (Ian Clarke)]]></title>
+        <id>tag:newsfeeds.net,2026:link/1798371328376</id>
+        <link href="https://freenet.org/about/news/freenet-1-0/"/>
+        <updated>2026-12-27T11:35:28.376Z</updated>
+        <summary type="html"><![CDATA[Tags: internet, networks, protocol, open-source]]></summary>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Beyond the camera bump: An interview with MetaOptics (Yole Group)]]></title>
+        <id>tag:newsfeeds.net,2026:link/1798371328190</id>
+        <link href="https://www.yolegroup.com/player-interviews/beyond-the-camera-bump-an-interview-with-metaoptics/"/>
+        <updated>2026-12-27T11:35:28.190Z</updated>
+        <summary type="html"><![CDATA[Tags: hardware, technology, optics, camera]]></summary>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Dutch court orders Meta to halt sales of smart glasses in the Netherlands (Reuters)]]></title>
         <id>tag:newsfeeds.net,2026:link/1798124482325</id>
