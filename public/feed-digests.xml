@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://newsfeeds.net/feed-digests.atom</id>
     <title>newsfeeds.net - Weekly Digests</title>
-    <updated>2026-11-07T14:41:29.902Z</updated>
+    <updated>2026-12-27T11:57:05.289Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Mediaeater</name>
@@ -11,6 +11,120 @@
     <link rel="alternate" href="https://newsfeeds.net/"/>
     <link rel="self" href="https://newsfeeds.net/feed-digests.atom"/>
     <subtitle>Weekly digest roundups of curated links on media, technology, AI, copyright, and digital culture.</subtitle>
+    <entry>
+        <title type="html"><![CDATA[Dec 7-27, 2026]]></title>
+        <id>https://newsfeeds.net/digests/digest-038-2026-12-27.html</id>
+        <link href="https://newsfeeds.net/digests/digest-038-2026-12-27.html"/>
+        <updated>2026-12-27T11:57:05.289Z</updated>
+        <summary type="html"><![CDATA[6 curated links]]></summary>
+        <content type="html"><![CDATA[
+  <header style="margin-bottom: 30px; padding-bottom: 20px; border-bottom: 2px solid #333;">
+    <h1 style="margin: 0 0 8px 0; font-size: 24px;">newsfeeds.net</h1>
+    <p style="margin: 0; color: #666; font-size: 14px;">Dec 7-27, 2026 &middot; 6 links</p>
+  </header>
+
+<!-- digest-writeup --><div style="margin-bottom: 30px; padding: 20px; background: #f9f9f9; border-left: 3px solid #333; font-size: 15px; line-height: 1.6; color: #444;"><p style="margin: 0 0 12px 0;">On the street. London&#39;s police have three fixed facial recognition cameras on a Leicester Square lamppost and three more due near Chinatown, all to be switched on in the new year. The dedicated law and independent watchdog the government promised don&#39;t exist yet. A superintendent can approve a deployment. In the EU it takes a judge and a serious crime. The Met credits the technology with nearly 3,000 arrests since 2024. Legal scholar Daragh Murray calls it &quot;massive experiments being conducted on the public, with no real public conversation about it.&quot; An Amsterdam court ordered Meta&#39;s smart glasses off the Dutch market and barred the company from training AI on recordings of Dutch residents. Meta said misuse was the wearer&#39;s responsibility. The judges held Meta accountable. Fines start January 18 at €100,000 a day, capped at €10 million, and the ruling is provisional.</p><p style="margin: 0 0 12px 0;">Trust us with it. Google Research says EU rules on sharing search data would release personal information &quot;word for word,&quot; with over 2.8 billion distinct queries containing it in 30 days. The post never mentions Google&#39;s stake in keeping that data from rivals. Google&#39;s GNM is an open-source 3D head model built from scans of about 5,000 people. The project page promises &quot;only consented or synthetic data,&quot; and the paper describes the 22-camera rig with no consent statement.</p><p style="margin: 0 0 12px 0;">Who checks. The US redress process behind the EU data-transfer deal received three complaints in three years. Oversight board staff certified it on the one qualifying complaint whose review became final, which took a year and got a stock reply. The findings on safeguards are classified, and the report &quot;has not been voted on or approved by a quorate Board.&quot; OSIRIS bills itself as an open-source &quot;Palantir alternative.&quot; It aggregates public feeds, including flights and traffic cameras, and its conflict-zone layer is a &quot;list kept by hand, not a live measurement.&quot;</p></div>
+  <main>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://osirisai.live/" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">OSIRIS: open-source real-time global intelligence dashboard</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">osirisai.live</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">It bills itself as an open-source &quot;Palantir alternative,&quot; but it is an aggregator of public feeds: OpenSky flights, DOT traffic cameras, USGS, NASA FIRMS, GDELT and OpenSanctions, plus in-browser recon tools. The README admits its conflict-zone layer is a &quot;list kept by hand, not a live measurement.&quot; The repo&#39;s description ends in what looks like a pump.fun token address, and the README&#39;s demo link points to a different domain than this one.</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://documents.pclob.gov/prod/Documents/OversightReport/e83599d0-9e21-434a-b129-2d9e10843a7a/PCLOB%202026%20Review%20of%20the%20E.O.%2014086%20Redress%20Mechanism.pdf" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">First Annual Review of the E.O. 14086 Signals Intelligence Redress Mechanism (PCLOB staff report)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">documents.pclob.gov</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">The redress mechanism behind the EU&#39;s July 2023 adequacy decision for U.S. data transfers received three complaints in three years. PCLOB staff &quot;certifies that the redress mechanism ... is processing complaints consistent with the Executive Order&quot; based on &quot;the only qualifying complaint whose review became final.&quot; That complaint, filed through Austria&#39;s data protection authority, took a year and got the stock reply that the review &quot;either did not identify any covered violation or I ... issued a determination requiring appropriate remediation.&quot; The safeguards and compliance findings are classified, and the report, listing a single Board member, &quot;has not been voted on or approved by a quorate Board.&quot;</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://google.github.io/GNM/" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">GNM: Generative aNthropometric Model (Google)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">google.github.io</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">An open-source (Apache 2.0) 3D model of the human head, released under Google&#39;s GitHub organization and pitched as &quot;the blueprint for digital humans.&quot; The project page gives no numbers, but the GNM Head technical report does: scans of about 5,000 people, a 17,821-vertex mesh covering face, eyeballs, teeth and tongue, and a mean scan-fitting error of 0.748 mm against 0.971 mm for FLAME, the standard academic head model. The page promises &quot;only consented or synthetic data&quot; and says &quot;predicted parameters are not uniquely identifying,&quot; but the paper describes its 22-camera capture rig without any consent statement.</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Why Europe&#39;s Search Data Sharing Mandate Puts Users&#39; Privacy at Risk (Google Research)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">research.google</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">Google Research says the European Commission&#39;s anonymization rules for DMA search-data sharing &quot;force a huge volume of personal information to be released word for word&quot;: over 2.8 billion distinct queries with detected personal information in 30 days, and an AI model that located 79% of local searches in Ireland to within a median 2.9 km. You know it&#39;s bad when Google is the one calling it out, though it&#39;s the pot calling the kettle black. The post never mentions Google&#39;s stake in not handing its search data to rivals, says nothing about how Google itself keeps those same logs, and offers instead: &quot;At Google, we have decades of experience safely handling these queries.&quot; Most of its figures measure what is exposed or linkable, not confirmed re-identifications.</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Dutch court orders Meta to halt sales of smart glasses in the Netherlands (Reuters)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">reuters.com</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">The Amsterdam District Court has ordered Meta&#39;s smart glasses off the Dutch market immediately, in a case brought by the consumer association Consumentenbond with the rights groups Offlimits and The Firewall. The order reaches past sales: Meta may not process recordings of Dutch residents or train AI models on them, and fines of €100,000 a day start on January 18, capped at €10 million. Meta argued that misuse was the wearer&#39;s responsibility, and the judges held the company accountable for selling the glasses without effective safeguards for bystanders. The ruling is provisional and covers one country, and a €10 million cap is small next to Meta&#39;s revenue.</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">London&#39;s new live facial recognition cameras blur the lines between security and privacy (CNN)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">cnn.com</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">Live facial recognition in London is moving from temporary police vans to fixed cameras: three are already on a Leicester Square lamppost, three more are due near Chinatown, and the Met plans to switch them on in the new year. The government promised a dedicated law and an independent watchdog last month, but neither exists yet. In the EU, police need a judge&#39;s approval and a serious crime. In the UK, a superintendent can sign off. The Met credits the technology with nearly 3,000 arrests since 2024. Legal scholar Daragh Murray, who co-authored the only independent review of the Met&#39;s early trials, calls it &quot;massive experiments being conducted on the public, with no real public conversation about it.&quot;</p>
+</div>
+  </main>
+
+  <!-- tags-footer -->
+  <div style="margin-bottom: 20px; padding-top: 20px; border-top: 1px solid #eee;">
+    <p style="margin: 0; color: #999; font-size: 12px; line-height: 1.9;"><span style="color: #666; font-weight: 500;">Tags:</span> privacy &middot; surveillance &middot; eu &middot; google &middot; open-source &middot; ai &middot; facial-recognition &middot; frt &middot; government &middot; intelligence &middot; legal &middot; maps &middot; meta &middot; palantir &middot; policing &middot; regulation &middot; research &middot; search &middot; smart-glasses &middot; tool</p>
+  </div>
+  <!-- digest-nav -->
+  <nav style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee; font-size: 13px; line-height: 1.9;">
+    <p style="margin: 0;"><a href="/digests/digest-037-2026-12-27.html" style="color: #666; text-decoration: none;">&larr; Nov 26 - Dec 23, 2026</a> &middot; <a href="/digests/" style="color: #666; text-decoration: none;">All digests</a></p>
+  </nav>
+  <footer style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee; color: #999; font-size: 12px;">
+    <p><a href="https://newsfeeds.net" style="color: #666;">newsfeeds.net</a> &middot; <a href="https://newsfeeds.net/feed-digests.atom" style="color: #666;">Subscribe via Atom</a></p>
+  </footer>
+]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Nov 26 - Dec 23, 2026]]></title>
+        <id>https://newsfeeds.net/digests/digest-037-2026-12-27.html</id>
+        <link href="https://newsfeeds.net/digests/digest-037-2026-12-27.html"/>
+        <updated>2026-12-27T11:57:05.129Z</updated>
+        <summary type="html"><![CDATA[8 curated links]]></summary>
+        <content type="html"><![CDATA[
+  <header style="margin-bottom: 30px; padding-bottom: 20px; border-bottom: 2px solid #333;">
+    <h1 style="margin: 0 0 8px 0; font-size: 24px;">newsfeeds.net</h1>
+    <p style="margin: 0; color: #666; font-size: 14px;">Nov 26 - Dec 23, 2026 &middot; 8 links</p>
+  </header>
+
+<!-- digest-writeup --><div style="margin-bottom: 30px; padding: 20px; background: #f9f9f9; border-left: 3px solid #333; font-size: 15px; line-height: 1.6; color: #444;"><p style="margin: 0 0 12px 0;">The hurry. NSA told owners, operators and vendors of National Security Systems to &quot;immediately accelerate the transition to post-quantum cryptography.&quot; The reason it lists first is AI: frontier companies disclosed &quot;recent discoveries that impact the security of some cryptographic systems currently in use.&quot; The release names no algorithm and no attack cost. Ryan Hurst&#39;s explanation: &quot;AI is getting better at math.&quot; He wants hybrid ML-KEM now and ML-DSA next. Daniel J. Bernstein&#39;s 2022 lawsuit is the reason to read NSA advice closely. He sued after NIST failed to answer his FOIA requests about its dealings with NSA on post-quantum standards, and later records showed NSA staff outnumbering NIST staff on the non-public project team in 2016.</p><p style="margin: 0 0 12px 0;">The rumor. An AI lab can supposedly factor fast enough to break RSA. Niki Niyikiza points out that proof would be cheap, since RSA-2048 is one public 617-digit number: &quot;Until someone posts the two primes, what we have is a rumor.&quot; Google&#39;s Cogentic papers claim unconditional factoring in L_N[1/3] time. The constant is 105, far larger than the number field sieve&#39;s, so it&#39;s a result about proof and not a faster attack. Belfort&#39;s Bel-0 runs Llama 3.1 8B on prompts the server never decrypts, at 1.7 tokens per second on eight B200 GPUs against 88.9 in plaintext.</p><p style="margin: 0 0 12px 0;">Proved in Lean. Scott Aaronson now assumes &quot;any proof that comes directly from OpenAI or Anthropic is correct barring information to the contrary,&quot; because the labs back their claims with Lean certificates. Symbolic Software read all 222 of Anthropic&#39;s Claude-written notes and found real proofs of the wrong thing, including &quot;verified constant-time&quot; code that leaks on Apple M2 and AMD Zen 5. Most of the caveats were in Anthropic&#39;s own files. &quot;Titles and &#39;proved in Lean&#39; badges travel far faster than anyone can check the fine print.&quot; Symbolic sells audits. Google says its Lean proofs will come in a companion submission.</p></div>
+  <main>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://github.com/google-research/google-research/tree/4a7bc8ab0bc7/cogentic_research_papers" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Cogentic Research Papers (google-research)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">github.com</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">Ten papers Google says were produced by Cogentic, its multi-agent proof harness, six of them dropped Nov 25 on Gemini 4 with &quot;no human interaction other than the initial prompt.&quot; The headline claims are unconditional integer factoring in L_N[1/3] time and sub-quasi-polynomial discrete logs in small-characteristic fields. Read the constants before the headlines: the factoring bound is L_N[1/3, 105], a rigorous proof of the complexity class the number field sieve already reaches heuristically with a far smaller constant, not a faster attack on RSA. Each paper says a complete Lean 4 formalization exists and &quot;will be released in a companion submission,&quot; so for now the proofs are PDFs nobody outside Google can machine-check.</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://scottaaronson.blog/?p=10379" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT (Scott Aaronson)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">scottaaronson.blog</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">Scott Aaronson on a week in which OpenAI and Anthropic posted claimed proofs of VP ≠ VNP and of the matrix multiplication exponent ω = 9/4 straight to GitHub: &quot;they don&#39;t even bother to issue press releases anymore, they just upload papers.&quot; His rule now is that &quot;any proof that comes directly from OpenAI or Anthropic is correct barring information to the contrary,&quot; because the labs &quot;back up their claims with Lean certificates.&quot; He is also &quot;virtually certain&quot; the labs are sitting on results that break deployed cryptosystems, and declines to repeat the unverified specifics.</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://bel.belfortlabs.com/" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Bel · Encrypted chat (Belfort)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">bel.belfortlabs.com</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">Bel-0 runs Llama 3.1 8B under fully homomorphic encryption: &quot;the prompt is encrypted on the user&#39;s device, the server computes on it without ever decrypting it, and only the user can read the answer.&quot; The cost is the story. It manages 1.7 tokens per second on 8× B200 GPUs after a 4.8-second wait, against 88.9 for the same model in plaintext in Belfort&#39;s own side-by-side. The &quot;world&#39;s first&quot; claim and the 2029 cost-parity roadmap are the company&#39;s, and the chat page itself warns &quot;Do not submit real sensitive data.&quot;</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://niyikiza.com/posts/eves-revenge/" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Eve&#39;s Revenge: What if AI breaks RSA? (Niki A. Niyikiza)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">niyikiza.com</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">A rumor says an AI lab can factor fast enough to break RSA. Nothing has been demonstrated, and &quot;a real break would be cheap to prove, because RSA-2048 is a 617-digit number that has been public since 2001.&quot; If it happened, &quot;it will take the form of a back catalog becoming readable.&quot; Hybrid post-quantum key exchange already covers about 73% of human HTTPS requests at Cloudflare, but signatures lag, so the forger has more runway than the eavesdropper. &quot;Until someone posts the two primes, what we have is a rumor.&quot;</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">nsa.gov</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">NSA tells owners, operators and vendors of National Security Systems to “immediately accelerate the transition to post-quantum cryptography.” The trigger isn’t quantum. Frontier AI companies disclosed “recent discoveries that impact the security of some cryptographic systems currently in use,” and quantum comes second, “alongside the existing concerns.” The release names no algorithm, no lost security margin and no attack cost. The concrete ask is about procurement: firmware signatures and hardware roots of trust “may be difficult or impossible to update after acquisition.”</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Why the NSA wants you to hurry (Ryan Hurst)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">unmitigatedrisk.com</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">Hurst reads the NSA’s post-quantum push as pressure on buyers and vendors of systems that run for decades: “Equipment bought today may still be running in twenty years.” His explanation for the rush: “My bet is that the urgency has a simple explanation. AI is getting better at math.” Filippo Valsorda reads the same advisory as a warning that P-256 and Curve25519 are weaker than believed. Hurst isn’t sure, but agrees on the fix: hybrid ML-KEM now, ML-DSA next, because “by the time we have an attack everyone agrees is practical, we’ll wish we’d started years earlier.”</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://blog.cr.yp.to/20220805-nsa.html" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">NSA, NIST, and post-quantum cryptography: Announcing my second lawsuit against the U.S. government (Daniel J. Bernstein, 2022)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">blog.cr.yp.to</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">Bernstein sued in August 2022 after NIST failed to answer his FOIA requests for its communications with NSA about the post-quantum standardization project. His precedent is DSA, an NSA design whose origin stayed hidden until a FOIA suit forced it out. Records released later showed NSA staff outnumbering NIST staff on the non-public pqc@nist.gov team in 2016.</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Making sense of Anthropic&#39;s crypto dump (Symbolic Software)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">symbolic.software</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">Anthropic released 222 Claude-written cryptography and maths notes at once, nearly all stamped &quot;proved in Lean,&quot; and Symbolic Software read every one to list the ten worst. The pattern is real proofs of the wrong thing: an ML-DSA quantum reduction slower than breaking the scheme outright, a post-quantum password bound that goes vacuous after about 80,700 logins, and &quot;verified constant-time&quot; code that leaks on Apple M2 and AMD Zen 5. Most of the damning lines come from the notes&#39; own SOUNDNESS.md files, so the caveats were disclosed and the complaint is the packaging: &quot;titles and &#39;proved in Lean&#39; badges travel far faster than anyone can check the fine print.&quot; Symbolic sells audits and plugs its own work throughout, but concedes &quot;some of the pure-math and complexity notes in this repository check out cleanly.&quot;</p>
+</div>
+  </main>
+
+  <!-- tags-footer -->
+  <div style="margin-bottom: 20px; padding-top: 20px; border-top: 1px solid #eee;">
+    <p style="margin: 0; color: #999; font-size: 12px; line-height: 1.9;"><span style="color: #666; font-weight: 500;">Tags:</span> cryptography &middot; ai &middot; nsa &middot; security &middot; anthropic &middot; encryption &middot; government &middot; mathematics &middot; quantum &middot; audit &middot; claude &middot; google &middot; llm &middot; openai &middot; privacy &middot; research &middot; standards</p>
+  </div>
+  <!-- digest-nav -->
+  <nav style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee; font-size: 13px; line-height: 1.9;">
+    <p style="margin: 0;"><a href="/digests/digest-036-2026-11-07.html" style="color: #666; text-decoration: none;">&larr; Oct 18 - Nov 2, 2026</a> &middot; <a href="/digests/" style="color: #666; text-decoration: none;">All digests</a> &middot; <a href="/digests/digest-038-2026-12-27.html" style="color: #666; text-decoration: none;">Dec 7-27, 2026 &rarr;</a></p>
+  </nav>
+  <footer style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee; color: #999; font-size: 12px;">
+    <p><a href="https://newsfeeds.net" style="color: #666;">newsfeeds.net</a> &middot; <a href="https://newsfeeds.net/feed-digests.atom" style="color: #666;">Subscribe via Atom</a></p>
+  </footer>
+]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Oct 18 - Nov 2, 2026]]></title>
         <id>https://newsfeeds.net/digests/digest-036-2026-11-07.html</id>
@@ -57,7 +171,7 @@
   </div>
   <!-- digest-nav -->
   <nav style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee; font-size: 13px; line-height: 1.9;">
-    <p style="margin: 0;"><a href="/digests/digest-035-2026-11-07.html" style="color: #666; text-decoration: none;">&larr; Oct 24 - Nov 2, 2026</a> &middot; <a href="/digests/" style="color: #666; text-decoration: none;">All digests</a></p>
+    <p style="margin: 0;"><a href="/digests/digest-035-2026-11-07.html" style="color: #666; text-decoration: none;">&larr; Oct 24 - Nov 2, 2026</a> &middot; <a href="/digests/" style="color: #666; text-decoration: none;">All digests</a> &middot; <a href="/digests/digest-037-2026-12-27.html" style="color: #666; text-decoration: none;">Nov 26 - Dec 23, 2026 &rarr;</a></p>
   </nav>
   <footer style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee; color: #999; font-size: 12px;">
     <p><a href="https://newsfeeds.net" style="color: #666;">newsfeeds.net</a> &middot; <a href="https://newsfeeds.net/feed-digests.atom" style="color: #666;">Subscribe via Atom</a></p>
