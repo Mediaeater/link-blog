@@ -15,6 +15,44 @@
   ],
   "items": [
     {
+      "id": "1798371328376",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "title": "Freenet 1.0 (Ian Clarke)",
+      "date_published": "2026-12-27T11:35:28.376Z",
+      "tags": [
+        "internet",
+        "networks",
+        "protocol",
+        "open-source"
+      ],
+      "content_text": "Ian Clarke calls Freenet \"a decentralized replacement for the World Wide Web\": apps run on the computers of the people using them, \"without giving anyone, including the application's creator, inherent control over its users.\" This is the ground-up rewrite, not the 2000-era Freenet, which carries on as Hyphanet. The network has been up for a year and lists over 180 apps and sites. The firm promise in 1.0 is backwards compatibility for developers. Clarke says the rest is \"in many respects\" still experimental, and that some problems won't surface until more people use it.",
+      "summary": "Ian Clarke calls Freenet \"a decentralized replacement for the World Wide Web\": apps run on the computers of the people using them, \"without giving any...",
+      "content_html": "<blockquote>Ian Clarke calls Freenet &quot;a decentralized replacement for the World Wide Web&quot;: apps run on the computers of the people using them, &quot;without giving anyone, including the application&#039;s creator, inherent control over its users.&quot; This is the ground-up rewrite, not the 2000-era Freenet, which carries on as Hyphanet. The network has been up for a year and lists over 180 apps and sites. The firm promise in 1.0 is backwards compatibility for developers. Clarke says the rest is &quot;in many respects&quot; still experimental, and that some problems won&#039;t surface until more people use it.</blockquote>\n<p><strong>Tags:</strong> internet, networks, protocol, open-source</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
+      "id": "1798371328190",
+      "url": "https://www.yolegroup.com/player-interviews/beyond-the-camera-bump-an-interview-with-metaoptics/",
+      "title": "Beyond the camera bump: An interview with MetaOptics (Yole Group)",
+      "date_published": "2026-12-27T11:35:28.190Z",
+      "tags": [
+        "hardware",
+        "technology",
+        "optics",
+        "camera"
+      ],
+      "content_text": "A market-research firm interviews a vendor it covers: Mark Thng, executive chairman of Singapore's MetaOptics, on swapping stacked molded lenses for flat metalenses patterned on wafers like chips. The pitch is a phone with no camera bump. Metasurfaces already ship in volume, with Yole pointing to Face ID in the iPhone 17, the iPad Pro and Xiaomi's CIVI 5 Pro, but those are sensing parts, not the main camera. MetaOptics' own colour module is 5 megapixels, a long way from a flagship sensor, and Yole's view is that manufacturing scale, not optics, will decide who wins.",
+      "summary": "A market-research firm interviews a vendor it covers: Mark Thng, executive chairman of Singapore's MetaOptics, on swapping stacked molded lenses for f...",
+      "content_html": "<blockquote>A market-research firm interviews a vendor it covers: Mark Thng, executive chairman of Singapore&#039;s MetaOptics, on swapping stacked molded lenses for flat metalenses patterned on wafers like chips. The pitch is a phone with no camera bump. Metasurfaces already ship in volume, with Yole pointing to Face ID in the iPhone 17, the iPad Pro and Xiaomi&#039;s CIVI 5 Pro, but those are sensing parts, not the main camera. MetaOptics&#039; own colour module is 5 megapixels, a long way from a flagship sensor, and Yole&#039;s view is that manufacturing scale, not optics, will decide who wins.</blockquote>\n<p><strong>Tags:</strong> hardware, technology, optics, camera</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
       "id": "1798124482325",
       "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
       "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands (Reuters)",
