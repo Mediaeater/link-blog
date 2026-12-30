@@ -1,6 +1,22 @@
 {
   "links": [
     {
+      "id": 1798634477993,
+      "url": "https://symbolic.software/blog/2026-12-29-umber-finch/",
+      "source": "An Interactive Capability Map of Umber Finch, Claude's Spyware (Symbolic Software)",
+      "pullQuote": "Symbolic Software mapped 185 fields in Umber Finch, an encrypted device check Anthropic put in Claude Desktop without telling users. It could hash serial numbers, look for debuggers, VPN tools and remote-access software, and count key presses and clicks over five seconds, though not which keys. Anthropic says it was hunting account resellers, ran the test on \"fewer than 10%\" of personal accounts, and has ended it. It concedes the code \"was broader than the test required.\" The map shows what the code could do, not what was collected: a note in its data file says the entries \"do not establish which checks ran on any account.\" \"Spyware\" is Symbolic's word. Mac security researcher Patrick Wardle's Objective-See looked at the macOS version and wouldn't call it that \"in the traditional sense.\"",
+      "tags": [
+        "anthropic",
+        "claude",
+        "privacy",
+        "surveillance",
+        "fingerprinting"
+      ],
+      "isPinned": false,
+      "timestamp": "2026-12-30T12:41:17.993Z",
+      "visits": 0
+    },
+    {
       "id": 1798568745809,
       "url": "https://snscratchpad.com/posts/a-golden-age-for-the-living/",
       "source": "A Golden Age for the Living",
@@ -12742,5 +12758,5 @@
     }
   ],
   "version": "1.1.0",
-  "lastUpdated": "2026-12-29T18:25:45.809Z"
+  "lastUpdated": "2026-12-30T12:41:17.993Z"
 }

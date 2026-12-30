@@ -15,6 +15,26 @@
   ],
   "items": [
     {
+      "id": "1798634477993",
+      "url": "https://symbolic.software/blog/2026-12-29-umber-finch/",
+      "title": "An Interactive Capability Map of Umber Finch, Claude's Spyware (Symbolic Software)",
+      "date_published": "2026-12-30T12:41:17.993Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "privacy",
+        "surveillance",
+        "fingerprinting"
+      ],
+      "content_text": "Symbolic Software mapped 185 fields in Umber Finch, an encrypted device check Anthropic put in Claude Desktop without telling users. It could hash serial numbers, look for debuggers, VPN tools and remote-access software, and count key presses and clicks over five seconds, though not which keys. Anthropic says it was hunting account resellers, ran the test on \"fewer than 10%\" of personal accounts, and has ended it. It concedes the code \"was broader than the test required.\" The map shows what the code could do, not what was collected: a note in its data file says the entries \"do not establish which checks ran on any account.\" \"Spyware\" is Symbolic's word. Mac security researcher Patrick Wardle's Objective-See looked at the macOS version and wouldn't call it that \"in the traditional sense.\"",
+      "summary": "Symbolic Software mapped 185 fields in Umber Finch, an encrypted device check Anthropic put in Claude Desktop without telling users. It could hash ser...",
+      "content_html": "<blockquote>Symbolic Software mapped 185 fields in Umber Finch, an encrypted device check Anthropic put in Claude Desktop without telling users. It could hash serial numbers, look for debuggers, VPN tools and remote-access software, and count key presses and clicks over five seconds, though not which keys. Anthropic says it was hunting account resellers, ran the test on &quot;fewer than 10%&quot; of personal accounts, and has ended it. It concedes the code &quot;was broader than the test required.&quot; The map shows what the code could do, not what was collected: a note in its data file says the entries &quot;do not establish which checks ran on any account.&quot; &quot;Spyware&quot; is Symbolic&#039;s word. Mac security researcher Patrick Wardle&#039;s Objective-See looked at the macOS version and wouldn&#039;t call it that &quot;in the traditional sense.&quot;</blockquote>\n<p><strong>Tags:</strong> anthropic, claude, privacy, surveillance, fingerprinting</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
       "id": "1798568745809",
       "url": "https://snscratchpad.com/posts/a-golden-age-for-the-living/",
       "title": "A Golden Age for the Living",
