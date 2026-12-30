@@ -15,6 +15,26 @@
   ],
   "items": [
     {
+      "id": "1798669800675",
+      "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography (NIST)",
+      "date_published": "2026-12-30T22:30:00.675Z",
+      "tags": [
+        "cryptography",
+        "security",
+        "government",
+        "nsa",
+        "ai"
+      ],
+      "content_text": "Four weeks after NSA's urgent but vague warning, five US agencies name the algorithms to replace first. DSA, deprecated Diffie-Hellman groups and pairing-based cryptography are \"the most vulnerable and should be mitigated immediately.\" Next come elliptic curves \"other than P-384 or P-521,\" including P-256 and Ed25519, which are used across the web and in SSH. The cause given is \"mathematical discoveries by US frontier SI labs,\" not a quantum computer. RSA isn't mentioned. Neither is how the attacks work, what they cost, or any deadline. Those dates are on NIST's transitions page: P-256 and Ed25519 are deprecated now and disallowed after 2027, apart from legacy use.",
+      "summary": "Four weeks after NSA's urgent but vague warning, five US agencies name the algorithms to replace first. DSA, deprecated Diffie-Hellman groups and pair...",
+      "content_html": "<blockquote>Four weeks after NSA&#039;s urgent but vague warning, five US agencies name the algorithms to replace first. DSA, deprecated Diffie-Hellman groups and pairing-based cryptography are &quot;the most vulnerable and should be mitigated immediately.&quot; Next come elliptic curves &quot;other than P-384 or P-521,&quot; including P-256 and Ed25519, which are used across the web and in SSH. The cause given is &quot;mathematical discoveries by US frontier SI labs,&quot; not a quantum computer. RSA isn&#039;t mentioned. Neither is how the attacks work, what they cost, or any deadline. Those dates are on NIST&#039;s transitions page: P-256 and Ed25519 are deprecated now and disallowed after 2027, apart from legacy use.</blockquote>\n<p><strong>Tags:</strong> cryptography, security, government, nsa, ai</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
       "id": "1798634477993",
       "url": "https://symbolic.software/blog/2026-12-29-umber-finch/",
       "title": "An Interactive Capability Map of Umber Finch, Claude's Spyware (Symbolic Software)",

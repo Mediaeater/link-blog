@@ -1,6 +1,22 @@
 {
   "links": [
     {
+      "id": 1798669800675,
+      "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+      "source": "USG Follow-Up Joint Statement on Post Quantum Cryptography (NIST)",
+      "pullQuote": "Four weeks after NSA's urgent but vague warning, five US agencies name the algorithms to replace first. DSA, deprecated Diffie-Hellman groups and pairing-based cryptography are \"the most vulnerable and should be mitigated immediately.\" Next come elliptic curves \"other than P-384 or P-521,\" including P-256 and Ed25519, which are used across the web and in SSH. The cause given is \"mathematical discoveries by US frontier SI labs,\" not a quantum computer. RSA isn't mentioned. Neither is how the attacks work, what they cost, or any deadline. Those dates are on NIST's transitions page: P-256 and Ed25519 are deprecated now and disallowed after 2027, apart from legacy use.",
+      "tags": [
+        "cryptography",
+        "security",
+        "government",
+        "nsa",
+        "ai"
+      ],
+      "isPinned": false,
+      "timestamp": "2026-12-30T22:30:00.675Z",
+      "visits": 0
+    },
+    {
       "id": 1798634477993,
       "url": "https://symbolic.software/blog/2026-12-29-umber-finch/",
       "source": "An Interactive Capability Map of Umber Finch, Claude's Spyware (Symbolic Software)",
@@ -12758,5 +12774,5 @@
     }
   ],
   "version": "1.1.0",
-  "lastUpdated": "2026-12-30T12:41:17.993Z"
+  "lastUpdated": "2026-12-30T22:30:00.675Z"
 }
