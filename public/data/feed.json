@@ -15,6 +15,26 @@
   ],
   "items": [
     {
+      "id": "1798677496118",
+      "url": "https://media.ccc.de/v/40c3-4034-ooops-they-did-it-again",
+      "title": "Ooops they did it again (Martha Root, 40C3)",
+      "date_published": "2026-12-31T00:38:16.118Z",
+      "tags": [
+        "40c3",
+        "ccc",
+        "security",
+        "privacy",
+        "harms"
+      ],
+      "content_text": "Hacker Martha Root, dressed as the Pink Power Ranger, describes breaking into a site that sold secretly filmed videos of women and replacing 4.6 TB of footage with clips of herself on a toilet. The way in was an exposed Git folder. By her account the site had 47,878 users and had processed more than $363,000 in payments, and hundreds of its top uploader accounts traced back to its own operators: \"the site's most decorated creator is the founder wearing a mustache.\" Police had already sent the site preservation letters. It handed over user data, deleted the flagged accounts and kept selling. Root archived the footage, is using facial recognition to find and notify the women in it, and is giving evidence to law enforcement. She withheld the site's name and says it could come back. The figures are her own.",
+      "summary": "Hacker Martha Root, dressed as the Pink Power Ranger, describes breaking into a site that sold secretly filmed videos of women and replacing 4.6 TB of...",
+      "content_html": "<blockquote>Hacker Martha Root, dressed as the Pink Power Ranger, describes breaking into a site that sold secretly filmed videos of women and replacing 4.6 TB of footage with clips of herself on a toilet. The way in was an exposed Git folder. By her account the site had 47,878 users and had processed more than $363,000 in payments, and hundreds of its top uploader accounts traced back to its own operators: &quot;the site&#039;s most decorated creator is the founder wearing a mustache.&quot; Police had already sent the site preservation letters. It handed over user data, deleted the flagged accounts and kept selling. Root archived the footage, is using facial recognition to find and notify the women in it, and is giving evidence to law enforcement. She withheld the site&#039;s name and says it could come back. The figures are her own.</blockquote>\n<p><strong>Tags:</strong> 40c3, ccc, security, privacy, harms</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
       "id": "1798669800675",
       "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
       "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography (NIST)",
