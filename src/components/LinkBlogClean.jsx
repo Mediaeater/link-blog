@@ -308,8 +308,7 @@ export default function LinkBlogClean() {
       setSelectedTags([tagParam]);
     }
 
-    // Load search from URL. The SearchAction in index.html advertises
-    // /?search={search_term_string} to Google, so the param has to actually work.
+    // Load search from URL, so /?search=term links are shareable.
     const searchParam = urlParams.get('search');
     if (searchParam) {
       setSearchTerm(searchParam);

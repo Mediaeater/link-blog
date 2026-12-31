@@ -71,19 +71,17 @@ This document outlines the SEO optimizations implemented for newsfeeds.net link 
   "alternateName": "newsfeeds.net",
   "description": "...",
   "url": "https://newsfeeds.net",
-  "potentialAction": {
-    "@type": "SearchAction",
-    "target": "https://newsfeeds.net/?search={search_term_string}"
-  },
   "publisher": { ... },
   "inLanguage": "en-US"
 }
 ```
 
 **Benefits:**
-- Google Search Box integration
 - Rich snippets in search results
 - Brand recognition
+
+No `SearchAction`: Google retired the sitelinks search box in 2024 and was crawling the
+literal `{search_term_string}` template as a page.
 
 ### CollectionPage Schema
 ```json
