@@ -1,6 +1,21 @@
 {
   "links": [
     {
+      "id": 1798682910338,
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "source": "USG Follow-Up Joint Statement on Post-Quantum Cryptography (NSA)",
+      "pullQuote": "NSA's copy of the December 30 joint statement from five US agencies, also posted by NIST. It fills the gap in NSA's December 2 release, which named no algorithms: replace DSA, deprecated Diffie-Hellman groups and pairing-based cryptography immediately, and move off P-256 and Ed25519 quickly.",
+      "tags": [
+        "cryptography",
+        "security",
+        "government",
+        "nsa"
+      ],
+      "isPinned": false,
+      "timestamp": "2026-12-31T02:08:30.338Z",
+      "visits": 0
+    },
+    {
       "id": 1798677496118,
       "url": "https://media.ccc.de/v/40c3-4034-ooops-they-did-it-again",
       "source": "Ooops they did it again (Martha Root, 40C3)",
@@ -12790,5 +12805,5 @@
     }
   ],
   "version": "1.1.0",
-  "lastUpdated": "2026-12-31T00:38:16.118Z"
+  "lastUpdated": "2026-12-31T02:08:30.338Z"
 }

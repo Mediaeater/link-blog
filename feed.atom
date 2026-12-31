@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://newsfeeds.net/</id>
     <title>Mediaeater Digest</title>
-    <updated>2026-12-31T00:38:16.118Z</updated>
+    <updated>2026-12-31T02:08:30.338Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Mediaeater</name>
@@ -11,6 +11,13 @@
     <link rel="alternate" href="https://newsfeeds.net/"/>
     <link rel="self" href="https://newsfeeds.net/feed.atom"/>
     <subtitle>Latest links and resources</subtitle>
+    <entry>
+        <title type="html"><![CDATA[USG Follow-Up Joint Statement on Post-Quantum Cryptography (NSA)]]></title>
+        <id>tag:newsfeeds.net,2026:link/1798682910338</id>
+        <link href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"/>
+        <updated>2026-12-31T02:08:30.338Z</updated>
+        <summary type="html"><![CDATA[Tags: cryptography, security, government, nsa]]></summary>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Ooops they did it again (Martha Root, 40C3)]]></title>
         <id>tag:newsfeeds.net,2026:link/1798677496118</id>

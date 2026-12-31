@@ -15,6 +15,25 @@
   ],
   "items": [
     {
+      "id": "1798682910338",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "title": "USG Follow-Up Joint Statement on Post-Quantum Cryptography (NSA)",
+      "date_published": "2026-12-31T02:08:30.338Z",
+      "tags": [
+        "cryptography",
+        "security",
+        "government",
+        "nsa"
+      ],
+      "content_text": "NSA's copy of the December 30 joint statement from five US agencies, also posted by NIST. It fills the gap in NSA's December 2 release, which named no algorithms: replace DSA, deprecated Diffie-Hellman groups and pairing-based cryptography immediately, and move off P-256 and Ed25519 quickly.",
+      "summary": "NSA's copy of the December 30 joint statement from five US agencies, also posted by NIST. It fills the gap in NSA's December 2 release, which named no...",
+      "content_html": "<blockquote>NSA&#039;s copy of the December 30 joint statement from five US agencies, also posted by NIST. It fills the gap in NSA&#039;s December 2 release, which named no algorithms: replace DSA, deprecated Diffie-Hellman groups and pairing-based cryptography immediately, and move off P-256 and Ed25519 quickly.</blockquote>\n<p><strong>Tags:</strong> cryptography, security, government, nsa</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
       "id": "1798677496118",
       "url": "https://media.ccc.de/v/40c3-4034-ooops-they-did-it-again",
       "title": "Ooops they did it again (Martha Root, 40C3)",
