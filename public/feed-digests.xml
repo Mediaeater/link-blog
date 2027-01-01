@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://newsfeeds.net/feed-digests.atom</id>
     <title>newsfeeds.net - Weekly Digests</title>
-    <updated>2026-12-27T12:04:31.598Z</updated>
+    <updated>2027-01-01T20:27:27.037Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Mediaeater</name>
@@ -11,6 +11,67 @@
     <link rel="alternate" href="https://newsfeeds.net/"/>
     <link rel="self" href="https://newsfeeds.net/feed-digests.atom"/>
     <subtitle>Weekly digest roundups of curated links on media, technology, AI, copyright, and digital culture.</subtitle>
+    <entry>
+        <title type="html"><![CDATA[Jan 1, 2027]]></title>
+        <id>https://newsfeeds.net/digests/digest-045-2027-01-01.html</id>
+        <link href="https://newsfeeds.net/digests/digest-045-2027-01-01.html"/>
+        <updated>2027-01-01T20:27:27.037Z</updated>
+        <summary type="html"><![CDATA[8 curated links]]></summary>
+        <content type="html"><![CDATA[
+  <header style="margin-bottom: 30px; padding-bottom: 20px; border-bottom: 2px solid #333;">
+    <h1 style="margin: 0 0 8px 0; font-size: 24px;">newsfeeds.net</h1>
+    <p style="margin: 0; color: #666; font-size: 14px;">Jan 1, 2027 &middot; 8 links</p>
+  </header>
+
+<!-- digest-writeup --><div style="margin-bottom: 30px; padding: 20px; background: #f9f9f9; border-left: 3px solid #333; font-size: 15px; line-height: 1.6; color: #444;"><p style="margin: 0 0 12px 0;">What opened. Works from 1931 and recordings from 1926 entered the US public domain on January 1. The Internet Archive&#39;s tour covers As Time Goes By, Babar in the original French and The Joy of Cooking, with two copies of the first edition online. John Mark Ockerbloom&#39;s countdown gives each work a short post, including Younghill Kang&#39;s The Grass Roof, the first commercially successful Korean American novel. Standard Ebooks has 17 books from 1931 ready to download, The Waves and The Good Earth among them.</p><p style="margin: 0 0 12px 0;">Check the date. Indie Film Network says &quot;the date on the copyright record, not the release date, decides,&quot; and holds Dr. Jekyll and Mr. Hyde until 2028. Jennifer Jenkins and James Boyle at Duke say it&#39;s free now: it carried a 1931 notice, and date conflicts resolve &quot;in favor of the public.&quot; RightsAtlas checks films and songs layer by layer, because &quot;a film is not one copyright.&quot; It posted The Old Dark House as &quot;verified public domain,&quot; but the renewal was in the 1960 catalog. The correction went up the same day.</p><p style="margin: 0 0 12px 0;">Put it to use. Evan Roth and Jamie Wilkinson put 8,346 recordings from 1926 in a browser sampler. A song has two copyrights, the recording and the composition, and &quot;you can sample freely only where both have run out.&quot; Scriptopus sorts books, plays and films by when they open in the US, Europe, Canada and elsewhere, with a shelf for well-known works that have no recorded screen version. Nothing new opens in Canada until 2043.</p></div>
+  <main>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://pd2027.evan-roth.com/" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Public Domain Class of 2027 (Evan Roth with Jamie Wilkinson)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">pd2027.evan-roth.com</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">8,346 recordings from 1926, sorted by country and genre, with a sampler in the browser: pick a song, chop it, export the pieces as .wav files. The homepage says all of them entered the US public domain on January 1, &quot;free to use for any purposes.&quot; The rules page is more careful. Every song has two copyrights, the recording and the composition, and &quot;you can sample freely only where both have run out.&quot; A record made in late 1926 but issued in 1927 stays protected until 2028. Each recording gets a country-by-country card with a confidence level: verified, likely or check.</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://rightsatlas.net/" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">RightsAtlas: Is it public domain?</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">rightsatlas.net</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">Checks whether classic films and songs are public domain in the US, one layer at a time, because &quot;a film is not one copyright.&quot; The print can be free while the score, story or restoration isn&#39;t. 236 films and 296 songs so far, with sources on each page. The research is AI-assisted, and the public corrections log shows why the sources matter: The Old Dark House (1932) was posted as &quot;verified public domain&quot; after a search supposedly found no renewal. The renewal was in the 1960 catalog, so the film is protected until 2028. They fixed it the same day.</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://www.theindiefilmnetwork.com/magazine/movies-entering-public-domain-2027" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Movies Entering the Public Domain in 2027 (Indie Film Network)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">theindiefilmnetwork.com</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">Dracula, Frankenstein, City Lights, The Public Enemy and Fritz Lang&#39;s M entered the US public domain on January 1. The useful part is the edge cases, where &quot;the date on the copyright record, not the release date, decides.&quot; Little Caesar came out in January 1931 but was registered in December 1930, so it has been free for a year. One call is disputed: this guide holds Dr. Jekyll and Mr. Hyde until 2028 because it was registered in January 1932, while Duke&#39;s copyright scholars say its 1931 notice makes it free now.</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://blog.archive.org/2026/12/31/welcome-to-the-public-domain-in-2027/" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Welcome to the Public Domain in 2027 (Internet Archive)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">blog.archive.org</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">A tour of 1931 with the catches marked. As Time Goes By is free as a composition, but &quot;the records cut in 1931 will have to wait&quot;; only recordings from 1926 opened this year. Babar is free in the original French, so &quot;translate the work yourself,&quot; because the 1933 English version is still protected. The Archive has also put two copies of the first edition of The Joy of Cooking online.</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://cspd.law.duke.edu/publicdomainday/2027" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Public Domain Day 2027 (Duke Center for the Study of the Public Domain)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">cspd.law.duke.edu</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">The annual list from Jennifer Jenkins and James Boyle, with the best material in the footnotes. Dr. Jekyll and Mr. Hyde was registered in 1932 but released with a 1931 notice, so it&#39;s free now: date conflicts resolve &quot;in favor of the public.&quot; The Donald Duck in a 1931 Mickey book isn&#39;t the famous one, who waits until 2030. And a Ninth Circuit ruling on foreign works creates the &quot;absurd result that a work might be considered copyrighted in one circuit, but public domain in all the others.&quot;</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://everybodyslibraries.com/" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Everybody&#39;s Libraries: Public Domain Day Countdown</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">everybodyslibraries.com</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">John Mark Ockerbloom&#39;s countdown to Public Domain Day, one short post per work, strongest on the ones nobody else lists. Younghill Kang&#39;s The Grass Roof, the first commercially successful Korean American novel, had fallen out of print. Agatha Christie&#39;s Peril at End House came out as a book in 1932 but ran in Liberty magazine in 1931, so that version is free now, &quot;if we can find the issues.&quot;</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://standardebooks.org/" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Standard Ebooks</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">standardebooks.org</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">Volunteers take public domain texts from &quot;sources like Project Gutenberg,&quot; proofread them against scans of the original pages, typeset them properly and give away the result. They claim no new rights, &quot;releasing the entirety of each ebook file into the public domain.&quot; Seventeen books from 1931 went up for January 1, including The Waves, Sanctuary, The Good Earth and The Glass Key. The clearance is for the US only.</p>
+</div>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+  <a href="https://scriptopus.com/public-domain-stories-to-adapt" style="color: #1a0dab; text-decoration: none; font-size: 16px; font-weight: 500;">Stories You Can Adapt for Free in 2027 (Scriptopus)</a>
+  <p style="margin: 4px 0 0 0; color: #006621; font-size: 13px;">scriptopus.com</p><p style="margin: 8px 0 0 0; color: #666; font-style: italic; font-size: 14px;">A screenwriting app&#39;s promo page that is also a useful dataset: books, plays and films sorted by when they open under US, EU/UK, Canadian and life-plus-50 rules, with a CSV download. The best shelf is well-known works with no recorded screen version. Canada&#39;s is empty, since nothing new opens there until 2043. Treat it as a lead list: the data is from Wikidata, and the US exceptions &quot;are not checked title by title.&quot;</p>
+</div>
+  </main>
+
+  <!-- tags-footer -->
+  <div style="margin-bottom: 20px; padding-top: 20px; border-top: 1px solid #eee;">
+    <p style="margin: 0; color: #999; font-size: 12px; line-height: 1.9;"><span style="color: #666; font-weight: 500;">Tags:</span> public-domain &middot; copyright &middot; books &middot; film &middot; music &middot; archive &middot; culture &middot; data &middot; free &middot; hollywood &middot; legal &middot; library &middot; open-source &middot; publishing &middot; recordings &middot; tool</p>
+  </div>
+  <!-- digest-nav -->
+  <nav style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee; font-size: 13px; line-height: 1.9;">
+    <p style="margin: 0;"><a href="/digests/digest-044-2026-12-27.html" style="color: #666; text-decoration: none;">&larr; Nov 26 - Dec 24, 2026</a> &middot; <a href="/digests/" style="color: #666; text-decoration: none;">All digests</a></p>
+  </nav>
+  <footer style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee; color: #999; font-size: 12px;">
+    <p><a href="https://newsfeeds.net" style="color: #666;">newsfeeds.net</a> &middot; <a href="https://newsfeeds.net/feed-digests.atom" style="color: #666;">Subscribe via Atom</a></p>
+  </footer>
+]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Nov 26 - Dec 24, 2026]]></title>
         <id>https://newsfeeds.net/digests/digest-044-2026-12-27.html</id>
@@ -65,7 +126,7 @@
   </div>
   <!-- digest-nav -->
   <nav style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee; font-size: 13px; line-height: 1.9;">
-    <p style="margin: 0;"><a href="/digests/digest-043-2026-12-27.html" style="color: #666; text-decoration: none;">&larr; Dec 2-27, 2026</a> &middot; <a href="/digests/" style="color: #666; text-decoration: none;">All digests</a></p>
+    <p style="margin: 0;"><a href="/digests/digest-043-2026-12-27.html" style="color: #666; text-decoration: none;">&larr; Dec 2-27, 2026</a> &middot; <a href="/digests/" style="color: #666; text-decoration: none;">All digests</a> &middot; <a href="/digests/digest-045-2027-01-01.html" style="color: #666; text-decoration: none;">Jan 1, 2027 &rarr;</a></p>
   </nav>
   <footer style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee; color: #999; font-size: 12px;">
     <p><a href="https://newsfeeds.net" style="color: #666;">newsfeeds.net</a> &middot; <a href="https://newsfeeds.net/feed-digests.atom" style="color: #666;">Subscribe via Atom</a></p>
