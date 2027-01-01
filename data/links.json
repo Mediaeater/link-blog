@@ -1,6 +1,54 @@
 {
   "links": [
     {
+      "id": 1798830135545,
+      "url": "https://river.ai/",
+      "source": "River AI: Your own frontier AI lab. In one API.",
+      "pullQuote": "xAI co-founder Igor Babuschkin's new company, with $1.1 billion raised, sells \"intelligence you own.\" What you can use today is mostly rented infrastructure: an API to fine-tune open models, improve them with reinforcement learning and serve them, on River's cloud or your own GPUs. You can download the weights you train and \"take them with you.\" The bigger promise, \"powerful personal AI running on machines you own,\" depends on hardware River still lists as \"research & development.\"",
+      "tags": [
+        "ai",
+        "open-weights",
+        "training",
+        "agents",
+        "infrastructure"
+      ],
+      "isPinned": false,
+      "timestamp": "2027-01-01T19:02:15.545Z",
+      "visits": 0
+    },
+    {
+      "id": 1798822477657,
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "source": "Speech To Speech: Build voice agents with open-source models (Hugging Face)",
+      "pullQuote": "A voice agent that \"runs entirely on your computer\" with \"no API key, no cloud service.\" The default chain is Parakeet for listening, Qwen3.5-4B for replies and Qwen3-TTS for speech, and each part can be swapped. It speaks OpenAI's Realtime protocol, so apps built for that API \"can point at your own machine instead.\" The catch is hardware: plan for 16 GB of unified memory on a Mac or 24 GB of VRAM on an NVIDIA card. It works offline once the first run has downloaded the models.",
+      "tags": [
+        "ai",
+        "open-source",
+        "audio",
+        "agents",
+        "local"
+      ],
+      "isPinned": false,
+      "timestamp": "2027-01-01T16:54:37.657Z",
+      "visits": 0
+    },
+    {
+      "id": 1798810431120,
+      "url": "https://antiforensics.vio.gay/",
+      "source": "The AntiForensics Library (Vio W.H)",
+      "pullQuote": "A searchable index of which phones and apps police extraction tools support, pulled from MSAB's XRY Pro 11.7 and MOBILedit 9.8.2. The site says it shows whether a device \"can be hacked,\" but a listing can mean much less: the Pixel 10 Pro entry covers only logical extraction and requires USB debugging to be on. The writeup has the sharper findings. MOBILedit has code to pull menstrual and fertility data from Samsung Health, and its HTML reports can be altered by a script planted on the phone being examined. Not being listed \"does not mean you're safe.\"",
+      "tags": [
+        "policing",
+        "surveillance",
+        "privacy",
+        "infosec",
+        "tool"
+      ],
+      "isPinned": false,
+      "timestamp": "2027-01-01T13:33:51.120Z",
+      "visits": 0
+    },
+    {
       "id": 1798682910338,
       "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
       "source": "USG Follow-Up Joint Statement on Post-Quantum Cryptography (NSA)",
@@ -12805,5 +12853,5 @@
     }
   ],
   "version": "1.1.0",
-  "lastUpdated": "2026-12-31T02:08:30.338Z"
+  "lastUpdated": "2027-01-01T19:02:15.545Z"
 }
