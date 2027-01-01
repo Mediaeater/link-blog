@@ -1,6 +1,22 @@
 {
   "links": [
     {
+      "id": 1798832195478,
+      "url": "https://pd2027.evan-roth.com/",
+      "source": "Public Domain Class of 2027 (Evan Roth with Jamie Wilkinson)",
+      "pullQuote": "8,346 recordings from 1926, sorted by country and genre, with a sampler in the browser: pick a song, chop it, export the pieces as .wav files. The homepage says all of them entered the US public domain on January 1, \"free to use for any purposes.\" The rules page is more careful. Every song has two copyrights, the recording and the composition, and \"you can sample freely only where both have run out.\" A record made in late 1926 but issued in 1927 stays protected until 2028. Each recording gets a country-by-country card with a confidence level: verified, likely or check.",
+      "tags": [
+        "music",
+        "copyright",
+        "public-domain",
+        "archive",
+        "recordings"
+      ],
+      "isPinned": false,
+      "timestamp": "2027-01-01T19:36:35.478Z",
+      "visits": 0
+    },
+    {
       "id": 1798830135545,
       "url": "https://river.ai/",
       "source": "River AI: Your own frontier AI lab. In one API.",
@@ -12853,5 +12869,5 @@
     }
   ],
   "version": "1.1.0",
-  "lastUpdated": "2027-01-01T19:02:15.545Z"
+  "lastUpdated": "2027-01-01T19:36:35.478Z"
 }
