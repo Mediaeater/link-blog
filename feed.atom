@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://newsfeeds.net/</id>
     <title>Mediaeater Digest</title>
-    <updated>2027-01-01T19:36:35.478Z</updated>
+    <updated>2027-01-01T20:23:02.781Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Mediaeater</name>
@@ -11,6 +11,55 @@
     <link rel="alternate" href="https://newsfeeds.net/"/>
     <link rel="self" href="https://newsfeeds.net/feed.atom"/>
     <subtitle>Latest links and resources</subtitle>
+    <entry>
+        <title type="html"><![CDATA[Stories You Can Adapt for Free in 2027 (Scriptopus)]]></title>
+        <id>tag:newsfeeds.net,2026:link/1798834982781</id>
+        <link href="https://scriptopus.com/public-domain-stories-to-adapt"/>
+        <updated>2027-01-01T20:23:02.781Z</updated>
+        <summary type="html"><![CDATA[Tags: public-domain, film, books, copyright, data]]></summary>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Standard Ebooks]]></title>
+        <id>tag:newsfeeds.net,2026:link/1798834982641</id>
+        <link href="https://standardebooks.org/"/>
+        <updated>2027-01-01T20:23:02.641Z</updated>
+        <summary type="html"><![CDATA[Tags: books, public-domain, free, publishing, open-source]]></summary>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Everybody's Libraries: Public Domain Day Countdown]]></title>
+        <id>tag:newsfeeds.net,2026:link/1798834982505</id>
+        <link href="https://everybodyslibraries.com/"/>
+        <updated>2027-01-01T20:23:02.505Z</updated>
+        <summary type="html"><![CDATA[Tags: public-domain, books, library, copyright]]></summary>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Public Domain Day 2027 (Duke Center for the Study of the Public Domain)]]></title>
+        <id>tag:newsfeeds.net,2026:link/1798834982370</id>
+        <link href="https://cspd.law.duke.edu/publicdomainday/2027"/>
+        <updated>2027-01-01T20:23:02.370Z</updated>
+        <summary type="html"><![CDATA[Tags: public-domain, copyright, legal, culture]]></summary>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Welcome to the Public Domain in 2027 (Internet Archive)]]></title>
+        <id>tag:newsfeeds.net,2026:link/1798834982230</id>
+        <link href="https://blog.archive.org/2026/12/31/welcome-to-the-public-domain-in-2027/"/>
+        <updated>2027-01-01T20:23:02.230Z</updated>
+        <summary type="html"><![CDATA[Tags: public-domain, archive, copyright, books, music]]></summary>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Movies Entering the Public Domain in 2027 (Indie Film Network)]]></title>
+        <id>tag:newsfeeds.net,2026:link/1798834982089</id>
+        <link href="https://www.theindiefilmnetwork.com/magazine/movies-entering-public-domain-2027"/>
+        <updated>2027-01-01T20:23:02.089Z</updated>
+        <summary type="html"><![CDATA[Tags: film, copyright, public-domain, hollywood]]></summary>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[RightsAtlas: Is it public domain?]]></title>
+        <id>tag:newsfeeds.net,2026:link/1798832588027</id>
+        <link href="https://rightsatlas.net/"/>
+        <updated>2027-01-01T19:43:08.027Z</updated>
+        <summary type="html"><![CDATA[Tags: copyright, public-domain, film, music, tool]]></summary>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Public Domain Class of 2027 (Evan Roth with Jamie Wilkinson)]]></title>
         <id>tag:newsfeeds.net,2026:link/1798832195478</id>
