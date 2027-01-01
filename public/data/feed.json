@@ -2334,11 +2334,12 @@
         "film",
         "video",
         "search",
-        "free"
+        "free",
+        "public-domain"
       ],
       "content_text": "A shot-level search engine for public-domain film: type a description, get a clip a few seconds long, download it. The footage on the front page runs from 1915 to 2008, mostly industrial films, newsreels, and home movies from the 1930s to 1970s. The about page says the material is \"drawn from public-domain collections and is free to reuse\" and that \"preserving verifiable history matters more than ever before,\" but it names no source collections, gives no per-clip rights information, and doesn't say how the shots were cut or described. For an archive pitched on verifiability, provenance is the missing piece.",
       "summary": "A shot-level search engine for public-domain film: type a description, get a clip a few seconds long, download it. The footage on the front page runs ...",
-      "content_html": "<blockquote>A shot-level search engine for public-domain film: type a description, get a clip a few seconds long, download it. The footage on the front page runs from 1915 to 2008, mostly industrial films, newsreels, and home movies from the 1930s to 1970s. The about page says the material is &quot;drawn from public-domain collections and is free to reuse&quot; and that &quot;preserving verifiable history matters more than ever before,&quot; but it names no source collections, gives no per-clip rights information, and doesn&#039;t say how the shots were cut or described. For an archive pitched on verifiability, provenance is the missing piece.</blockquote>\n<p><strong>Tags:</strong> archive, film, video, search, free</p>",
+      "content_html": "<blockquote>A shot-level search engine for public-domain film: type a description, get a clip a few seconds long, download it. The footage on the front page runs from 1915 to 2008, mostly industrial films, newsreels, and home movies from the 1930s to 1970s. The about page says the material is &quot;drawn from public-domain collections and is free to reuse&quot; and that &quot;preserving verifiable history matters more than ever before,&quot; but it names no source collections, gives no per-clip rights information, and doesn&#039;t say how the shots were cut or described. For an archive pitched on verifiability, provenance is the missing piece.</blockquote>\n<p><strong>Tags:</strong> archive, film, video, search, free, public-domain</p>",
       "_link_blog": {
         "visits": 0,
         "is_pinned": false
@@ -3598,11 +3599,12 @@
         "tool",
         "reference",
         "language",
-        "archive"
+        "archive",
+        "public-domain"
       ],
       "content_text": "ARTFL's searchable edition of the 1911 Roget's, browsable by headword or by full content, so you can walk the original category tree instead of the flat synonym lists modern thesauri collapse it into. The buried provenance: the text \"was originally prepared by MICRA Inc. in 1988 through manual transcription,\" the same Patrick Cassidy project that keyed in Webster's 1913 for \"natural language understanding and semantic interoperability research.\" A public-domain resource that's been quietly underpinning NLP work for nearly four decades, now with a proper interface.",
       "summary": "ARTFL's searchable edition of the 1911 Roget's, browsable by headword or by full content, so you can walk the original category tree instead of the fl...",
-      "content_html": "<blockquote>ARTFL&#039;s searchable edition of the 1911 Roget&#039;s, browsable by headword or by full content, so you can walk the original category tree instead of the flat synonym lists modern thesauri collapse it into. The buried provenance: the text &quot;was originally prepared by MICRA Inc. in 1988 through manual transcription,&quot; the same Patrick Cassidy project that keyed in Webster&#039;s 1913 for &quot;natural language understanding and semantic interoperability research.&quot; A public-domain resource that&#039;s been quietly underpinning NLP work for nearly four decades, now with a proper interface.</blockquote>\n<p><strong>Tags:</strong> tool, reference, language, archive</p>",
+      "content_html": "<blockquote>ARTFL&#039;s searchable edition of the 1911 Roget&#039;s, browsable by headword or by full content, so you can walk the original category tree instead of the flat synonym lists modern thesauri collapse it into. The buried provenance: the text &quot;was originally prepared by MICRA Inc. in 1988 through manual transcription,&quot; the same Patrick Cassidy project that keyed in Webster&#039;s 1913 for &quot;natural language understanding and semantic interoperability research.&quot; A public-domain resource that&#039;s been quietly underpinning NLP work for nearly four decades, now with a proper interface.</blockquote>\n<p><strong>Tags:</strong> tool, reference, language, archive, public-domain</p>",
       "_link_blog": {
         "visits": 0,
         "is_pinned": false
@@ -7098,11 +7100,12 @@
         "everymuseum",
         "art",
         "access",
-        "museum"
+        "museum",
+        "public-domain"
       ],
       "content_text": " EveryMuseum dot org\n- Tell AI: \"connect the EveryMuseum MCP\"\n\n• 'Shuffle' to discover something unexpected\n• Browse by origin, date, collection, medium, and more\n• Download high-resolution public-domain works\n• Save favorites and build your own collection\n• Free, forever\n\nMuseums have a complicated history wrt ownership, theft, access, etc. So, I felt like making them as accessible as possible to as many people as possible, in the simplest interface possible, was a small step in the right direction. If you like the site, please share it with friends and sign up for the newsletter.\n\nYou can spend multiple lifetimes crawling every artifact and still have new stuff to investigate. There's art, science, architecture, design, research, sculpture, and I'm adding more all the time. The goal is 1M+ artifacts; we'll be there soon. The archive will always be incomplete, but I'll continue to push to include more artifacts to create as well-rounded a picture of history as possible.\n",
       "summary": " EveryMuseum dot org\n- Tell AI: \"connect the EveryMuseum MCP\"\n\n• 'Shuffle' to discover something unexpected\n• Browse by origin, date, collection, medi...",
-      "content_html": "<blockquote> EveryMuseum dot org\n- Tell AI: &quot;connect the EveryMuseum MCP&quot;\n\n• &#039;Shuffle&#039; to discover something unexpected\n• Browse by origin, date, collection, medium, and more\n• Download high-resolution public-domain works\n• Save favorites and build your own collection\n• Free, forever\n\nMuseums have a complicated history wrt ownership, theft, access, etc. So, I felt like making them as accessible as possible to as many people as possible, in the simplest interface possible, was a small step in the right direction. If you like the site, please share it with friends and sign up for the newsletter.\n\nYou can spend multiple lifetimes crawling every artifact and still have new stuff to investigate. There&#039;s art, science, architecture, design, research, sculpture, and I&#039;m adding more all the time. The goal is 1M+ artifacts; we&#039;ll be there soon. The archive will always be incomplete, but I&#039;ll continue to push to include more artifacts to create as well-rounded a picture of history as possible.\n</blockquote>\n<p><strong>Tags:</strong> everymuseum, art, access, museum</p>",
+      "content_html": "<blockquote> EveryMuseum dot org\n- Tell AI: &quot;connect the EveryMuseum MCP&quot;\n\n• &#039;Shuffle&#039; to discover something unexpected\n• Browse by origin, date, collection, medium, and more\n• Download high-resolution public-domain works\n• Save favorites and build your own collection\n• Free, forever\n\nMuseums have a complicated history wrt ownership, theft, access, etc. So, I felt like making them as accessible as possible to as many people as possible, in the simplest interface possible, was a small step in the right direction. If you like the site, please share it with friends and sign up for the newsletter.\n\nYou can spend multiple lifetimes crawling every artifact and still have new stuff to investigate. There&#039;s art, science, architecture, design, research, sculpture, and I&#039;m adding more all the time. The goal is 1M+ artifacts; we&#039;ll be there soon. The archive will always be incomplete, but I&#039;ll continue to push to include more artifacts to create as well-rounded a picture of history as possible.\n</blockquote>\n<p><strong>Tags:</strong> everymuseum, art, access, museum, public-domain</p>",
       "_link_blog": {
         "visits": 0,
         "is_pinned": false
