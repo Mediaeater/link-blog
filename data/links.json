@@ -1,6 +1,22 @@
 {
   "links": [
     {
+      "id": 1798907993421,
+      "url": "https://stewartbrand.org/",
+      "source": "Stewart Brand",
+      "pullQuote": "Six decades of projects in one place: the Trips Festival, the Whole Earth Catalog, the WELL, the Hackers Conference, Long Now and Revive & Restore, with his books, talks and essays alongside. The best part is his \"personal archive of over 40,000 photos, generously dedicated to the public domain under CC0.\" The site runs on WordPress's 100 Year Plan, and years are written the Long Now way, with five digits: 01968, 02026.",
+      "tags": [
+        "archive",
+        "culture",
+        "technology",
+        "books",
+        "public-domain"
+      ],
+      "isPinned": false,
+      "timestamp": "2027-01-02T16:39:53.421Z",
+      "visits": 0
+    },
+    {
       "id": 1798902731504,
       "url": "https://xiyinmsu.github.io/posts/2026/12/five-years-of-video-generation/",
       "source": "Five years of video generation: the race, the convergence and the divergence",
@@ -12997,5 +13013,5 @@
     }
   ],
   "version": "1.1.0",
-  "lastUpdated": "2027-01-02T15:12:11.504Z"
+  "lastUpdated": "2027-01-02T16:39:53.421Z"
 }

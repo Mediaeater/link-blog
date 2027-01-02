@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://newsfeeds.net/</id>
     <title>Mediaeater Digest</title>
-    <updated>2027-01-02T15:12:11.504Z</updated>
+    <updated>2027-01-02T16:39:53.421Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Mediaeater</name>
@@ -11,6 +11,13 @@
     <link rel="alternate" href="https://newsfeeds.net/"/>
     <link rel="self" href="https://newsfeeds.net/feed.atom"/>
     <subtitle>Latest links and resources</subtitle>
+    <entry>
+        <title type="html"><![CDATA[Stewart Brand]]></title>
+        <id>tag:newsfeeds.net,2026:link/1798907993421</id>
+        <link href="https://stewartbrand.org/"/>
+        <updated>2027-01-02T16:39:53.421Z</updated>
+        <summary type="html"><![CDATA[Tags: archive, culture, technology, books, public-domain]]></summary>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Five years of video generation: the race, the convergence and the divergence]]></title>
         <id>tag:newsfeeds.net,2026:link/1798902731504</id>
