@@ -15,6 +15,26 @@
   ],
   "items": [
     {
+      "id": "1798902731504",
+      "url": "https://xiyinmsu.github.io/posts/2026/12/five-years-of-video-generation/",
+      "title": "Five years of video generation: the race, the convergence and the divergence",
+      "date_published": "2027-01-02T15:12:11.504Z",
+      "tags": [
+        "video-gen",
+        "ai",
+        "training",
+        "meta",
+        "research"
+      ],
+      "content_text": "Xi Yin worked on Meta's video models from Make-A-Video to Muse Video. By 2024 everyone had settled on the same design, and \"once every lab runs the same transformer, the data is often what differs most between models.\" Movie Gen kept less than 1% of its footage after filtering. In 2026 the field split three ways: video products, coding models that write the code to render a scene, and world models for robots.",
+      "summary": "Xi Yin worked on Meta's video models from Make-A-Video to Muse Video. By 2024 everyone had settled on the same design, and \"once every lab runs the sa...",
+      "content_html": "<blockquote>Xi Yin worked on Meta&#039;s video models from Make-A-Video to Muse Video. By 2024 everyone had settled on the same design, and &quot;once every lab runs the same transformer, the data is often what differs most between models.&quot; Movie Gen kept less than 1% of its footage after filtering. In 2026 the field split three ways: video products, coding models that write the code to render a scene, and world models for robots.</blockquote>\n<p><strong>Tags:</strong> video-gen, ai, training, meta, research</p>",
+      "_link_blog": {
+        "visits": 0,
+        "is_pinned": false
+      }
+    },
+    {
       "id": "1798834982781",
       "url": "https://scriptopus.com/public-domain-stories-to-adapt",
       "title": "Stories You Can Adapt for Free in 2027 (Scriptopus)",
